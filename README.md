@@ -65,13 +65,13 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-11-28 14:40 UTC
+**Last updated:** 2026-11-28 23:03 UTC
 
 | Metric | Value |
 |--------|-------|
 | Search runs | 170 |
-| Jobs found (all time) | 4924 |
-| Jobs found (latest run, 2026-11-28) | 41 |
+| Jobs found (all time) | 4920 |
+| Jobs found (latest run, 2026-11-28) | 37 |
 | Best match (latest run) | Senior Software Developer at Loopio Inc. (score 61) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
