@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "count": 43,
+  "count": 49,
   "jobs": [
     {
       "id": "remoteok_1138202",
@@ -50,7 +50,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-11-27T00:00:03+00:00",
-      "fetched_at": "2026-11-29T14:40:45.763220",
+      "fetched_at": "2026-11-29T23:28:30.895475",
       "match_score": 60.64,
       "score_breakdown": {
         "semantic_similarity": 0.5586,
@@ -58,146 +58,53 @@
         "location_match": 15,
         "priority_keywords": 0
       },
-      "scored_at": "2026-11-29T14:41:07.989737"
+      "scored_at": "2026-11-29T23:28:48.333747"
     },
     {
-      "id": "arbeitnow_senior-software-engineer-409968",
-      "title": "Senior Software Engineer (m/f/d)",
-      "company": "autoscout24",
-      "location": "",
-      "description": "&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;A career driven by you. &lt;/span&gt;&lt;/strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Join AutoScout24 Group and experience life in the fast lane. We\u2019re not just leading the market; we\u2019re creating it. We\u2019re constantly innovating, evolving and transforming things for our customers. We\u2019re driven, ambitious and determined to do our best work, together. For a career that doesn\u2019t stand still, where you can put your ideas in th",
-      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-software-engineer-409968",
+      "id": "arbeitnow_senior-engineer-data-infrastructure-cambridge-43372",
+      "title": "Senior Engineer, Data Infrastructure",
+      "company": "Flagshippioneeringinc",
+      "location": "Cambridge",
+      "description": "&lt;p&gt;&lt;strong&gt;Position Summary:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Quotient is seeking a Senior Engineer in our Data Infrastructure team to design and evolve our cloud, data and AI infrastructure underpinning our genomics-first drug discovery platform.&lt;/p&gt;\n&lt;p&gt;Working within the Data Infrastructure team, you will lead complex initiatives spanning AWS platform engineering, scientific data systems and AI/ML workloads. You will collaborate closely with cloud engineers, data engin",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/flagshippioneeringinc/senior-engineer-data-infrastructure-cambridge-43372",
       "remote": false,
       "tags": [
-        "Engineering"
+        "Computational & Data Sciences"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1795913717,
-      "fetched_at": "2026-11-29T14:40:51.813332",
-      "match_score": 48.58,
+      "posted_at": 1795989324,
+      "fetched_at": "2026-11-29T23:28:36.406582",
+      "match_score": 39.11,
       "score_breakdown": {
-        "semantic_similarity": 0.4638,
-        "semantic_score": 33.58,
-        "location_match": 15,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-11-29T14:41:07.990048"
-    },
-    {
-      "id": "arbeitnow_senior-backend-platform-engineer-all-genders-munich-403868",
-      "title": "Senior Backend & Platform Engineer (all genders)",
-      "company": "Lio",
-      "location": "Munich Office",
-      "description": "<p style=\"min-height:1.5em\"><strong>Build the technical foundation behind enterprise AI.</strong></p><p style=\"min-height:1.5em\">At Lio, we're building the AI workforce for procurement. As a Senior Backend &amp; Platform Engineer, you'll work directly with our CTO to architect, optimize, and scale the systems behind one of Europe's fastest-growing enterprise AI startups.</p><p style=\"min-height:1.5em\">This is a hands-on, senior engineering role at the intersection of backend development, distrib",
-      "url": "https://www.arbeitnow.com/jobs/companies/lio/senior-backend-platform-engineer-all-genders-munich-403868",
-      "remote": false,
-      "tags": [
-        "Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1795880411,
-      "fetched_at": "2026-11-29T14:40:51.814685",
-      "match_score": 39.17,
-      "score_breakdown": {
-        "semantic_similarity": 0.5077,
-        "semantic_score": 39.17,
+        "semantic_similarity": 0.5073,
+        "semantic_score": 39.11,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-11-29T14:41:07.990283"
+      "scored_at": "2026-11-29T23:28:48.333839"
     },
     {
-      "id": "arbeitnow_senior-software-engineer-ai-agents-amsterdam-309311",
-      "title": "Senior Software Engineer, AI Agents",
-      "company": "Datasnipper",
-      "location": "Amsterdam",
-      "description": "<p style=\"min-height:1.5em\">We are looking for a <strong>Senior Software Engineer</strong> to join the <strong>AI Agents Team</strong> at DataSnipper. You will build the intelligence layer that orchestrates the full assurance lifecycle from risk assessment to control testing, evidence gathering, and documentation generation, directly reducing manual effort and accelerating audit outcomes for our customers.</p><p style=\"min-height:1.5em\">This is a hands-on engineering role in a high-caliber team ",
-      "url": "https://www.arbeitnow.nl/jobs/companies/datasnipper/senior-software-engineer-ai-agents-amsterdam-309311",
-      "remote": false,
-      "tags": [
-        "Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1795934430,
-      "fetched_at": "2026-11-29T14:40:51.820995",
-      "match_score": 38.82,
-      "score_breakdown": {
-        "semantic_similarity": 0.505,
-        "semantic_score": 38.82,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-11-29T14:41:07.990896"
-    },
-    {
-      "id": "arbeitnow_senior-staff-ai-engineer-python-levallois-perret-69448",
-      "title": "Senior/Staff AI Engineer - Python (x/f/m)",
-      "company": "Doctolib",
+      "id": "arbeitnow_community-engineer-multiple-roles-and-seniority-levels-paris-325473",
+      "title": "Community Engineer (multiple roles and seniority levels)",
+      "company": "Canonical_Managed_Posts",
       "location": "Paris",
-      "description": "<h2><strong>Set a new pulse for healthcare!</strong></h2><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">We are looking for a <strong>Senior or Senior/Staff AI Engineer</strong> to join our tech team.</p><p style=\"min-height:1.5em\">Your mission will be to build production-grade agentic systems at the heart of Doctolib's AI strategy. You will work in a feature team developing LLM-powered products that improve the daily lives of health professionals and patients, contributing to Doctol",
-      "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/senior-staff-ai-engineer-python-levallois-perret-69448",
+      "description": "&lt;p&gt;Our ambition is to set a standard of excellence when it comes to serving the open source ecosystem. This is your chance to be a part of that as a &lt;strong&gt;Community Engineer at Canonical&lt;/strong&gt;.&lt;/p&gt;\n&lt;p&gt;We are building community management at scale. We have multiple positions available, at different seniority levels.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;All applications and candidates are handled through this single entry point.&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;To i",
+      "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/community-engineer-multiple-roles-and-seniority-levels-paris-325473",
       "remote": false,
       "tags": [
-        "Engineering"
+        "Excellence Engineering"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1795848011,
-      "fetched_at": "2026-11-29T14:40:51.819599",
-      "match_score": 36.46,
+      "posted_at": 1795967735,
+      "fetched_at": "2026-11-29T23:28:36.408532",
+      "match_score": 33.41,
       "score_breakdown": {
-        "semantic_similarity": 0.4472,
-        "semantic_score": 31.46,
-        "location_match": 0,
-        "priority_keywords": 5
-      },
-      "scored_at": "2026-11-29T14:41:07.990751"
-    },
-    {
-      "id": "arbeitnow_senior-embedded-linux-software-engineer-zurich-389672",
-      "title": "Senior Embedded Linux Software Engineer",
-      "company": "Auterion",
-      "location": "Zurich",
-      "description": "&lt;p&gt;Auterion builds a cutting-edge operating system for autonomous robotic systems that empower a diverse range of platforms to perform surveillance, reconnaissance, inspection, mapping and logistics tasks. Our industry-leading software drives the adoption of robotic fleets and is recognized by the U.S. government as the future standard for its drone programs.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;We are looking for a Senior Embedded Linux Software Engineer taking on tasks within the AuterionOS ecos",
-      "url": "https://www.arbeitnow.ch/jobs/companies/auterion/senior-embedded-linux-software-engineer-zurich-389672",
-      "remote": false,
-      "tags": [
-        "Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1795848918,
-      "fetched_at": "2026-11-29T14:40:51.820268",
-      "match_score": 33.73,
-      "score_breakdown": {
-        "semantic_similarity": 0.4651,
-        "semantic_score": 33.73,
+        "semantic_similarity": 0.4625,
+        "semantic_score": 33.41,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-11-29T14:41:07.990839"
-    },
-    {
-      "id": "arbeitnow_remote-software-engineer-clinical-ai-devices-paris-414322",
-      "title": "Software Engineer, Clinical AI Devices",
-      "company": "DeepHealth",
-      "location": "Remote job",
-      "description": "<p class=\"MsoNormal\" style=\"text-align:justify;\"><strong>Job Summary</strong></p><p class=\"MsoNormal\" style=\"text-align:justify;\">In the Clinical AI Devices team, the Software Engineer is primarily responsible for building and maintaining software in the Clinical AI domain, from wrapping deep learning models into containerized medical devices, to integration with other systems. This work spans all of the company's medical devices, across the main radiology modalities: X-Ray, CT, MRI, and Mammogr",
-      "url": "https://www.arbeitnow.fr/jobs/companies/deephealth/remote-software-engineer-clinical-ai-devices-paris-414322",
-      "remote": true,
-      "tags": [
-        "R&D",
-        "Remote"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1795858304,
-      "fetched_at": "2026-11-29T14:40:51.819451",
-      "match_score": 32.76,
-      "score_breakdown": {
-        "semantic_similarity": 0.3395,
-        "semantic_score": 17.76,
-        "location_match": 15,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-11-29T14:41:07.990693"
+      "scored_at": "2026-11-29T23:28:48.334305"
     },
     {
       "id": "remoteok_1138212",
@@ -212,7 +119,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-11-27T03:00:43+00:00",
-      "fetched_at": "2026-11-29T14:40:44.292228",
+      "fetched_at": "2026-11-29T23:28:29.465029",
       "match_score": 32.7,
       "score_breakdown": {
         "semantic_similarity": 0.339,
@@ -220,378 +127,605 @@
         "location_match": 15,
         "priority_keywords": 0
       },
-      "scored_at": "2026-11-29T14:41:07.989463"
+      "scored_at": "2026-11-29T23:28:48.333660"
     },
     {
-      "id": "arbeitnow_ai-software-architect-zurich-481996",
-      "title": "AI Software Architect",
-      "company": "SwissPeak Partners GmbH",
-      "location": "Zurich, Z\u00fcrich, Switzerland",
-      "description": "<p>We are currently looking for an experienced <strong>AI Software Architect</strong> to join our client, a world-leading high-end CAE software company, and contribute to the development of its next-generation application platform.</p><p style=\"min-height: 1.7em;\"></p><p>You will play a key role in shaping the architecture, engineering standards and development practices required to build and operate scalable AI-powered applications.</p><p style=\"min-height: 1.7em;\"></p><p>In this position, you ",
-      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/ai-software-architect-zurich-481996",
-      "remote": false,
-      "tags": [
-        "Data & AI"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1795879899,
-      "fetched_at": "2026-11-29T14:40:51.819842",
-      "match_score": 31.53,
-      "score_breakdown": {
-        "semantic_similarity": 0.4478,
-        "semantic_score": 31.53,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-11-29T14:41:07.990811"
-    },
-    {
-      "id": "arbeitnow_software-engineer-london-60066",
-      "title": "Software Engineer",
-      "company": "Griffin",
-      "location": "London or remote within the UK",
-      "description": "<h2><strong>About Griffin</strong></h2><p style=\"min-height:1.5em\">Hi, we\u2019re Griffin. We\u2019re a fully regulated UK bank that powers the accounts and payments offerings of product-led fintechs and platforms like Uber, Yonder, Prosper, and Sidekick. By doing the heavy lifting behind the scenes, our customers can focus on what they do best - delivering amazing customer experiences.</p><p style=\"min-height:1.5em\">We\u2019ve grown rapidly since our launch in 2024, and today provide the banking backbone behi",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/griffin/software-engineer-london-60066",
-      "remote": false,
-      "tags": [
-        "Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1795956012,
-      "fetched_at": "2026-11-29T14:40:51.815832",
-      "match_score": 30.71,
-      "score_breakdown": {
-        "semantic_similarity": 0.3234,
-        "semantic_score": 15.71,
-        "location_match": 15,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-11-29T14:41:07.990385"
-    },
-    {
-      "id": "arbeitnow_software-engineer-net-woerden-437238",
-      "title": "Software Engineer (.NET)",
-      "company": "CCS Connects",
-      "location": "Woerden, Utrecht, Nederland",
-      "description": "<p class=\"MsoNormal\"><strong>Your Mission</strong></p><p class=\"MsoNormal\"><br>As a Software Engineer at CCS, you'll play a key role in our modernization journey\u2014bridging legacy systems with future-ready solutions. You\u2019ll help deliver innovative, high-quality software that transforms how our clients operate. Modernization is not just about adopting new technologies\u2014it\u2019s about continuously improving how we build, learn, and grow. You love experimenting, learning by doing, and inspiring others to ",
-      "url": "https://www.arbeitnow.nl/jobs/companies/ccs-connects/software-engineer-net-woerden-437238",
-      "remote": false,
-      "tags": [
-        "Development"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1795783907,
-      "fetched_at": "2026-11-29T14:40:51.822514",
-      "match_score": 30.35,
-      "score_breakdown": {
-        "semantic_similarity": 0.4385,
-        "semantic_score": 30.35,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-11-29T14:41:07.991085"
-    },
-    {
-      "id": "arbeitnow_product-engineer-all-genders-munich-92316",
-      "title": "Product Engineer (all genders)",
-      "company": "Lio",
-      "location": "Munich Office",
-      "description": "<p style=\"min-height:1.5em\">You\u2019re not just writing code; you\u2019re building the foundation of Lio\u2019s enterprise AI platform. Your work will power our SaaS and Agent products, making them scalable, reliable, and impactful for global customers. You\u2019ll help translate real-world customer needs into robust technical solutions that drive measurable value.</p><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\">\u00a0</div><h1>What You'll Do</h1><p style=\"min-height:1.5em\">In this role, you will:</p>",
-      "url": "https://www.arbeitnow.com/jobs/companies/lio/product-engineer-all-genders-munich-92316",
-      "remote": false,
-      "tags": [
-        "Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1795880411,
-      "fetched_at": "2026-11-29T14:40:51.814704",
-      "match_score": 26.55,
-      "score_breakdown": {
-        "semantic_similarity": 0.4086,
-        "semantic_score": 26.55,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-11-29T14:41:07.990320"
-    },
-    {
-      "id": "arbeitnow_remote-demo-architect-emea-321592",
-      "title": "Demo Architect, EMEA",
-      "company": "gitlab",
-      "location": "Remote",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected ",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-demo-architect-emea-321592",
-      "remote": true,
-      "tags": [
-        "SA"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1795935323,
-      "fetched_at": "2026-11-29T14:40:51.816784",
-      "match_score": 26.53,
-      "score_breakdown": {
-        "semantic_similarity": 0.2906,
-        "semantic_score": 11.53,
-        "location_match": 15,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-11-29T14:41:07.990411"
-    },
-    {
-      "id": "arbeitnow_senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-stuttgart-139110",
-      "title": "Senior Frontend Developer React/TypeScript \u2013 Designsystem, Web Components, Barrierefreiheit (m/w/d)",
-      "company": "Rockstardevelopers GmbH",
-      "location": "Berlin",
-      "description": "<h3>Wer wir sind</h3>\n<p>Rockstardevelopers, gegr\u00fcndet 2015 in Mannheim, weitere B\u00fcros in Stuttgart und M\u00fcnchen. Wir sind ein Software-Entwickler mit Erfahrung aus hunderten von individuellen Projekten f\u00fcr Enterprise- und Mittelstands-Kunden.</p>\n<p>Kurze Wege, ehrliches Feedback, keine politischen Spielchen. Keine Hierarchie-Ebenen zwischen dir und den Leuten, die Entscheidungen treffen.</p>\n<h3>Das Projekt</h3>\n<p>Du arbeitest im Projektteam eines gro\u00dfen Mobilit\u00e4tsunternehmens an einem Designs",
-      "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-stuttgart-139110",
-      "remote": true,
-      "tags": [
-        "Remote",
-        "Software Development"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1795900651,
-      "fetched_at": "2026-11-29T14:40:56.474986",
-      "match_score": 26.19,
-      "score_breakdown": {
-        "semantic_similarity": 0.3665,
-        "semantic_score": 21.19,
-        "location_match": 0,
-        "priority_keywords": 5
-      },
-      "scored_at": "2026-11-29T14:41:07.991179"
-    },
-    {
-      "id": "arbeitnow_qa-engineer-en-breda-216701",
-      "title": "QA Engineer (EN)",
-      "company": "YoungOnes",
-      "location": "Breda, Noord-Brabant, Netherlands",
-      "description": "<h3><strong><span style=\"color:#000000\">About the role</span></strong></h3><p><span style=\"color:#000000\">At YoungOnes, you make sure our platform delivers on its promise: stable, reliable and free of surprises for the people who use it every day. As a QA Engineer you don't work at the end of the chain, but right in the middle of our development teams. You think along before any code is written, test smartly where it matters, and act as the bridge between development, product and the rest of the",
-      "url": "https://www.arbeitnow.nl/jobs/companies/youngones/qa-engineer-en-breda-216701",
-      "remote": false,
-      "tags": [
-        "Development"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1795793486,
-      "fetched_at": "2026-11-29T14:40:51.822161",
-      "match_score": 23.73,
-      "score_breakdown": {
-        "semantic_similarity": 0.3864,
-        "semantic_score": 23.73,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-11-29T14:41:07.990993"
-    },
-    {
-      "id": "arbeitnow_senior-forward-deployed-engineer-paris-152510",
-      "title": "Senior Forward Deployed Engineer",
-      "company": "UiPath",
+      "id": "arbeitnow_senior-security-operations-engineer-paris-25732",
+      "title": "Senior Security Operations Engineer",
+      "company": "Canonical_Managed_Posts",
       "location": "Paris",
-      "description": "<h1><strong>Life at UiPath</strong></h1><p style=\"min-height:1.5em\">The people at UiPath believe in the transformative power of automation to change how the world works. We\u2019re committed to creating category-leading enterprise software that unleashes that power.</p><p style=\"min-height:1.5em\">To make that happen, we need people who are curious, self-propelled, generous, and genuine. People who love being part of a fast-moving, fast-thinking growth company. And people who care\u2014about each other, ab",
-      "url": "https://www.arbeitnow.fr/jobs/companies/uipath/senior-forward-deployed-engineer-paris-152510",
+      "description": "&lt;p&gt;The Canonical Security Operations team is hiring for a Senior or Staff engineer. The Security Operations team is responsible for designing, building, and operating a world-class Security Operations Center, and the successful candidate will provide leadership, mentorship, expertise, and outstanding individual contributions towards those ends.&lt;/p&gt;\n&lt;p&gt;This role involves aspects of:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Traditional SOC duties - security monitoring, threat hunting, and ",
+      "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/senior-security-operations-engineer-paris-25732",
       "remote": false,
       "tags": [
-        "Engineering"
+        "Excellence Engineering"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1795848014,
-      "fetched_at": "2026-11-29T14:40:51.819550",
-      "match_score": 23.0,
+      "posted_at": 1795967738,
+      "fetched_at": "2026-11-29T23:28:36.408015",
+      "match_score": 25.83,
       "score_breakdown": {
-        "semantic_similarity": 0.3807,
-        "semantic_score": 23.0,
+        "semantic_similarity": 0.403,
+        "semantic_score": 25.83,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-11-29T14:41:07.990726"
+      "scored_at": "2026-11-29T23:28:48.334205"
     },
     {
-      "id": "arbeitnow_senior-intershop-technical-architect-amsterdam-27120",
-      "title": "Senior Intershop\u00a0Technical Architect\u00a0",
-      "company": "Vmlenterprisesolutions",
+      "id": "arbeitnow_senior-security-operations-engineer-amsterdam-54557",
+      "title": "Senior Security Operations Engineer",
+      "company": "Canonical_Managed_Posts",
       "location": "Amsterdam",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h4&gt;&lt;strong&gt;Who We Are&lt;/strong&gt;&lt;/h4&gt;\n&lt;p&gt;WPP Enterprise Solutions designs, builds, and operates the growth systems that competitive businesses rely on. In a world where Al is reshaping how companies drive growth, we lead clients in business transformation and marketing modernization, connecting strategy directly to execution. Our 12,000 experts in engineering and platforms, commerce, consulting, content transformation, CRM, ",
-      "url": "https://www.arbeitnow.nl/jobs/companies/vmlenterprisesolutions/senior-intershop-technical-architect-amsterdam-27120",
+      "description": "&lt;p&gt;The Canonical Security Operations team is hiring for a Senior or Staff engineer. The Security Operations team is responsible for designing, building, and operating a world-class Security Operations Center, and the successful candidate will provide leadership, mentorship, expertise, and outstanding individual contributions towards those ends.&lt;/p&gt;\n&lt;p&gt;This role involves aspects of:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Traditional SOC duties - security monitoring, threat hunting, and ",
+      "url": "https://www.arbeitnow.nl/jobs/companies/canonical-managed-posts/senior-security-operations-engineer-amsterdam-54557",
       "remote": false,
       "tags": [
-        "Technology & Innovation"
+        "Excellence Engineering"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1795784122,
-      "fetched_at": "2026-11-29T14:40:51.822371",
-      "match_score": 22.6,
+      "posted_at": 1795967738,
+      "fetched_at": "2026-11-29T23:28:36.409734",
+      "match_score": 25.83,
       "score_breakdown": {
-        "semantic_similarity": 0.3776,
-        "semantic_score": 22.6,
+        "semantic_similarity": 0.403,
+        "semantic_score": 25.83,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-11-29T14:41:07.991052"
+      "scored_at": "2026-11-29T23:28:48.334541"
     },
     {
-      "id": "arbeitnow_data-engineer-all-genders-munich-bavaria-51886",
-      "title": "Data Engineer (All Genders)",
-      "company": "Skdse",
-      "location": "Munich, Bavaria",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge the future of European and national security through cutting-edge, AI-driven technology and unmatched engineering precision. As a premier defence technology company, our mission is clear: to equip NATO Allies and their partners &amp;nbsp;with next-generation autonomous defence platforms and advanced AI-driven software built to perform in",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/data-engineer-all-genders-munich-bavaria-51886",
+      "id": "arbeitnow_senior-software-engineer-serverless-platform-control-plane-213351",
+      "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+      "company": "Elastic",
+      "location": "",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing a",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/elastic/senior-software-engineer-serverless-platform-control-plane-213351",
       "remote": false,
       "tags": [
-        "Flight Science"
+        "Platform - Control Plane"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1795956921,
-      "fetched_at": "2026-11-29T14:40:51.811888",
-      "match_score": 21.71,
+      "posted_at": 1795978533,
+      "fetched_at": "2026-11-29T23:28:36.406771",
+      "match_score": 25.8,
       "score_breakdown": {
-        "semantic_similarity": 0.3706,
-        "semantic_score": 21.71,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-11-29T14:41:07.989921"
-    },
-    {
-      "id": "arbeitnow_remote-senior-product-engineer-ims-all-genders-berlin-209908",
-      "title": "Senior Product Engineer, IMS (all genders)",
-      "company": "Distribusion Technologies",
-      "location": "Remote job",
-      "description": "<p><strong>About us<br>Distribusion</strong> is the world\u2019s leading ground transportation marketplace and gives travellers seamless access to ground transportation online, from search to ticket purchase. We have built a cutting-edge B2B technology platform that connects bus, rail, and ferry operators in 70+ countries with the biggest online retailers, including Google Maps and <a rel=\"noopener\" target=\"_blank\" href=\"http://Booking.com\">Booking.com</a>. </p><p>We are shaping the future of travel ",
-      "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-senior-product-engineer-ims-all-genders-berlin-209908",
-      "remote": true,
-      "tags": [
-        "Technology",
-        "Remote"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1795933874,
-      "fetched_at": "2026-11-29T14:40:51.812982",
-      "match_score": 20.82,
-      "score_breakdown": {
-        "semantic_similarity": 0.2457,
-        "semantic_score": 5.82,
+        "semantic_similarity": 0.2849,
+        "semantic_score": 10.8,
         "location_match": 15,
         "priority_keywords": 0
       },
-      "scored_at": "2026-11-29T14:41:07.989987"
+      "scored_at": "2026-11-29T23:28:48.333892"
     },
     {
-      "id": "arbeitnow_software-engineer-creatives-team-utrecht-212093",
-      "title": "Software Engineer - Creatives Team",
-      "company": "Channable",
-      "location": "Utrecht, Utrecht, Netherlands",
-      "description": "<h4><span style=\"color:#121317\">What\u2019s in it for you (to start with):</span></h4><ul><li><p><span style=\"color:#121317\">Gross monthly salary ranging from \u20ac 3.600 to \u20ac 5.700 based on a 40-hour work week. This salary range reflects our career framework. Your final role level will be determined throughout the recruitment process, based on alignment with this framework</span></p></li><li><p><span style=\"color:#121317\">8% holiday allowance - 8% of your yearly salary, which is paid together with your ",
-      "url": "https://www.arbeitnow.nl/jobs/companies/channable/software-engineer-creatives-team-utrecht-212093",
+      "id": "arbeitnow_enterprise-account-executive-paris-373689",
+      "title": "Enterprise Account Executive",
+      "company": "Canonical_Managed_Posts",
+      "location": "Paris",
+      "description": "&lt;p&gt;This is a general track role, hiring for opportunities across all levels of seniority in our Sales Teams.&lt;/p&gt;\n&lt;p&gt;Apply here if you believe you possess outstanding revenue generating experience from the Technology industry.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Open source software is the new default in the enterprise, and Canonical is the new challenger to major enterprise software vendors.&lt;/p&gt;\n&lt;p&gt;We deliver better open source from the data center to cloud and edge. Our L",
+      "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/enterprise-account-executive-paris-373689",
       "remote": false,
       "tags": [
-        "Engineering"
+        "Commercial Fast Track"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1795848684,
-      "fetched_at": "2026-11-29T14:40:51.821280",
-      "match_score": 19.16,
+      "posted_at": 1795967735,
+      "fetched_at": "2026-11-29T23:28:36.408420",
+      "match_score": 24.91,
       "score_breakdown": {
-        "semantic_similarity": 0.3505,
-        "semantic_score": 19.16,
+        "semantic_similarity": 0.3957,
+        "semantic_score": 24.91,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-11-29T14:41:07.990964"
+      "scored_at": "2026-11-29T23:28:48.334261"
     },
     {
-      "id": "arbeitnow_software-engineer-embedded-systems-all-genders-munich-bavaria-171919",
-      "title": "Software Engineer \u2013 Embedded Systems (All genders)",
-      "company": "Skdse",
-      "location": "Munich, Bavaria",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge the future of European and national security through cutting-edge, AI-driven technology and unmatched engineering precision. As a premier defence technology company, our mission is clear: to equip NATO Allies and their partners &amp;nbsp;with next-generation autonomous defence platforms and advanced AI-driven software built to perform in",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/software-engineer-embedded-systems-all-genders-munich-bavaria-171919",
+      "id": "arbeitnow_enterprise-account-executive-amsterdam-109325",
+      "title": "Enterprise Account Executive",
+      "company": "Canonical_Managed_Posts",
+      "location": "Amsterdam",
+      "description": "&lt;p&gt;This is a general track role, hiring for opportunities across all levels of seniority in our Sales Teams.&lt;/p&gt;\n&lt;p&gt;Apply here if you believe you possess outstanding revenue generating experience from the Technology industry.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Open source software is the new default in the enterprise, and Canonical is the new challenger to major enterprise software vendors.&lt;/p&gt;\n&lt;p&gt;We deliver better open source from the data center to cloud and edge. Our L",
+      "url": "https://www.arbeitnow.nl/jobs/companies/canonical-managed-posts/enterprise-account-executive-amsterdam-109325",
       "remote": false,
       "tags": [
-        "Ground Control Station"
+        "Commercial Fast Track"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1795956921,
-      "fetched_at": "2026-11-29T14:40:51.811680",
-      "match_score": 17.11,
+      "posted_at": 1795967735,
+      "fetched_at": "2026-11-29T23:28:36.410103",
+      "match_score": 24.91,
       "score_breakdown": {
-        "semantic_similarity": 0.3344,
-        "semantic_score": 17.11,
+        "semantic_similarity": 0.3957,
+        "semantic_score": 24.91,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-11-29T14:41:07.989795"
+      "scored_at": "2026-11-29T23:28:48.334623"
     },
     {
-      "id": "arbeitnow_embedded-controls-software-engineer-the-hague-233662",
-      "title": "Embedded Controls Software Engineer",
-      "company": "DeWarmte",
-      "location": "The Hague",
-      "description": "<p style=\"min-height:1.5em\">At DeWarmte, we develop technology that helps homes move away from gas. Our heat pumps combine hardware, embedded control software, cloud services and data \u2013 and the quality of the software connecting those elements directly determines how well our products perform in customers\u2019 homes.</p><p style=\"min-height:1.5em\"><br />We are looking for an experienced Embedded Controls Software Engineer to develop and evolve the software that operates our heat pumps and, increasin",
-      "url": "https://www.arbeitnow.nl/jobs/companies/dewarmte/embedded-controls-software-engineer-the-hague-233662",
+      "id": "arbeitnow_linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-paris-220430",
+      "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+      "company": "Canonical_Managed_Posts",
+      "location": "Paris",
+      "description": "&lt;p&gt;Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world&#39;s leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ ",
+      "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-paris-220430",
+      "remote": false,
+      "tags": [
+        "Devices Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1795967736,
+      "fetched_at": "2026-11-29T23:28:36.408332",
+      "match_score": 24.35,
+      "score_breakdown": {
+        "semantic_similarity": 0.3913,
+        "semantic_score": 24.35,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-11-29T23:28:48.334241"
+    },
+    {
+      "id": "arbeitnow_linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-amsterdam-485909",
+      "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+      "company": "Canonical_Managed_Posts",
+      "location": "Amsterdam",
+      "description": "&lt;p&gt;Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world&#39;s leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ ",
+      "url": "https://www.arbeitnow.nl/jobs/companies/canonical-managed-posts/linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-amsterdam-485909",
+      "remote": false,
+      "tags": [
+        "Devices Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1795967736,
+      "fetched_at": "2026-11-29T23:28:36.410044",
+      "match_score": 24.35,
+      "score_breakdown": {
+        "semantic_similarity": 0.3913,
+        "semantic_score": 24.35,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-11-29T23:28:48.334603"
+    },
+    {
+      "id": "arbeitnow_senior-software-engineer-backend-paris-208298",
+      "title": "Senior Software Engineer (Backend)",
+      "company": "Canonical_Managed_Posts",
+      "location": "Paris",
+      "description": "&lt;p&gt;Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world&#39;s leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+",
+      "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/senior-software-engineer-backend-paris-208298",
+      "remote": false,
+      "tags": [
+        "SaaS Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1795967738,
+      "fetched_at": "2026-11-29T23:28:36.407928",
+      "match_score": 24.02,
+      "score_breakdown": {
+        "semantic_similarity": 0.3888,
+        "semantic_score": 24.02,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-11-29T23:28:48.334168"
+    },
+    {
+      "id": "arbeitnow_senior-software-engineer-backend-amsterdam-245319",
+      "title": "Senior Software Engineer (Backend)",
+      "company": "Canonical_Managed_Posts",
+      "location": "Amsterdam",
+      "description": "&lt;p&gt;Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world&#39;s leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+",
+      "url": "https://www.arbeitnow.nl/jobs/companies/canonical-managed-posts/senior-software-engineer-backend-amsterdam-245319",
+      "remote": false,
+      "tags": [
+        "SaaS Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1795967738,
+      "fetched_at": "2026-11-29T23:28:36.409644",
+      "match_score": 24.02,
+      "score_breakdown": {
+        "semantic_similarity": 0.3888,
+        "semantic_score": 24.02,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-11-29T23:28:48.334504"
+    },
+    {
+      "id": "arbeitnow_software-engineer-build-platform-london-76366",
+      "title": "Software Engineer - Build Platform",
+      "company": "Optiverus",
+      "location": "London",
+      "description": "&lt;p&gt;At Optiver, the velocity of our software development is a critical part of our competitive advantage. Our ability to compete depends on how quickly new ideas can move from insight to production. The Developer Experience team is a strategic engineering function with a clear mandate: improve the development lifecycle across the company in ways that accelerate delivery and reduce our time to market. We build the tools, systems, and platforms that shape how software is developed at Optiver.",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/optiverus/software-engineer-build-platform-london-76366",
       "remote": false,
       "tags": [
         "Software"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1795869614,
-      "fetched_at": "2026-11-29T14:40:51.821234",
-      "match_score": 16.25,
+      "posted_at": 1795978537,
+      "fetched_at": "2026-11-29T23:28:36.406767",
+      "match_score": 22.94,
       "score_breakdown": {
-        "semantic_similarity": 0.3276,
-        "semantic_score": 16.25,
+        "semantic_similarity": 0.3802,
+        "semantic_score": 22.94,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-11-29T14:41:07.990931"
+      "scored_at": "2026-11-29T23:28:48.333864"
     },
     {
-      "id": "arbeitnow_full-stack-engineer-london-84277",
-      "title": "Full Stack Engineer",
-      "company": "Lindus",
-      "location": "London",
-      "description": "<p style=\"min-height:1.5em\"><strong>\ud83c\udf4aOur mission</strong></p><p style=\"min-height:1.5em\">Great science regularly stalls in the clinic,  not because the science is wrong, but because the company behind it lacks the capital, infrastructure, or focus to take it all the way through. Today\u2019s clinical-stage biopharma model is broken, and as a result promising treatments never reach patients.</p><p style=\"min-height:1.5em\">Our mission is to fix this: we\u2019re building the next generation of biopharma by i",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/lindus/full-stack-engineer-london-84277",
+      "id": "arbeitnow_senior-software-engineer-python-golang-kubernetes-paris-396590",
+      "title": "Senior Software Engineer - Python/Golang - Kubernetes",
+      "company": "Canonical_Managed_Posts",
+      "location": "Paris",
+      "description": "&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world&#39;s leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distribu",
+      "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/senior-software-engineer-python-golang-kubernetes-paris-396590",
       "remote": false,
       "tags": [
-        "Product and Engineering"
+        "Cloud Engineering"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1795934427,
-      "fetched_at": "2026-11-29T14:40:51.817161",
-      "match_score": 15.53,
+      "posted_at": 1795967739,
+      "fetched_at": "2026-11-29T23:28:36.407923",
+      "match_score": 22.91,
       "score_breakdown": {
-        "semantic_similarity": 0.2827,
-        "semantic_score": 10.53,
+        "semantic_similarity": 0.3407,
+        "semantic_score": 17.91,
         "location_match": 0,
         "priority_keywords": 5
       },
-      "scored_at": "2026-11-29T14:41:07.990511"
+      "scored_at": "2026-11-29T23:28:48.334114"
     },
     {
-      "id": "arbeitnow_remote-senior-ai-engineer-java-spring-boot-kafka-zug-zurich-luzern-bern-127031",
-      "title": "Senior AI Engineer (Java / Spring Boot / Kafka)",
-      "company": "QuBit Consulting & Solutions AG",
-      "location": "Homeoffice",
-      "description": "<p>F\u00fcr ein anspruchsvolles, gesch\u00e4ftskritisches Umfeld suchen wir einen erfahrenen <strong>Senior AI Engineer</strong>, der moderne AI-L\u00f6sungen nicht nur konzipiert, sondern erfolgreich produktiv entwickelt, integriert, qualit\u00e4tsgesichert, deployed und betrieben hat.</p><p>Gesucht wird ein ausgewiesener <strong>Hands-on-Experte</strong>, der fundierte AI-Engineering-Kompetenz mit tiefgehender Erfahrung im Java-/Spring-Boot-/Kafka-Ecosystem verbindet und h\u00f6chste Anforderungen an Stabilit\u00e4t, Quali",
-      "url": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-java-spring-boot-kafka-zug-zurich-luzern-bern-127031",
-      "remote": true,
+      "id": "arbeitnow_senior-software-engineer-python-golang-kubernetes-amsterdam-379126",
+      "title": "Senior Software Engineer - Python/Golang - Kubernetes",
+      "company": "Canonical_Managed_Posts",
+      "location": "Amsterdam",
+      "description": "&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world&#39;s leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distribu",
+      "url": "https://www.arbeitnow.nl/jobs/companies/canonical-managed-posts/senior-software-engineer-python-golang-kubernetes-amsterdam-379126",
+      "remote": false,
       "tags": [
-        "AI-Engineering & Adoption",
-        "Remote"
+        "Cloud Engineering"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1795848690,
-      "fetched_at": "2026-11-29T14:40:51.820291",
-      "match_score": 15.11,
+      "posted_at": 1795967739,
+      "fetched_at": "2026-11-29T23:28:36.409639",
+      "match_score": 22.91,
       "score_breakdown": {
-        "semantic_similarity": 0.3187,
-        "semantic_score": 15.11,
+        "semantic_similarity": 0.3407,
+        "semantic_score": 17.91,
+        "location_match": 0,
+        "priority_keywords": 5
+      },
+      "scored_at": "2026-11-29T23:28:48.334435"
+    },
+    {
+      "id": "arbeitnow_embedded-linux-senior-software-engineer-optimisation-paris-170045",
+      "title": "Embedded Linux Senior Software Engineer - Optimisation",
+      "company": "Canonical_Managed_Posts",
+      "location": "Paris",
+      "description": "&lt;p&gt;Work across the full Linux stack from kernel through GUI to optimise Ubuntu, the world\u2019s most widely used Linux desktop and server, for the latest silicon.&lt;/p&gt;\n&lt;p&gt;The role is a fast-paced, problem-solving role that\u2019s challenging yet very exciting. The right candidate must be resourceful, articulate, and able to deliver on a wide variety of solutions across PC and IoT technologies. Our teams partner with specialist engineers from major silicon companies to integrate next-gene",
+      "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/embedded-linux-senior-software-engineer-optimisation-paris-170045",
+      "remote": false,
+      "tags": [
+        "Devices Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1795967735,
+      "fetched_at": "2026-11-29T23:28:36.408422",
+      "match_score": 22.21,
+      "score_breakdown": {
+        "semantic_similarity": 0.3745,
+        "semantic_score": 22.21,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-11-29T14:41:07.990870"
+      "scored_at": "2026-11-29T23:28:48.334286"
+    },
+    {
+      "id": "arbeitnow_senior-software-engineer-digital-workplace-paris-41608",
+      "title": "Senior Software Engineer - Digital Workplace",
+      "company": "Canonical_Managed_Posts",
+      "location": "Paris",
+      "description": "&lt;h3&gt;&amp;nbsp;&lt;/h3&gt;\n&lt;p&gt;Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world&#39;s leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaborati",
+      "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/senior-software-engineer-digital-workplace-paris-41608",
+      "remote": false,
+      "tags": [
+        "Web Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1795967738,
+      "fetched_at": "2026-11-29T23:28:36.407926",
+      "match_score": 21.9,
+      "score_breakdown": {
+        "semantic_similarity": 0.3721,
+        "semantic_score": 21.9,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-11-29T23:28:48.334150"
+    },
+    {
+      "id": "arbeitnow_senior-software-engineer-digital-workplace-amsterdam-410206",
+      "title": "Senior Software Engineer - Digital Workplace",
+      "company": "Canonical_Managed_Posts",
+      "location": "Amsterdam",
+      "description": "&lt;h3&gt;&amp;nbsp;&lt;/h3&gt;\n&lt;p&gt;Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world&#39;s leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaborati",
+      "url": "https://www.arbeitnow.nl/jobs/companies/canonical-managed-posts/senior-software-engineer-digital-workplace-amsterdam-410206",
+      "remote": false,
+      "tags": [
+        "Web Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1795967738,
+      "fetched_at": "2026-11-29T23:28:36.409642",
+      "match_score": 21.9,
+      "score_breakdown": {
+        "semantic_similarity": 0.3721,
+        "semantic_score": 21.9,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-11-29T23:28:48.334470"
+    },
+    {
+      "id": "arbeitnow_senior-web-engineer-paris-78869",
+      "title": "Senior Web Engineer",
+      "company": "Canonical_Managed_Posts",
+      "location": "Paris",
+      "description": "&lt;p&gt;Canonical is a leading provider of open-source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world&#39;s leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of globally distributed collaboration, with 1100+ colleagues in 75",
+      "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/senior-web-engineer-paris-78869",
+      "remote": false,
+      "tags": [
+        "Web Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1795967739,
+      "fetched_at": "2026-11-29T23:28:36.407891",
+      "match_score": 20.95,
+      "score_breakdown": {
+        "semantic_similarity": 0.3646,
+        "semantic_score": 20.95,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-11-29T23:28:48.334077"
+    },
+    {
+      "id": "arbeitnow_senior-web-engineer-amsterdam-204444",
+      "title": "Senior Web Engineer",
+      "company": "Canonical_Managed_Posts",
+      "location": "Amsterdam",
+      "description": "&lt;p&gt;Canonical is a leading provider of open-source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world&#39;s leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of globally distributed collaboration, with 1100+ colleagues in 75",
+      "url": "https://www.arbeitnow.nl/jobs/companies/canonical-managed-posts/senior-web-engineer-amsterdam-204444",
+      "remote": false,
+      "tags": [
+        "Web Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1795967739,
+      "fetched_at": "2026-11-29T23:28:36.409608",
+      "match_score": 20.95,
+      "score_breakdown": {
+        "semantic_similarity": 0.3646,
+        "semantic_score": 20.95,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-11-29T23:28:48.334400"
+    },
+    {
+      "id": "arbeitnow_senior-software-engineer-maas-paris-198551",
+      "title": "Senior Software Engineer - MAAS",
+      "company": "Canonical_Managed_Posts",
+      "location": "Paris",
+      "description": "&lt;p&gt;Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world&#39;s leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+",
+      "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/senior-software-engineer-maas-paris-198551",
+      "remote": false,
+      "tags": [
+        "Cloud Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1795967738,
+      "fetched_at": "2026-11-29T23:28:36.407925",
+      "match_score": 18.93,
+      "score_breakdown": {
+        "semantic_similarity": 0.3487,
+        "semantic_score": 18.93,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-11-29T23:28:48.334132"
+    },
+    {
+      "id": "arbeitnow_senior-software-engineer-maas-amsterdam-113845",
+      "title": "Senior Software Engineer - MAAS",
+      "company": "Canonical_Managed_Posts",
+      "location": "Amsterdam",
+      "description": "&lt;p&gt;Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world&#39;s leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+",
+      "url": "https://www.arbeitnow.nl/jobs/companies/canonical-managed-posts/senior-software-engineer-maas-amsterdam-113845",
+      "remote": false,
+      "tags": [
+        "Cloud Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1795967738,
+      "fetched_at": "2026-11-29T23:28:36.409641",
+      "match_score": 18.93,
+      "score_breakdown": {
+        "semantic_similarity": 0.3487,
+        "semantic_score": 18.93,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-11-29T23:28:48.334453"
+    },
+    {
+      "id": "arbeitnow_telecom-account-executive-london-427592",
+      "title": "Telecom Account Executive",
+      "company": "Canonical_Managed_Posts",
+      "location": "London",
+      "description": "&lt;p&gt;We are looking for Telecom account executives with particular interest in these markets:&lt;/p&gt;\n&lt;p&gt;Middle East,&amp;nbsp;DACH region, Nordics, Eastern Europe, USA.&lt;/p&gt;\n&lt;p&gt;For these roles, it is also preferable to be fluent in the local language.&lt;/p&gt;\n&lt;p&gt;Open source software is the new default in the enterprise, and Canonical is the new challenger to major enterprise software vendors.&lt;/p&gt;\n&lt;p&gt;We deliver better open source from the data center to",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/canonical-managed-posts/telecom-account-executive-london-427592",
+      "remote": false,
+      "tags": [
+        "Commercial Fast Track"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1795967740,
+      "fetched_at": "2026-11-29T23:28:36.407532",
+      "match_score": 18.2,
+      "score_breakdown": {
+        "semantic_similarity": 0.343,
+        "semantic_score": 18.2,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-11-29T23:28:48.333960"
+    },
+    {
+      "id": "arbeitnow_telecom-account-executive-paris-154271",
+      "title": "Telecom Account Executive",
+      "company": "Canonical_Managed_Posts",
+      "location": "Paris",
+      "description": "&lt;p&gt;We are looking for Telecom account executives with particular interest in these markets:&lt;/p&gt;\n&lt;p&gt;Middle East,&amp;nbsp;DACH region, Nordics, Eastern Europe, USA.&lt;/p&gt;\n&lt;p&gt;For these roles, it is also preferable to be fluent in the local language.&lt;/p&gt;\n&lt;p&gt;Open source software is the new default in the enterprise, and Canonical is the new challenger to major enterprise software vendors.&lt;/p&gt;\n&lt;p&gt;We deliver better open source from the data center to",
+      "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/telecom-account-executive-paris-154271",
+      "remote": false,
+      "tags": [
+        "Commercial Fast Track"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1795967739,
+      "fetched_at": "2026-11-29T23:28:36.407762",
+      "match_score": 18.2,
+      "score_breakdown": {
+        "semantic_similarity": 0.343,
+        "semantic_score": 18.2,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-11-29T23:28:48.334019"
+    },
+    {
+      "id": "arbeitnow_telecom-account-executive-amsterdam-295738",
+      "title": "Telecom Account Executive",
+      "company": "Canonical_Managed_Posts",
+      "location": "Amsterdam",
+      "description": "&lt;p&gt;We are looking for Telecom account executives with particular interest in these markets:&lt;/p&gt;\n&lt;p&gt;Middle East,&amp;nbsp;DACH region, Nordics, Eastern Europe, USA.&lt;/p&gt;\n&lt;p&gt;For these roles, it is also preferable to be fluent in the local language.&lt;/p&gt;\n&lt;p&gt;Open source software is the new default in the enterprise, and Canonical is the new challenger to major enterprise software vendors.&lt;/p&gt;\n&lt;p&gt;We deliver better open source from the data center to",
+      "url": "https://www.arbeitnow.nl/jobs/companies/canonical-managed-posts/telecom-account-executive-amsterdam-295738",
+      "remote": false,
+      "tags": [
+        "Commercial Fast Track"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1795967739,
+      "fetched_at": "2026-11-29T23:28:36.409498",
+      "match_score": 18.2,
+      "score_breakdown": {
+        "semantic_similarity": 0.343,
+        "semantic_score": 18.2,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-11-29T23:28:48.334346"
+    },
+    {
+      "id": "arbeitnow_senior-juju-software-engineer-go-paris-343450",
+      "title": "Senior Juju Software Engineer (Go)",
+      "company": "Canonical_Managed_Posts",
+      "location": "Paris",
+      "description": "&lt;p&gt;Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world&#39;s leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+",
+      "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/senior-juju-software-engineer-go-paris-343450",
+      "remote": false,
+      "tags": [
+        "Charm Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1795967737,
+      "fetched_at": "2026-11-29T23:28:36.408134",
+      "match_score": 16.28,
+      "score_breakdown": {
+        "semantic_similarity": 0.3279,
+        "semantic_score": 16.28,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-11-29T23:28:48.334222"
+    },
+    {
+      "id": "arbeitnow_senior-juju-software-engineer-go-amsterdam-179574",
+      "title": "Senior Juju Software Engineer (Go)",
+      "company": "Canonical_Managed_Posts",
+      "location": "Amsterdam",
+      "description": "&lt;p&gt;Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world&#39;s leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+",
+      "url": "https://www.arbeitnow.nl/jobs/companies/canonical-managed-posts/senior-juju-software-engineer-go-amsterdam-179574",
+      "remote": false,
+      "tags": [
+        "Charm Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1795967737,
+      "fetched_at": "2026-11-29T23:28:36.409835",
+      "match_score": 16.28,
+      "score_breakdown": {
+        "semantic_similarity": 0.3279,
+        "semantic_score": 16.28,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-11-29T23:28:48.334559"
+    },
+    {
+      "id": "arbeitnow_senior-site-reliability-engineer-paris-88702",
+      "title": "Senior Site Reliability Engineer",
+      "company": "Canonical_Managed_Posts",
+      "location": "Paris",
+      "description": "&lt;p&gt;Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world&#39;s leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ ",
+      "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/senior-site-reliability-engineer-paris-88702",
+      "remote": false,
+      "tags": [
+        "SaaS Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1795967738,
+      "fetched_at": "2026-11-29T23:28:36.407993",
+      "match_score": 16.17,
+      "score_breakdown": {
+        "semantic_similarity": 0.327,
+        "semantic_score": 16.17,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-11-29T23:28:48.334186"
+    },
+    {
+      "id": "arbeitnow_senior-site-reliability-engineer-amsterdam-255580",
+      "title": "Senior Site Reliability Engineer",
+      "company": "Canonical_Managed_Posts",
+      "location": "Amsterdam",
+      "description": "&lt;p&gt;Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world&#39;s leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ ",
+      "url": "https://www.arbeitnow.nl/jobs/companies/canonical-managed-posts/senior-site-reliability-engineer-amsterdam-255580",
+      "remote": false,
+      "tags": [
+        "SaaS Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1795967738,
+      "fetched_at": "2026-11-29T23:28:36.409713",
+      "match_score": 16.17,
+      "score_breakdown": {
+        "semantic_similarity": 0.327,
+        "semantic_score": 16.17,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-11-29T23:28:48.334523"
     },
     {
       "id": "remoteok_1138173",
@@ -606,7 +740,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-11-26T07:40:15+00:00",
-      "fetched_at": "2026-11-29T14:40:44.292242",
+      "fetched_at": "2026-11-29T23:28:29.465040",
       "match_score": 15.0,
       "score_breakdown": {
         "semantic_similarity": 0.1576,
@@ -614,100 +748,122 @@
         "location_match": 15,
         "priority_keywords": 0
       },
-      "scored_at": "2026-11-29T14:41:07.989660"
+      "scored_at": "2026-11-29T23:28:48.333721"
     },
     {
-      "id": "arbeitnow_senior-staff-platform-engineer-berlin-329053",
-      "title": "Senior/Staff Platform Engineer (m/f/x)",
-      "company": "Cortea AI",
-      "location": "Berlin",
-      "description": "<h1><strong>Your Role</strong></h1><p style=\"min-height:1.5em\">We ship fast, and we intend to keep shipping fast. The consequence is that our system is outgrowing the amount of deliberate design that went into it. We run AI agents over customer documents in a domain where being wrong is expensive, and a lot of the load-bearing decisions about how those fit together are still implicit.</p><p style=\"min-height:1.5em\">You will be making those decisions explicit and then making them hold. That means",
-      "url": "https://www.arbeitnow.com/jobs/companies/cortea-ai/senior-staff-platform-engineer-berlin-329053",
+      "id": "arbeitnow_forward-deployed-engineer-london-285781",
+      "title": "Forward Deployed Engineer",
+      "company": "Monday.com",
+      "location": "London",
+      "description": "<p style=\"min-height:1.5em\"><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"http://monday.com\">monday.com</a> is the AI work platform powering the most ambitious teams. 250,000+ customers across departments use us to bring people, workflows, and AI agents together on one flexible platform where AI doesn't just assist, it executes. We move fast, build things that matter, and foster an ownership-driven culture where you're empowered to shape how organizations work and outpace their com",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/mondaycom/forward-deployed-engineer-london-285781",
+      "remote": false,
+      "tags": [
+        "Delivery & Solutions"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1795977619,
+      "fetched_at": "2026-11-29T23:28:36.407176",
+      "match_score": 12.44,
+      "score_breakdown": {
+        "semantic_similarity": 0.2977,
+        "semantic_score": 12.44,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-11-29T23:28:48.333912"
+    },
+    {
+      "id": "arbeitnow_ai-engineer-agentic-london-372631",
+      "title": "AI Engineer (Agentic)",
+      "company": "Coreweaveu",
+      "location": "London",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;div&gt;\n&lt;div&gt;\n&lt;div class=&quot;gmail_quote&quot;&gt;\n&lt;div&gt;\n&lt;div&gt;&lt;span id=&quot;m_-113912706363268805m_-2746164444908759431gmail-docs-internal-guid-131e4fb0-7fff-b4e9-ff50-e8cf32449b1b&quot;&gt;CoreWeave is The Essential Cloud for AI\u2122. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence. Trusted by leading AI labs, startups,",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/coreweaveu/ai-engineer-agentic-london-372631",
+      "remote": false,
+      "tags": [
+        "Monolith T&I"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1795989329,
+      "fetched_at": "2026-11-29T23:28:36.406446",
+      "match_score": 11.9,
+      "score_breakdown": {
+        "semantic_similarity": 0.2935,
+        "semantic_score": 11.9,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-11-29T23:28:48.333806"
+    },
+    {
+      "id": "arbeitnow_machine-learning-engineer-london-86434",
+      "title": "Machine Learning Engineer",
+      "company": "Senior Software Engineer (Typescript / Backend) - AI/ML",
+      "location": "United Kingdom",
+      "description": "<p style=\"min-height:1.5em\">Recognised on the 2025 Forbes Cloud 100 list, ClickHouse is one of the most innovative and fast-growing private cloud companies. With more than 3,000 customers and ARR that has grown over 250 percent year over year, ClickHouse leads the market in real-time analytics, data warehousing, observability, and AI workloads.</p><p style=\"min-height:1.5em\">The company\u2019s sustained, accelerating momentum was recently validated by a $400M Series D financing round. Over the past t",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/senior-software-engineer-typescript-backend-aiml/machine-learning-engineer-london-86434",
       "remote": false,
       "tags": [
         "Engineering"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1795880411,
-      "fetched_at": "2026-11-29T14:40:51.814582",
-      "match_score": 14.95,
+      "posted_at": 1795977618,
+      "fetched_at": "2026-11-29T23:28:36.407217",
+      "match_score": 11.31,
       "score_breakdown": {
-        "semantic_similarity": 0.3174,
-        "semantic_score": 14.95,
+        "semantic_similarity": 0.2889,
+        "semantic_score": 11.31,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-11-29T14:41:07.990233"
+      "scored_at": "2026-11-29T23:28:48.333938"
     },
     {
-      "id": "arbeitnow_operations-planning-analytics-lead-all-genders-munich-bavaria-353425",
-      "title": "Operations Planning & Analytics Lead (All genders)",
-      "company": "Skdse",
-      "location": "Munich, Bavaria",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge the future of European and national security through cutting-edge, AI-driven technology and unmatched engineering precision. As a premier defence technology company, our mission is clear: to equip NATO Allies and their partners &amp;nbsp;with next-generation autonomous defence platforms and advanced AI-driven software built to perform in",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/operations-planning-analytics-lead-all-genders-munich-bavaria-353425",
+      "id": "arbeitnow_senior-jira-administrator-paris-496390",
+      "title": "Senior Jira Administrator",
+      "company": "Canonical_Managed_Posts",
+      "location": "Paris",
+      "description": "&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Canonical is a leading provider of open-source software and operating systems for global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world&#39;s leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed",
+      "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/senior-jira-administrator-paris-496390",
       "remote": false,
       "tags": [
-        "Operations Excellence"
+        "Excellence Engineering"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1795956921,
-      "fetched_at": "2026-11-29T14:40:51.811794",
-      "match_score": 13.69,
+      "posted_at": 1795967737,
+      "fetched_at": "2026-11-29T23:28:37.550430",
+      "match_score": 11.2,
       "score_breakdown": {
-        "semantic_similarity": 0.3075,
-        "semantic_score": 13.69,
+        "semantic_similarity": 0.288,
+        "semantic_score": 11.2,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-11-29T14:41:07.989862"
+      "scored_at": "2026-11-29T23:28:48.334641"
     },
     {
-      "id": "arbeitnow_value-engineering-all-genders-munich-360114",
-      "title": "Value Engineering (all genders)",
-      "company": "Lio",
-      "location": "Munich Office",
-      "description": "<p style=\"min-height:1.5em\"><strong>The Opportunity</strong></p><p style=\"min-height:1.5em\">AI is fundamentally changing how enterprises operate.</p><p style=\"min-height:1.5em\">As AI agents become capable of executing increasingly complex workflows, enterprise customers expect more than presentations\u2014they want to see working solutions inside their own environments.</p><p style=\"min-height:1.5em\">At Lio, we're building <em>the</em> AI workforce for procurement.</p><p style=\"min-height:1.5em\">As a",
-      "url": "https://www.arbeitnow.com/jobs/companies/lio/value-engineering-all-genders-munich-360114",
+      "id": "arbeitnow_senior-jira-administrator-amsterdam-170996",
+      "title": "Senior Jira Administrator",
+      "company": "Canonical_Managed_Posts",
+      "location": "Amsterdam",
+      "description": "&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Canonical is a leading provider of open-source software and operating systems for global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world&#39;s leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed",
+      "url": "https://www.arbeitnow.nl/jobs/companies/canonical-managed-posts/senior-jira-administrator-amsterdam-170996",
       "remote": false,
       "tags": [
-        "Engineering"
+        "Excellence Engineering"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1795880411,
-      "fetched_at": "2026-11-29T14:40:51.814737",
-      "match_score": 12.49,
+      "posted_at": 1795967737,
+      "fetched_at": "2026-11-29T23:28:37.552218",
+      "match_score": 11.2,
       "score_breakdown": {
-        "semantic_similarity": 0.2981,
-        "semantic_score": 12.49,
+        "semantic_similarity": 0.288,
+        "semantic_score": 11.2,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-11-29T14:41:07.990351"
-    },
-    {
-      "id": "arbeitnow_software-engineer-backend-security-und-infrastruktur-100-remote-berlin-432356",
-      "title": "Software Engineer (m/w/d) Backend, Security und Infrastruktur, 100 % remote",
-      "company": "ALPHA Software GmbH",
-      "location": "Berlin",
-      "description": "<p>Du entwickelst mit Claude und verstehst trotzdem jede Zeile, die du live bringst. Genau dich suchen wir.</p><p>Die ALPHA Software GmbH digitalisiert die Erstellung von Geb\u00e4udeunterlagen f\u00fcr Immobilienprofis. \u00dcber unsere Bestellplattform beauftragen Kunden bei uns Grundrisse, Wohnfl\u00e4chenberechnungen und weitere Unterlagen zu ihren Geb\u00e4uden. Schnell, genau und immer in der gleichen Qualit\u00e4t.</p><p>Unsere Plattform und alle internen Tools laufen auf Bubble.io, dort kommen auch fast alle Schnitts",
-      "url": "https://www.arbeitnow.com/jobs/companies/alpha-software-gmbh/software-engineer-backend-security-und-infrastruktur-100-remote-berlin-432356",
-      "remote": true,
-      "tags": [
-        "Remote",
-        "Software Development"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1795887047,
-      "fetched_at": "2026-11-29T14:40:51.814303",
-      "match_score": 11.55,
-      "score_breakdown": {
-        "semantic_similarity": 0.2907,
-        "semantic_score": 11.55,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-11-29T14:41:07.990160"
+      "scored_at": "2026-11-29T23:28:48.334659"
     },
     {
       "id": "remoteok_1138211",
@@ -722,7 +878,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-11-27T02:41:10+00:00",
-      "fetched_at": "2026-11-29T14:40:44.292231",
+      "fetched_at": "2026-11-29T23:28:29.465031",
       "match_score": 10.94,
       "score_breakdown": {
         "semantic_similarity": 0.286,
@@ -730,192 +886,191 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-11-29T14:41:07.989504"
+      "scored_at": "2026-11-29T23:28:48.333691"
     },
     {
-      "id": "arbeitnow_embedded-software-architect-h-f-paris-483592",
-      "title": "Embedded Software Architect H/F",
-      "company": "Marsorobotics",
-      "location": "Paris",
-      "description": "<p style=\"min-height:1.5em\">At Marso, as an <strong>Embedded Software Architect</strong>, you will define and own the architecture of the software that runs on the Marso robot: from real-time control and hardware interfaces to the middleware that hosts perception, autonomy and manipulation. You will make sure the robot's software is reliable, safe, maintainable and ready to scale to a growing fleet.</p><p style=\"min-height:1.5em\"></p><h1><strong>Responsibilities</strong></h1><ul style=\"min-heigh",
-      "url": "https://www.arbeitnow.fr/jobs/companies/marsorobotics/embedded-software-architect-h-f-paris-483592",
+      "id": "arbeitnow_manager-people-analytics-amsterdam-138543",
+      "title": "Manager, People Analytics",
+      "company": "Canonical_Managed_Posts",
+      "location": "Amsterdam",
+      "description": "&lt;p&gt;The Workplace Engineering function sits at the intersection of traditional HR analytics and modern Product Engineering. We transform raw workforce data into a suite of &quot;People Products&quot; that drive high performance. We don\u2019t just &quot;report&quot; on what happened; we engineer the tools and insights that determine what happens next.&lt;/p&gt;\n&lt;p&gt;This new role will report directly to the Global Head of Workplace Engineering, and sits within our Data discipline inside of o",
+      "url": "https://www.arbeitnow.nl/jobs/companies/canonical-managed-posts/manager-people-analytics-amsterdam-138543",
       "remote": false,
       "tags": [
-        "Engineering"
+        "People"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1795858817,
-      "fetched_at": "2026-11-29T14:40:51.819399",
-      "match_score": 10.58,
+      "posted_at": 1795967736,
+      "fetched_at": "2026-11-29T23:28:36.410043",
+      "match_score": 8.12,
       "score_breakdown": {
-        "semantic_similarity": 0.2831,
-        "semantic_score": 10.58,
+        "semantic_similarity": 0.2638,
+        "semantic_score": 8.12,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-11-29T14:41:07.990669"
+      "scored_at": "2026-11-29T23:28:48.334584"
     },
     {
-      "id": "arbeitnow_member-of-scientific-staff-product-london-413335",
-      "title": "Member of Scientific Staff, Product",
-      "company": "Ai Bio",
+      "id": "arbeitnow_senior-software-engineer-python-mongodb-paris-437105",
+      "title": "Senior Software Engineer - Python/MongoDB",
+      "company": "Canonical_Managed_Posts",
+      "location": "Paris",
+      "description": "&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;We&#39;re enabling high-performing, rock-solid MongoDB deployments on any cloud or platform our customers choose. We want to create the world&#39;s best open source analog to MongoDB Altas or Amazon DocumentDB, which can be owned, controlled and operated by end-users on their own multi-cloud or on-premise environments.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Canonical is looking for an experienced Py",
+      "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/senior-software-engineer-python-mongodb-paris-437105",
+      "remote": false,
+      "tags": [
+        "Charm Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1795967739,
+      "fetched_at": "2026-11-29T23:28:36.407921",
+      "match_score": 7.05,
+      "score_breakdown": {
+        "semantic_similarity": 0.2161,
+        "semantic_score": 2.05,
+        "location_match": 0,
+        "priority_keywords": 5
+      },
+      "scored_at": "2026-11-29T23:28:48.334095"
+    },
+    {
+      "id": "arbeitnow_senior-software-engineer-python-mongodb-amsterdam-180351",
+      "title": "Senior Software Engineer - Python/MongoDB",
+      "company": "Canonical_Managed_Posts",
+      "location": "Amsterdam",
+      "description": "&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;We&#39;re enabling high-performing, rock-solid MongoDB deployments on any cloud or platform our customers choose. We want to create the world&#39;s best open source analog to MongoDB Altas or Amazon DocumentDB, which can be owned, controlled and operated by end-users on their own multi-cloud or on-premise environments.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Canonical is looking for an experienced Py",
+      "url": "https://www.arbeitnow.nl/jobs/companies/canonical-managed-posts/senior-software-engineer-python-mongodb-amsterdam-180351",
+      "remote": false,
+      "tags": [
+        "Charm Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1795967739,
+      "fetched_at": "2026-11-29T23:28:36.409637",
+      "match_score": 7.05,
+      "score_breakdown": {
+        "semantic_similarity": 0.2161,
+        "semantic_score": 2.05,
+        "location_match": 0,
+        "priority_keywords": 5
+      },
+      "scored_at": "2026-11-29T23:28:48.334417"
+    },
+    {
+      "id": "arbeitnow_software-alliance-ecosystem-manager-paris-499472",
+      "title": "Software Alliance Ecosystem Manager",
+      "company": "Canonical_Managed_Posts",
+      "location": "Paris",
+      "description": "&lt;p&gt;The Software Alliances team at Canonical works with leading software companies to optimize and enable their products with Ubuntu and other Canonical software, for instance our AI offerings. We develop joint product roadmaps, drive delivery, and formulate go-to-market plans, content and processes, enabling differentiated offerings and robust product life-cycle support anchored to best-in-class Canonical products. Enterprises are able to receive the benefits of open source, securely maint",
+      "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/software-alliance-ecosystem-manager-paris-499472",
+      "remote": false,
+      "tags": [
+        "Alliances"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1795967739,
+      "fetched_at": "2026-11-29T23:28:36.407855",
+      "match_score": 1.74,
+      "score_breakdown": {
+        "semantic_similarity": 0.2137,
+        "semantic_score": 1.74,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-11-29T23:28:48.334056"
+    },
+    {
+      "id": "arbeitnow_software-alliance-ecosystem-manager-amsterdam-406994",
+      "title": "Software Alliance Ecosystem Manager",
+      "company": "Canonical_Managed_Posts",
+      "location": "Amsterdam",
+      "description": "&lt;p&gt;The Software Alliances team at Canonical works with leading software companies to optimize and enable their products with Ubuntu and other Canonical software, for instance our AI offerings. We develop joint product roadmaps, drive delivery, and formulate go-to-market plans, content and processes, enabling differentiated offerings and robust product life-cycle support anchored to best-in-class Canonical products. Enterprises are able to receive the benefits of open source, securely maint",
+      "url": "https://www.arbeitnow.nl/jobs/companies/canonical-managed-posts/software-alliance-ecosystem-manager-amsterdam-406994",
+      "remote": false,
+      "tags": [
+        "Alliances"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1795967739,
+      "fetched_at": "2026-11-29T23:28:36.409579",
+      "match_score": 1.74,
+      "score_breakdown": {
+        "semantic_similarity": 0.2137,
+        "semantic_score": 1.74,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-11-29T23:28:48.334382"
+    },
+    {
+      "id": "arbeitnow_software-alliances-director-emea-london-283589",
+      "title": "Software Alliances Director, EMEA",
+      "company": "Canonical_Managed_Posts",
       "location": "London",
-      "description": "<p style=\"min-height:1.5em\">LOCATION: King's Cross, London \u00b7 PATTERN: In person most of the week</p><p style=\"min-height:1.5em\"></p><h1>The opportunity</h1><p style=\"min-height:1.5em\">We're a stealth startup in AI and bio, building infrastructure for data generation. The team is small and elite, the problems are hard, and the foundations are being laid right now. You'd help write them from the first line, with real ownership and a direct line to the founders.</p><p style=\"min-height:1.5em\">Our s",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ai-bio/member-of-scientific-staff-product-london-413335",
+      "description": "&lt;p&gt;The Software Alliances team at Canonical works with leading software companies to optimize and enable their products with Ubuntu and other Canonical software, for instance our AI offerings. We develop joint product roadmaps, drive delivery, and formulate go-to-market plans, content and processes, enabling differentiated offerings and robust product life-cycle support anchored to best-in-class Canonical products. Enterprises are able to receive the benefits of open source, securely maint",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/canonical-managed-posts/software-alliances-director-emea-london-283589",
       "remote": false,
       "tags": [
-        "Science"
+        "Alliances"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1795934426,
-      "fetched_at": "2026-11-29T14:40:51.817230",
-      "match_score": 10.29,
+      "posted_at": 1795967740,
+      "fetched_at": "2026-11-29T23:28:36.407589",
+      "match_score": 1.05,
       "score_breakdown": {
-        "semantic_similarity": 0.2809,
-        "semantic_score": 10.29,
+        "semantic_similarity": 0.2082,
+        "semantic_score": 1.05,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-11-29T14:41:07.990544"
+      "scored_at": "2026-11-29T23:28:48.333980"
     },
     {
-      "id": "arbeitnow_senior-software-engineer-ai-native-engineering-xtm-foundation-france-305182",
-      "title": "Senior Software Engineer \u2014 AI-Native Engineering (XTM Foundation)",
-      "company": "Filigran",
-      "location": "France",
-      "description": "<h2>\ud83c\udf00 The Company</h2><p style=\"min-height:1.5em\"><strong>Founded in 2022, Filigran is a global cybersecurity company on a mission to empower defense teams to be proactive through open-source solutions that uncover threats and drive action.</strong></p><p style=\"min-height:1.5em\">Filigran stands out in the cybersecurity ecosystem through its open-source, AI-powered and threat-informed approach to Continuous Threat Exposure Management (CTEM). Our eXtended Threat Management (XTM) platform brings t",
-      "url": "https://www.arbeitnow.fr/jobs/companies/filigran/senior-software-engineer-ai-native-engineering-xtm-foundation-france-305182",
-      "remote": false,
-      "tags": [
-        "Research & Development"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1795880413,
-      "fetched_at": "2026-11-29T14:40:51.818930",
-      "match_score": 7.82,
-      "score_breakdown": {
-        "semantic_similarity": 0.2615,
-        "semantic_score": 7.82,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-11-29T14:41:07.990641"
-    },
-    {
-      "id": "arbeitnow_tactical-data-link-expert-all-genders-munich-bavaria-238865",
-      "title": "Tactical Data Link Expert (All Genders)",
-      "company": "Skdse",
-      "location": "Munich, Bavaria",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge the future of European and national security through cutting-edge, AI-driven technology and unmatched engineering precision. As a premier defence technology company, our mission is clear: to equip NATO Allies and their partners &amp;nbsp;with next-generation autonomous defence platforms and advanced AI-driven software built to perform in",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/tactical-data-link-expert-all-genders-munich-bavaria-238865",
-      "remote": false,
-      "tags": [
-        "Ground Control Station"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1795956921,
-      "fetched_at": "2026-11-29T14:40:52.960003",
-      "match_score": 5.07,
-      "score_breakdown": {
-        "semantic_similarity": 0.2399,
-        "semantic_score": 5.07,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-11-29T14:41:07.991144"
-    },
-    {
-      "id": "arbeitnow_software-engineer-ii-backend-london-174625",
-      "title": "Software Engineer-II  Backend",
-      "company": "Socure",
-      "location": "Hybrid - London",
-      "description": "<h2><strong>Why Socure?</strong></h2><p style=\"min-height:1.5em\">Socure is building the identity trust infrastructure for the digital economy \u2014 verifying 100% of good identities in real time and stopping fraud before it starts. The mission is big, the problems are complex, and the impact is felt by businesses, governments, and millions of people every day.</p><p style=\"min-height:1.5em\">We hire people who want that level of responsibility. People who move fast, think critically, act like owners,",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/socure/software-engineer-ii-backend-london-174625",
-      "remote": false,
-      "tags": [
-        "Tech"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1795934423,
-      "fetched_at": "2026-11-29T14:40:51.817412",
-      "match_score": 4.73,
-      "score_breakdown": {
-        "semantic_similarity": 0.2372,
-        "semantic_score": 4.73,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-11-29T14:41:07.990579"
-    },
-    {
-      "id": "arbeitnow_qa-engineer-nl-breda-74273",
-      "title": "QA Engineer (NL)",
-      "company": "YoungOnes",
-      "location": "Breda, Noord-Brabant, Netherlands",
-      "description": "<h4><strong><span style=\"color:#000000\">Over de rol</span></strong></h4><p><span style=\"color:#000000\">Bij YoungOnes zorg jij ervoor dat ons platform doet wat het belooft: stabiel, betrouwbaar en zonder verrassingen voor de mensen die het elke dag gebruiken. Als QA Engineer werk je niet aan het eind van de keten, maar middenin onze ontwikkelteams. Je denkt mee v\u00f3\u00f3rdat er code geschreven wordt, test slim waar het telt en bent de brug tussen development, product en de rest van het bedrijf als het ",
-      "url": "https://www.arbeitnow.nl/jobs/companies/youngones/qa-engineer-nl-breda-74273",
-      "remote": false,
-      "tags": [
-        "Development"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1795793486,
-      "fetched_at": "2026-11-29T14:40:51.822226",
-      "match_score": 3.23,
-      "score_breakdown": {
-        "semantic_similarity": 0.2254,
-        "semantic_score": 3.23,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-11-29T14:41:07.991026"
-    },
-    {
-      "id": "arbeitnow_remote-senior-ai-engineer-kunden-service-bern-487704",
-      "title": "Senior AI Engineer Kunden-Service",
-      "company": "QuBit Consulting & Solutions AG",
-      "location": "Homeoffice",
-      "description": "<p>F\u00fcr ein anspruchsvolles, gesch\u00e4ftskritisches Umfeld bei einem f\u00fchrenden Schweizer Finanzdienstleister suchen wir einen erfahrenen <strong>AI Engineer</strong>, der moderne Generative-AI-L\u00f6sungen nicht nur konzipiert, sondern erfolgreich produktiv entwickelt, integriert, qualit\u00e4tsgesichert, deployed und betrieben hat.</p><p>Im Zentrum stehen intelligente <strong>Chat- und Voicebots</strong>, die Weiterentwicklung des digitalen Kundenservice sowie die Automatisierung von Gesch\u00e4ftsprozessen durc",
-      "url": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-kunden-service-bern-487704",
-      "remote": true,
-      "tags": [
-        "AI-Engineering & Adoption",
-        "Remote"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1795933881,
-      "fetched_at": "2026-11-29T14:40:51.819755",
-      "match_score": 3.06,
-      "score_breakdown": {
-        "semantic_similarity": 0.2241,
-        "semantic_score": 3.06,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-11-29T14:41:07.990784"
-    },
-    {
-      "id": "arbeitnow_senior-software-engineer-understanding-paris-423133",
-      "title": "Senior Software Engineer, Understanding",
-      "company": "Algolia",
+      "id": "arbeitnow_software-alliances-director-emea-paris-369619",
+      "title": "Software Alliances Director, EMEA",
+      "company": "Canonical_Managed_Posts",
       "location": "Paris",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;div&gt;&lt;span id=&quot;m_8220454926977230902gmail-docs-internal-guid-9a9f34f4-7fff-014a-c97c-98ca90610a47&quot;&gt;Algolia is the retrieval intelligence layer that turns intent into trusted, decision-grade outcomes. Powering more than 1.7 trillion queries a year for over 18,000 customers with millisecond latency and 99.999% reliability, we are the recognized leader for Search and Product Discovery by top industry analyst firms. The Algolia platfor",
-      "url": "https://www.arbeitnow.fr/jobs/companies/algolia/senior-software-engineer-understanding-paris-423133",
+      "description": "&lt;p&gt;The Software Alliances team at Canonical works with leading software companies to optimize and enable their products with Ubuntu and other Canonical software, for instance our AI offerings. We develop joint product roadmaps, drive delivery, and formulate go-to-market plans, content and processes, enabling differentiated offerings and robust product life-cycle support anchored to best-in-class Canonical products. Enterprises are able to receive the benefits of open source, securely maint",
+      "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/software-alliances-director-emea-paris-369619",
       "remote": false,
       "tags": [
-        "R&D"
+        "Alliances"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1795913714,
-      "fetched_at": "2026-11-29T14:40:51.818451",
-      "match_score": 1.03,
+      "posted_at": 1795967739,
+      "fetched_at": "2026-11-29T23:28:36.407830",
+      "match_score": 1.05,
       "score_breakdown": {
-        "semantic_similarity": 0.2081,
-        "semantic_score": 1.03,
+        "semantic_similarity": 0.2082,
+        "semantic_score": 1.05,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-11-29T14:41:07.990605"
+      "scored_at": "2026-11-29T23:28:48.334038"
+    },
+    {
+      "id": "arbeitnow_software-alliances-director-emea-amsterdam-303770",
+      "title": "Software Alliances Director, EMEA",
+      "company": "Canonical_Managed_Posts",
+      "location": "Amsterdam",
+      "description": "&lt;p&gt;The Software Alliances team at Canonical works with leading software companies to optimize and enable their products with Ubuntu and other Canonical software, for instance our AI offerings. We develop joint product roadmaps, drive delivery, and formulate go-to-market plans, content and processes, enabling differentiated offerings and robust product life-cycle support anchored to best-in-class Canonical products. Enterprises are able to receive the benefits of open source, securely maint",
+      "url": "https://www.arbeitnow.nl/jobs/companies/canonical-managed-posts/software-alliances-director-emea-amsterdam-303770",
+      "remote": false,
+      "tags": [
+        "Alliances"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1795967739,
+      "fetched_at": "2026-11-29T23:28:36.409554",
+      "match_score": 1.05,
+      "score_breakdown": {
+        "semantic_similarity": 0.2082,
+        "semantic_score": 1.05,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-11-29T23:28:48.334365"
     },
     {
       "id": "remoteok_1138239",
@@ -930,7 +1085,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-11-28T02:00:47+00:00",
-      "fetched_at": "2026-11-29T14:40:44.292207",
+      "fetched_at": "2026-11-29T23:28:29.465008",
       "match_score": 0.21,
       "score_breakdown": {
         "semantic_similarity": 0.2017,
@@ -938,99 +1093,77 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-11-29T14:41:07.989418"
+      "scored_at": "2026-11-29T23:28:48.333625"
     },
     {
-      "id": "arbeitnow_principal-control-systems-engineer-darmstadt-240098",
-      "title": "Principal Control Systems Engineer (f/m/d)",
-      "company": "Focused",
-      "location": "Darmstadt, DE",
-      "description": "<h1>About Focused Energy</h1><p style=\"min-height:1.5em\">Focused Energy is building the future of clean energy through laser-driven inertial fusion. Backed by our $240M Series A - the largest fully secured Series A in the global fusion industry  we are scaling rapidly across multiple geographies. </p><p style=\"min-height:1.5em\">Based in Germany and the US, we have brought together the top scientific and engineering minds using proven technologies to unlock fusion power at commercial scale. Focus",
-      "url": "https://www.arbeitnow.com/jobs/companies/focused/principal-control-systems-engineer-darmstadt-240098",
+      "id": "arbeitnow_senior-embedded-engineer-schwerpunkt-warmepumpenregelung-mannheim-324975",
+      "title": "Senior Embedded Engineer Schwerpunkt W\u00e4rmepumpenregelung (m/w/d)",
+      "company": "PAUL Tech AG",
+      "location": "Mannheim",
+      "description": "PAUL macht Bestandsgeb\u00e4ude fit f\u00fcr eine klimaneutrale Zukunft. Als Technologief\u00fchrer der Immobilienwirtschaft verbinden wir mit PAUL Net Zero k\u00fcnstliche Intelligenz, IoT-Hardware und W\u00e4rmepumpen zu einem intelligenten System f\u00fcr CO\u2082-neutrale W\u00e4rme. So bringen wir die W\u00e4rmewende direkt in den Geb\u00e4udebestand \u2013 schnell, skalierbar und ohne klassischen Sanierungsaufwand oder Investitionsrisiko f\u00fcr unsere Kunden.<br><br>Deine Mission wird es, die Firmware und Regelung unserer W\u00e4rmepumpensysteme so zu",
+      "url": "https://www.arbeitnow.com/jobs/companies/paul-tech-ag/senior-embedded-engineer-schwerpunkt-warmepumpenregelung-mannheim-324975",
       "remote": false,
       "tags": [
-        "Engineering"
+        "Embedded Systems",
+        "Firmware Development"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1795902013,
-      "fetched_at": "2026-11-29T14:40:51.813824",
+      "posted_at": 1795984260,
+      "fetched_at": "2026-11-29T23:28:36.405615",
       "match_score": 0.0,
       "score_breakdown": {
-        "semantic_similarity": 0.1974,
+        "semantic_similarity": 0.1202,
         "semantic_score": 0.0,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-11-29T14:41:07.990100"
+      "scored_at": "2026-11-29T23:28:48.333782"
     },
     {
-      "id": "arbeitnow_senior-hw-engineer-signal-and-power-integrity-headington-oxford-336606",
-      "title": "Senior HW Engineer \u2013 Signal and Power Integrity",
-      "company": "Lumai",
-      "location": "Oxford HQ",
-      "description": "<h1><strong>The Opportunity</strong></h1><p style=\"min-height:1.5em\">Every board Lumai builds has to run multi-gigabit links and feed high-current ASIC and FPGA rails. Getting those right before the board is fabricated is the difference between a working system and a respin cycle. This role owns the modelling, the stackups, the materials and the design rules that make it work, and has a direct say in the decisions that prevent the respin.</p><div style=\"min-height:1.2em;margin-top:0px;margin-bot",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/lumai/senior-hw-engineer-signal-and-power-integrity-headington-oxford-336606",
+      "id": "arbeitnow_field-service-engineer-ii-france-paris-490615",
+      "title": "Field Service Engineer II, France",
+      "company": "Ultimagenomics",
+      "location": "Paris",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;Rapidly Growing Life Sciences Technology Company&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Ultima Genomics is a rapidly growing company that is developing ground-breaking genomics technologies. Our mission is to continuously drive the scale of genomic information to enable unprecedented advances in biology and improvements in human health. We have developed a foundational new approach to sequencing at scale that overcomes limitations due ",
+      "url": "https://www.arbeitnow.fr/jobs/companies/ultimagenomics/field-service-engineer-ii-france-paris-490615",
       "remote": false,
       "tags": [
-        "Technical Team"
+        "Field Service"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1795934427,
-      "fetched_at": "2026-11-29T14:40:51.817047",
+      "posted_at": 1795967743,
+      "fetched_at": "2026-11-29T23:28:36.407727",
       "match_score": 0.0,
       "score_breakdown": {
-        "semantic_similarity": 0.1516,
+        "semantic_similarity": 0.1151,
         "semantic_score": 0.0,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-11-29T14:41:07.990442"
+      "scored_at": "2026-11-29T23:28:48.334000"
     },
     {
-      "id": "arbeitnow_senior-hw-engineer-pcb-analog-design-headington-oxford-239890",
-      "title": "Senior HW Engineer \u2013 PCB Analog Design",
-      "company": "Lumai",
-      "location": "Oxford HQ",
-      "description": "<h1><strong>The Opportunity</strong></h1><p style=\"min-height:1.5em\">At the centre of an optical computer sits a set of circuits that have to read, drive and hold steady some very small, very fast signals: photodetector front ends, laser and modulator drives, precision converter interfaces, and the quiet power and references underneath them. This role owns them, at board level, from the optical requirement through to the production build.</p><div style=\"min-height:1.2em;margin-top:0px;margin-bot",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/lumai/senior-hw-engineer-pcb-analog-design-headington-oxford-239890",
+      "id": "arbeitnow_werkstudent-ai-innovatie-bij-van-draeckeburgh-bilthoven-80819",
+      "title": "Werkstudent AI innovatie bij Van Draeckeburgh",
+      "company": "Van Draeckeburgh",
+      "location": "Bilthoven",
+      "description": "<p>Van Draeckeburgh is een expert in duurzame oplossingen voor vastgoed en innovatie. Wij helpen organisaties met het verkrijgen van subsidies voor verduurzaming en restauratie van gebouwen. Als marktleider bieden wij advies over subsidies, maar zorgen we ook voor de gehele uitvoering van de aanvragen. Met onze diepgaande kennis van de wet- en regelgeving maken wij duurzame ambities haalbaar voor onze klanten. Wij zijn een klein, maar sterk team dat met passie werkt aan een duurzamere wereld.</p",
+      "url": "https://www.arbeitnow.nl/jobs/companies/van-draeckeburgh/werkstudent-ai-innovatie-bij-van-draeckeburgh-bilthoven-80819",
       "remote": false,
       "tags": [
-        "Technical Team"
+        "Data Scientist"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1795934427,
-      "fetched_at": "2026-11-29T14:40:51.817107",
+      "posted_at": 1795977055,
+      "fetched_at": "2026-11-29T23:28:36.409375",
       "match_score": 0.0,
       "score_breakdown": {
-        "semantic_similarity": 0.1755,
+        "semantic_similarity": 0.0199,
         "semantic_score": 0.0,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-11-29T14:41:07.990472"
-    },
-    {
-      "id": "arbeitnow_stage-ai-developer-amsterdam-308062",
-      "title": "Stage AI Developer",
-      "company": "ACT.agency",
-      "location": "Amsterdam",
-      "description": "<p><strong>Over ACT.agency</strong><br>ACT. agency staat voor Advertising, Content and Technology. Wij geloven in een ge\u00efntegreerde advertising en content aanpak. Met onze ACT.vertising zorgen we ervoor dat merken zich strategisch en creatief onderscheiden, always-on communiceren en zo consistent blijven communiceren op de korte \u00e9n lange termijn. Inmiddels werken we met +/- 30 mensen op mooie accounts als Noordhoff, Schiphol, Museumkaart, Odido, Ben, PwC, Daimler, Histor, en Het Prinses Maxima C",
-      "url": "https://www.arbeitnow.nl/jobs/companies/actagency/stage-ai-developer-amsterdam-308062",
-      "remote": false,
-      "tags": [
-        "Software Development"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1795792657,
-      "fetched_at": "2026-11-29T14:40:51.822612",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1697,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-11-29T14:41:07.991117"
+      "scored_at": "2026-11-29T23:28:48.334327"
     }
   ]
 }
