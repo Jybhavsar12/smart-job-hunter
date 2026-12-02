@@ -65,14 +65,14 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-01 08:01 UTC
+**Last updated:** 2026-12-02 07:22 UTC
 
 | Metric | Value |
 |--------|-------|
-| Search runs | 173 |
-| Jobs found (all time) | 5057 |
-| Jobs found (latest run, 2026-12-01) | 59 |
-| Best match (latest run) | Senior Software Developer at Loopio Inc. (score 61) |
+| Search runs | 174 |
+| Jobs found (all time) | 5095 |
+| Jobs found (latest run, 2026-12-02) | 38 |
+| Best match (latest run) | Senior/Leading Software Engineer (fintech) at TechBiz Global GmbH (score 62) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
 
