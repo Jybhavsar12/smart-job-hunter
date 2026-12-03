@@ -65,14 +65,14 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-02 07:22 UTC
+**Last updated:** 2026-12-03 12:08 UTC
 
 | Metric | Value |
 |--------|-------|
-| Search runs | 174 |
-| Jobs found (all time) | 5095 |
-| Jobs found (latest run, 2026-12-02) | 38 |
-| Best match (latest run) | Senior/Leading Software Engineer (fintech) at TechBiz Global GmbH (score 62) |
+| Search runs | 175 |
+| Jobs found (all time) | 5141 |
+| Jobs found (latest run, 2026-12-03) | 46 |
+| Best match (latest run) | Senior Embedded Software Engineer (All Genders) at Skdse (score 34) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
 
