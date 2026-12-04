@@ -65,14 +65,14 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-03 12:08 UTC
+**Last updated:** 2026-12-04 08:27 UTC
 
 | Metric | Value |
 |--------|-------|
-| Search runs | 175 |
-| Jobs found (all time) | 5141 |
-| Jobs found (latest run, 2026-12-03) | 46 |
-| Best match (latest run) | Senior Embedded Software Engineer (All Genders) at Skdse (score 34) |
+| Search runs | 176 |
+| Jobs found (all time) | 5178 |
+| Jobs found (latest run, 2026-12-04) | 37 |
+| Best match (latest run) | Staff Software Engineer at Freenome (score 42) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
 
