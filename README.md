@@ -65,14 +65,14 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-04 08:27 UTC
+**Last updated:** 2026-12-04 18:31 UTC
 
 | Metric | Value |
 |--------|-------|
 | Search runs | 176 |
-| Jobs found (all time) | 5178 |
-| Jobs found (latest run, 2026-12-04) | 37 |
-| Best match (latest run) | Staff Software Engineer at Freenome (score 42) |
+| Jobs found (all time) | 5184 |
+| Jobs found (latest run, 2026-12-04) | 43 |
+| Best match (latest run) | Senior Frontend Developer - React at capco (score 66) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
 
