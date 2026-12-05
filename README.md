@@ -65,14 +65,14 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-04 18:31 UTC
+**Last updated:** 2026-12-05 03:13 UTC
 
 | Metric | Value |
 |--------|-------|
-| Search runs | 176 |
-| Jobs found (all time) | 5184 |
-| Jobs found (latest run, 2026-12-04) | 43 |
-| Best match (latest run) | Senior Frontend Developer - React at capco (score 66) |
+| Search runs | 177 |
+| Jobs found (all time) | 5222 |
+| Jobs found (latest run, 2026-12-05) | 38 |
+| Best match (latest run) | Engineering Manager, Business Technology  (m/f/d) at autoscout24 (score 53) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
 
