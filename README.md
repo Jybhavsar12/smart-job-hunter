@@ -65,14 +65,14 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-05 03:13 UTC
+**Last updated:** 2026-12-05 14:50 UTC
 
 | Metric | Value |
 |--------|-------|
 | Search runs | 177 |
-| Jobs found (all time) | 5222 |
-| Jobs found (latest run, 2026-12-05) | 38 |
-| Best match (latest run) | Engineering Manager, Business Technology  (m/f/d) at autoscout24 (score 53) |
+| Jobs found (all time) | 5218 |
+| Jobs found (latest run, 2026-12-05) | 34 |
+| Best match (latest run) | Staff Software Engineer at Freenome (score 42) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
 
