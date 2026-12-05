@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "count": 34,
+  "count": 28,
   "jobs": [
     {
       "id": "remoteok_1138495",
@@ -15,7 +15,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-03T05:40:22+00:00",
-      "fetched_at": "2026-12-05T14:50:04.633527",
+      "fetched_at": "2026-12-05T23:33:16.081433",
       "match_score": 41.97,
       "score_breakdown": {
         "semantic_similarity": 0.5297,
@@ -23,7 +23,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-05T14:50:26.221369"
+      "scored_at": "2026-12-05T23:33:39.699600"
     },
     {
       "id": "arbeitnow_senior-engineering-manager-platform-infrastructure-47338",
@@ -38,7 +38,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1796475319,
-      "fetched_at": "2026-12-05T14:50:11.656553",
+      "fetched_at": "2026-12-05T23:33:23.611063",
       "match_score": 30.74,
       "score_breakdown": {
         "semantic_similarity": 0.3236,
@@ -46,57 +46,30 @@
         "location_match": 15,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-05T14:50:26.221617"
+      "scored_at": "2026-12-05T23:33:39.700110"
     },
     {
-      "id": "arbeitnow_senior-data-platform-engineer-77860",
-      "title": "Senior Data Platform Engineer",
-      "company": "shifttechnology",
+      "id": "arbeitnow_senior-software-engineer-backend-international-payments-477397",
+      "title": "Senior Software Engineer, Backend (International Payments)",
+      "company": "Affirm",
       "location": "",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: arial, helvetica, sans-serif;&quot;&gt;Shift delivers AI agents that transform insurers&#39; most critical work. By combining deep industry expertise and unmatched data resources, Shift provides proven results that have earned the trust of hundreds of the world&#39;s leading insurers. Our insurance-grade AI is accurate, explainable, and secure\u2014empowering human experts to move with unmatched spe",
-      "url": "https://www.arbeitnow.fr/jobs/companies/shifttechnology/senior-data-platform-engineer-77860",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.&lt;/p&gt;\n&lt;p&gt;The Payments International Engineering te",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/affirm/senior-software-engineer-backend-international-payments-477397",
       "remote": false,
       "tags": [
-        "Technology - Software Engineering",
-        "Infrastructure",
-        "and Security"
+        "Financial Platforms - Engineering"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1796432121,
-      "fetched_at": "2026-12-05T14:50:11.659038",
-      "match_score": 30.03,
+      "posted_at": 1796496927,
+      "fetched_at": "2026-12-05T23:33:23.608739",
+      "match_score": 29.53,
       "score_breakdown": {
-        "semantic_similarity": 0.3181,
-        "semantic_score": 15.03,
+        "semantic_similarity": 0.3141,
+        "semantic_score": 14.53,
         "location_match": 15,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-05T14:50:26.221989"
-    },
-    {
-      "id": "arbeitnow_senior-data-engineer-databricks-spark-283629",
-      "title": "Senior Data Engineer - Databricks & Spark",
-      "company": "shifttechnology",
-      "location": "",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: arial, helvetica, sans-serif;&quot;&gt;Shift delivers AI agents that transform insurers&#39; most critical work. By combining deep industry expertise and unmatched data resources, Shift provides proven results that have earned the trust of hundreds of the world&#39;s leading insurers. Our insurance-grade AI is accurate, explainable, and secure\u2014empowering human experts to move with unmatched spe",
-      "url": "https://www.arbeitnow.fr/jobs/companies/shifttechnology/senior-data-engineer-databricks-spark-283629",
-      "remote": false,
-      "tags": [
-        "Technology - Software Engineering",
-        "Infrastructure",
-        "and Security"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1796432121,
-      "fetched_at": "2026-12-05T14:50:11.659090",
-      "match_score": 28.77,
-      "score_breakdown": {
-        "semantic_similarity": 0.3082,
-        "semantic_score": 13.77,
-        "location_match": 15,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-05T14:50:26.222011"
+      "scored_at": "2026-12-05T23:33:39.699949"
     },
     {
       "id": "arbeitnow_people-technology-senior-integrations-specialist-all-genders-berlin-berlin-12102",
@@ -111,7 +84,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1796453723,
-      "fetched_at": "2026-12-05T14:50:11.654313",
+      "fetched_at": "2026-12-05T23:33:23.607327",
       "match_score": 27.56,
       "score_breakdown": {
         "semantic_similarity": 0.4165,
@@ -119,7 +92,76 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-05T14:50:26.221542"
+      "scored_at": "2026-12-05T23:33:39.699831"
+    },
+    {
+      "id": "arbeitnow_software-engineer-internship-for-hpi-students-berlin-209918",
+      "title": "Software Engineer Internship for HPI Students",
+      "company": "Taktile",
+      "location": "Berlin Office",
+      "description": "<p style=\"min-height:1.5em\"><strong>About the role</strong></p><p style=\"min-height:1.5em\">Banks and fintechs use Taktile to automate critical decisions, like credit, fraud, and compliance, in real time. </p><p style=\"min-height:1.5em\">We're building the infrastructure that makes financial institutions truly AI-native, and we've partnered with the <strong>Hasso Plattner Institute (HPI), </strong>a leading computer science institute in Europe, to offer a dedicated opportunity designed only for HP",
+      "url": "https://www.arbeitnow.com/jobs/companies/taktile/software-engineer-internship-for-hpi-students-berlin-209918",
+      "remote": false,
+      "tags": [
+        "Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1796496010,
+      "fetched_at": "2026-12-05T23:33:23.605043",
+      "match_score": 26.79,
+      "score_breakdown": {
+        "semantic_similarity": 0.4105,
+        "semantic_score": 26.79,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-05T23:33:39.699630"
+    },
+    {
+      "id": "arbeitnow_remote-software-engineer-treasury-21336",
+      "title": "Software Engineer, Treasury",
+      "company": "Lithic",
+      "location": "Remote - USA, Canada (British Columbia or Ontario), or Europe (Czech Republic, or Poland)",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Lithic is the modern card issuing and processing platform empowering ambitious financial companies to build the future of payments.&lt;/p&gt;\n&lt;p&gt;Our infrastructure powers card programs for 100+ innovative clients, from fintechs reimagining credit and digital banking to platforms transforming disbursements and spend management. Companies like Mercury, Flex, and Novo rely on Lithic&#39;s developer-friendly APIs, direct network connections, ",
+      "url": "https://www.arbeitnow.nl/jobs/companies/lithic/remote-software-engineer-treasury-21336",
+      "remote": false,
+      "tags": [
+        "Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1796507732,
+      "fetched_at": "2026-12-05T23:33:23.614543",
+      "match_score": 26.69,
+      "score_breakdown": {
+        "semantic_similarity": 0.2918,
+        "semantic_score": 11.69,
+        "location_match": 15,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-05T23:33:39.700280"
+    },
+    {
+      "id": "arbeitnow_remote-senior-software-engineer-product-platform-334160",
+      "title": "Senior Software Engineer, Product Platform",
+      "company": "Lithic",
+      "location": "Remote - USA, Canada (British Columbia or Ontario), or Europe (Czech Republic, or Poland)",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Lithic is the modern card issuing and processing platform empowering ambitious financial companies to build the future of payments.&lt;/p&gt;\n&lt;p&gt;Our infrastructure powers card programs for 100+ innovative clients, from fintechs reimagining credit and digital banking to platforms transforming disbursements and spend management. Companies like Mercury, Flex, and Novo rely on Lithic&#39;s developer-friendly APIs, direct network connections, ",
+      "url": "https://www.arbeitnow.nl/jobs/companies/lithic/remote-senior-software-engineer-product-platform-334160",
+      "remote": false,
+      "tags": [
+        "Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1796507732,
+      "fetched_at": "2026-12-05T23:33:23.614545",
+      "match_score": 24.76,
+      "score_breakdown": {
+        "semantic_similarity": 0.2767,
+        "semantic_score": 9.76,
+        "location_match": 15,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-05T23:33:39.700304"
     },
     {
       "id": "arbeitnow_ai-ml-engineer-munich-428069",
@@ -134,7 +176,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1796475659,
-      "fetched_at": "2026-12-05T14:50:11.653298",
+      "fetched_at": "2026-12-05T23:33:23.606092",
       "match_score": 20.84,
       "score_breakdown": {
         "semantic_similarity": 0.3637,
@@ -142,7 +184,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-05T14:50:26.221414"
+      "scored_at": "2026-12-05T23:33:39.699677"
     },
     {
       "id": "arbeitnow_robotics-software-engineer-best-netherlands-288082",
@@ -157,7 +199,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1796440043,
-      "fetched_at": "2026-12-05T14:50:11.661382",
+      "fetched_at": "2026-12-05T23:33:23.615754",
       "match_score": 20.28,
       "score_breakdown": {
         "semantic_similarity": 0.3593,
@@ -165,7 +207,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-05T14:50:26.222126"
+      "scored_at": "2026-12-05T23:33:39.700378"
     },
     {
       "id": "arbeitnow_robotics-software-engineer-3d-bin-packing-optimization-best-netherlands-222836",
@@ -180,7 +222,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1796440043,
-      "fetched_at": "2026-12-05T14:50:11.661381",
+      "fetched_at": "2026-12-05T23:33:23.615752",
       "match_score": 20.12,
       "score_breakdown": {
         "semantic_similarity": 0.3581,
@@ -188,7 +230,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-05T14:50:26.222104"
+      "scored_at": "2026-12-05T23:33:39.700351"
     },
     {
       "id": "arbeitnow_staff-robotics-software-engineer-all-genders-munich-bavaria-160304",
@@ -203,7 +245,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1796453719,
-      "fetched_at": "2026-12-05T14:50:11.654375",
+      "fetched_at": "2026-12-05T23:33:23.607404",
       "match_score": 18.59,
       "score_breakdown": {
         "semantic_similarity": 0.3461,
@@ -211,7 +253,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-05T14:50:26.221566"
+      "scored_at": "2026-12-05T23:33:39.699860"
     },
     {
       "id": "arbeitnow_software-deployment-engineer-best-netherlands-308820",
@@ -226,7 +268,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1796440043,
-      "fetched_at": "2026-12-05T14:50:11.661378",
+      "fetched_at": "2026-12-05T23:33:23.615749",
       "match_score": 18.26,
       "score_breakdown": {
         "semantic_similarity": 0.3435,
@@ -234,30 +276,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-05T14:50:26.222087"
-    },
-    {
-      "id": "arbeitnow_engineering-leader-london-hybrid-57930",
-      "title": "Engineering Leader",
-      "company": "Ema",
-      "location": "London (Hybrid)",
-      "description": "<h1><strong>About Ema</strong></h1><p style=\"min-height:1.5em\">Ema builds AI Employees for HR, IT and Finance. Our AI Employees take on the busy work across the employee experience, from recruiting, onboarding and benefits to IT support, invoice processing and payroll, so people can spend their time on work that needs them. Founded by former executives from Google, Coinbase, Flipkart, and Okta, our team includes engineers from premier tech companies and graduates of Stanford, MIT, UC Berkeley, C",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ema/engineering-leader-london-hybrid-57930",
-      "remote": false,
-      "tags": [
-        "Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1796463615,
-      "fetched_at": "2026-12-05T14:50:11.657322",
-      "match_score": 18.09,
-      "score_breakdown": {
-        "semantic_similarity": 0.3421,
-        "semantic_score": 18.09,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-05T14:50:26.221720"
+      "scored_at": "2026-12-05T23:33:39.700329"
     },
     {
       "id": "remoteok_1138559",
@@ -272,7 +291,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-04T08:40:03+00:00",
-      "fetched_at": "2026-12-05T14:50:04.633495",
+      "fetched_at": "2026-12-05T23:33:16.081399",
       "match_score": 16.18,
       "score_breakdown": {
         "semantic_similarity": 0.3271,
@@ -280,7 +299,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-05T14:50:26.221296"
+      "scored_at": "2026-12-05T23:33:39.699521"
     },
     {
       "id": "arbeitnow_ml-ops-engineer-zurich-440169",
@@ -295,7 +314,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1796431220,
-      "fetched_at": "2026-12-05T14:50:11.660215",
+      "fetched_at": "2026-12-05T23:33:23.614232",
       "match_score": 13.49,
       "score_breakdown": {
         "semantic_similarity": 0.306,
@@ -303,7 +322,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-05T14:50:26.222033"
+      "scored_at": "2026-12-05T23:33:39.700206"
     },
     {
       "id": "arbeitnow_computer-vision-engineer-vio-lausanne-324598",
@@ -318,7 +337,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1796431220,
-      "fetched_at": "2026-12-05T14:50:11.660232",
+      "fetched_at": "2026-12-05T23:33:23.614252",
       "match_score": 13.13,
       "score_breakdown": {
         "semantic_similarity": 0.3032,
@@ -326,7 +345,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-05T14:50:26.222052"
+      "scored_at": "2026-12-05T23:33:39.700232"
     },
     {
       "id": "arbeitnow_computer-vision-engineer-vio-zurich-395427",
@@ -341,7 +360,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1796431220,
-      "fetched_at": "2026-12-05T14:50:11.660247",
+      "fetched_at": "2026-12-05T23:33:23.614271",
       "match_score": 13.13,
       "score_breakdown": {
         "semantic_similarity": 0.3032,
@@ -349,7 +368,30 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-05T14:50:26.222068"
+      "scored_at": "2026-12-05T23:33:39.700255"
+    },
+    {
+      "id": "arbeitnow_senior-software-development-engineer-sap-fullstack-lille-upline-nord-paris-paris-375878",
+      "title": "Senior Software Development Engineer SAP Fullstack (f/m/d)",
+      "company": "Decathlontechnology",
+      "location": "Lille, Upline, Nord; Paris, Paris",
+      "description": "&lt;h3&gt;&lt;strong&gt;Notre \u00e9quipe SAP delivery recherche un\u00b7e Senior software engineer bas\u00e9\u00b7e \u00e0 Lille ou Paris.&amp;nbsp;&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;Chez Decathlon, nous sommes guid\u00e9s par notre sens qui est &quot;Move People through the wonders of sports&quot;. Notre mission est d&#39;inspirer et de permettre aux gens d&#39;entreprendre et d&#39;enrichir leur parcours sportif, qu&#39;ils soient curieux ou exigeants, d\u00e9butants ou professionnels. Gr\u00e2ce \u00e0 une conception innovante des pro",
+      "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/senior-software-development-engineer-sap-fullstack-lille-upline-nord-paris-paris-375878",
+      "remote": false,
+      "tags": [
+        "Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1796496932,
+      "fetched_at": "2026-12-05T23:33:23.611396",
+      "match_score": 11.61,
+      "score_breakdown": {
+        "semantic_similarity": 0.2912,
+        "semantic_score": 11.61,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-05T23:33:39.700145"
     },
     {
       "id": "arbeitnow_software-engineer-robotics-swarming-all-genders-munich-bavaria-421773",
@@ -364,7 +406,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1796453719,
-      "fetched_at": "2026-12-05T14:50:11.654377",
+      "fetched_at": "2026-12-05T23:33:23.607410",
       "match_score": 11.37,
       "score_breakdown": {
         "semantic_similarity": 0.2894,
@@ -372,76 +414,53 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-05T14:50:26.221588"
+      "scored_at": "2026-12-05T23:33:39.699889"
     },
     {
-      "id": "arbeitnow_lead-software-engineer-hybrid-london-307156",
-      "title": "Lead Software Engineer (Hybrid)",
-      "company": "8Thlightrebuild",
-      "location": "London",
-      "description": "&lt;h3&gt;&lt;strong&gt;&lt;img style=&quot;max-width: 100%;&quot; src=&quot;https://pages.8thlight.com/hubfs/Juan/New%20Careers%20Banner.svg&quot; alt=&quot;&quot; width=&quot;100%&quot;&gt;&lt;/strong&gt;&lt;/h3&gt;\n&lt;h1&gt;&lt;strong&gt;Lead Engineer&lt;/strong&gt;&lt;/h1&gt;\n&lt;p&gt;&lt;strong&gt;Location&lt;/strong&gt;: Waterloo, London, England, UK | &lt;strong&gt;Hybrid&lt;/strong&gt; (1 day per week in office)&lt;/p&gt;\n&lt;hr&gt;\n&lt;h2&gt;&lt;strong&gt;Who We Are&amp;nbsp;&lt;/stron",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/8thlightrebuild/lead-software-engineer-hybrid-london-307156",
+      "id": "arbeitnow_senior-business-systems-integration-engineer-sydney-australia-49452",
+      "title": "Senior Business Systems & Integration Engineer",
+      "company": "Firmus",
+      "location": "Sydney, Australia",
+      "description": "&lt;h3 class=&quot;p1&quot;&gt;&lt;strong&gt;Firmus Technologies&lt;/strong&gt;&lt;/h3&gt;\n&lt;p class=&quot;p1&quot;&gt;Firmus Technologies is a global leader pioneering the development and operation of efficient AI infrastructure across Asia Pacific.&lt;/p&gt;\n&lt;p class=&quot;p1&quot;&gt;Founded in Australia in 2019, our mission is to create the most efficient AI infrastructure by combining cutting-edge technology with a steadfast commitment to sustainability.&amp;nbsp;&lt;/p&gt;\n&lt;p class",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/firmus/senior-business-systems-integration-engineer-sydney-australia-49452",
       "remote": false,
       "tags": [
-        "Engineering"
+        "Cyber Security & Corporate IT"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1796453723,
-      "fetched_at": "2026-12-05T14:50:11.657642",
-      "match_score": 11.0,
+      "posted_at": 1796496929,
+      "fetched_at": "2026-12-05T23:33:23.608735",
+      "match_score": 9.32,
       "score_breakdown": {
-        "semantic_similarity": 0.2864,
-        "semantic_score": 11.0,
+        "semantic_similarity": 0.2732,
+        "semantic_score": 9.32,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-05T14:50:26.221775"
+      "scored_at": "2026-12-05T23:33:39.699915"
     },
     {
-      "id": "arbeitnow_principal-software-engineer-hybrid-london-387387",
-      "title": "Principal Software Engineer (Hybrid)",
-      "company": "8Thlightrebuild",
-      "location": "London",
-      "description": "&lt;h3&gt;&lt;strong&gt;&lt;img style=&quot;max-width: 100%;&quot; src=&quot;https://pages.8thlight.com/hubfs/Juan/New%20Careers%20Banner.svg&quot; alt=&quot;&quot; width=&quot;100%&quot;&gt;&lt;/strong&gt;&lt;/h3&gt;\n&lt;h1&gt;&lt;strong&gt;Principal Engineer&lt;/strong&gt;&lt;/h1&gt;\n&lt;p&gt;&lt;strong&gt;Location&lt;/strong&gt;: Waterloo, London, England, UK | &lt;strong&gt;Hybrid&lt;/strong&gt; (1 day per week in office)&lt;/p&gt;\n&lt;hr&gt;\n&lt;h2&gt;&lt;strong&gt;Who We Are&amp;nbsp;&lt;/",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/8thlightrebuild/principal-software-engineer-hybrid-london-387387",
+      "id": "arbeitnow_principal-hardware-test-engineer-bristol-299793",
+      "title": "Principal Hardware Test Engineer",
+      "company": "Graphcore",
+      "location": "Bristol",
+      "description": "&lt;p class=&quot;PDq2pG_selectionAnchorContainer&quot; data-start=&quot;135&quot; data-end=&quot;148&quot;&gt;&lt;strong&gt;About the job&lt;/strong&gt;&lt;/p&gt;\n&lt;p data-start=&quot;150&quot; data-end=&quot;237&quot;&gt;Define how Graphcore tests complex hardware before it reaches production and the field.&lt;/p&gt;\n&lt;p data-start=&quot;239&quot; data-end=&quot;461&quot;&gt;As Principal Board Test Engineer, you will lead advanced manufacturing test strategy for complex Circuit Board Assem",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/principal-hardware-test-engineer-bristol-299793",
       "remote": false,
       "tags": [
-        "Engineering"
+        "PTD"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1796453723,
-      "fetched_at": "2026-12-05T14:50:11.657640",
-      "match_score": 9.96,
+      "posted_at": 1796486125,
+      "fetched_at": "2026-12-05T23:33:23.609591",
+      "match_score": 7.88,
       "score_breakdown": {
-        "semantic_similarity": 0.2783,
-        "semantic_score": 9.96,
+        "semantic_similarity": 0.2619,
+        "semantic_score": 7.88,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-05T14:50:26.221759"
-    },
-    {
-      "id": "arbeitnow_gtm-emea-london-307062",
-      "title": "GTM - EMEA",
-      "company": "Forgd Ai",
-      "location": "London, UK",
-      "description": "<p style=\"min-height:1.5em\"><em>Win, convert, and expand enterprise Claude programmes across the UK and Europe.</em></p><p style=\"min-height:1.5em\"><strong>Location Type:</strong>  London-based, working remotely with regular time on client sites across EMEA.</p><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\">\u00a0</div><h1><strong>About forgd</strong></h1><p style=\"min-height:1.5em\">forgd is the consultancy partnering exclusively with Anthropic to help enterprises build AI-native busi",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/forgd-ai/gtm-emea-london-307062",
-      "remote": false,
-      "tags": [
-        "Go To Market"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1796463614,
-      "fetched_at": "2026-12-05T14:50:11.657430",
-      "match_score": 7.87,
-      "score_breakdown": {
-        "semantic_similarity": 0.2618,
-        "semantic_score": 7.87,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-05T14:50:26.221740"
+      "scored_at": "2026-12-05T23:33:39.699996"
     },
     {
       "id": "arbeitnow_agentic-software-engineer-cnet-muhldorf-421240",
@@ -456,7 +475,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1796472051,
-      "fetched_at": "2026-12-05T14:50:11.653702",
+      "fetched_at": "2026-12-05T23:33:23.606525",
       "match_score": 7.51,
       "score_breakdown": {
         "semantic_similarity": 0.259,
@@ -464,7 +483,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-05T14:50:26.221477"
+      "scored_at": "2026-12-05T23:33:39.699751"
     },
     {
       "id": "arbeitnow_talent-acquisition-cdi-paris-theodo-fintech-360866",
@@ -479,7 +498,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1796440046,
-      "fetched_at": "2026-12-05T14:50:11.658588",
+      "fetched_at": "2026-12-05T23:33:23.613053",
       "match_score": 6.1,
       "score_breakdown": {
         "semantic_similarity": 0.248,
@@ -487,76 +506,30 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-05T14:50:26.221802"
+      "scored_at": "2026-12-05T23:33:39.700178"
     },
     {
-      "id": "arbeitnow_talent-acquisition-cdi-paris-theodo-cloud-482849",
-      "title": "Talent Acquisition - CDI Paris - Theodo Cloud",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/talent-acquisition-cdi-paris-theodo-cloud-482849",
+      "id": "arbeitnow_integrations-solutions-architect-london-209910",
+      "title": "Integrations Solutions Architect",
+      "company": "Omnea",
+      "location": "London",
+      "description": "<h2>Our Mission:</h2><p style=\"min-height:1.5em\">Omnea is the agentic operating system for procurement.</p><p style=\"min-height:1.5em\">Procurement touches every pound a business spends, yet requests still stall for weeks and approvals get lost in inboxes. Our AI-first platform changes that: our agents capture requests, route approvals, onboard suppliers, flag risk and track every renewal, while anyone in the business can ask a question and get an answer grounded in their own company\u2019s data. Buyi",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/omnea/integrations-solutions-architect-london-209910",
       "remote": false,
       "tags": [
-        "Recruitment"
+        "Customer"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1796440046,
-      "fetched_at": "2026-12-05T14:50:11.658673",
-      "match_score": 6.09,
+      "posted_at": 1796485213,
+      "fetched_at": "2026-12-05T23:33:23.609982",
+      "match_score": 0.98,
       "score_breakdown": {
-        "semantic_similarity": 0.2478,
-        "semantic_score": 6.09,
+        "semantic_similarity": 0.2077,
+        "semantic_score": 0.98,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-05T14:50:26.221846"
-    },
-    {
-      "id": "arbeitnow_talent-acquisition-cdi-paris-theodo-data-337413",
-      "title": "Talent Acquisition - CDI Paris - Theodo Data",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/talent-acquisition-cdi-paris-theodo-data-337413",
-      "remote": false,
-      "tags": [
-        "Recruitment"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1796440046,
-      "fetched_at": "2026-12-05T14:50:11.658628",
-      "match_score": 4.32,
-      "score_breakdown": {
-        "semantic_similarity": 0.2339,
-        "semantic_score": 4.32,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-05T14:50:26.221825"
-    },
-    {
-      "id": "arbeitnow_talent-acquisition-manager-paris-245057",
-      "title": "Talent Acquisition Manager",
-      "company": "Diabolocom",
-      "location": "Paris",
-      "description": "<div>Diabolocom is the leading European sovereign cloud contact center (CCaaS) and customer experience management (CX) platform. It helps organizations transform customer experience by augmenting agents' capabilities through AI-human collaboration, automating routine customer interactions, and delivering personalized experiences at scale. Built on proprietary AI, private cloud, and native telecom infrastructure, the platform automates workflows, improves data quality, and empowers customer servi",
-      "url": "https://www.arbeitnow.fr/jobs/companies/diabolocom/talent-acquisition-manager-paris-245057",
-      "remote": false,
-      "tags": [
-        "Talent Acquisition"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1796440042,
-      "fetched_at": "2026-12-05T14:50:11.658993",
-      "match_score": 1.89,
-      "score_breakdown": {
-        "semantic_similarity": 0.2149,
-        "semantic_score": 1.89,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-05T14:50:26.221964"
+      "scored_at": "2026-12-05T23:33:39.700075"
     },
     {
       "id": "remoteok_1138556",
@@ -571,7 +544,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-04T08:00:06+00:00",
-      "fetched_at": "2026-12-05T14:50:04.633510",
+      "fetched_at": "2026-12-05T23:33:16.081413",
       "match_score": 0.0,
       "score_breakdown": {
         "semantic_similarity": 0.1866,
@@ -579,7 +552,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-05T14:50:26.221337"
+      "scored_at": "2026-12-05T23:33:39.699567"
     },
     {
       "id": "arbeitnow_solutions-architect-berlin-157439",
@@ -594,7 +567,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1796474413,
-      "fetched_at": "2026-12-05T14:50:11.653616",
+      "fetched_at": "2026-12-05T23:33:23.606417",
       "match_score": 0.0,
       "score_breakdown": {
         "semantic_similarity": 0.1847,
@@ -602,7 +575,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-05T14:50:26.221440"
+      "scored_at": "2026-12-05T23:33:39.699708"
     },
     {
       "id": "arbeitnow_senior-quality-assurance-engineer-hamburg-381512",
@@ -617,7 +590,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1796463614,
-      "fetched_at": "2026-12-05T14:50:11.653887",
+      "fetched_at": "2026-12-05T23:33:23.606764",
       "match_score": 0.0,
       "score_breakdown": {
         "semantic_similarity": 0.1693,
@@ -625,168 +598,53 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-05T14:50:26.221506"
+      "scored_at": "2026-12-05T23:33:39.699793"
     },
     {
-      "id": "arbeitnow_technical-lead-london-483157",
-      "title": "Technical Lead",
-      "company": "Bjak",
-      "location": "United Kingdom",
-      "description": "<h2><strong>About BJAK</strong></h2><p style=\"min-height:1.5em\">The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.<br /><br />Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.<br /><br />Today, we are expanding ways to help people in the region \u2014 this includes ",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/bjak/technical-lead-london-483157",
+      "id": "arbeitnow_senior-cloud-engineer-bristol-45702",
+      "title": "Senior Cloud Engineer",
+      "company": "Graphcore",
+      "location": "Bristol",
+      "description": "&lt;p style=&quot;line-height: 1;&quot;&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;&lt;strong&gt;About the job&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p style=&quot;line-height: 1;&quot;&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;Build the cloud platform that puts Graphcore AI systems into real use.&lt;/span&gt;&lt;/p&gt;\n&lt;p style=&quot;line-height: 1;&quot;&gt;&lt;span style=&quot;font-size:",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/senior-cloud-engineer-bristol-45702",
       "remote": false,
       "tags": [
-        "Engineering"
+        "Cloud Platform"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1796474412,
-      "fetched_at": "2026-12-05T14:50:11.656872",
+      "posted_at": 1796486125,
+      "fetched_at": "2026-12-05T23:33:23.609551",
       "match_score": 0.0,
       "score_breakdown": {
-        "semantic_similarity": 0.1231,
+        "semantic_similarity": 0.1777,
         "semantic_score": 0.0,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-05T14:50:26.221646"
+      "scored_at": "2026-12-05T23:33:39.699973"
     },
     {
-      "id": "arbeitnow_lead-software-engineer-london-340910",
-      "title": "Lead Software Engineer",
-      "company": "Bjak",
-      "location": "United Kingdom",
-      "description": "<h2><strong>About BJAK</strong></h2><p style=\"min-height:1.5em\">The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.<br /><br />Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.<br /><br />Today, we are expanding ways to help people in the region \u2014 this includes ",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/bjak/lead-software-engineer-london-340910",
+      "id": "arbeitnow_staff-software-engineer-promotions-platform-leeds-london-203619",
+      "title": "Staff Software Engineer -  Promotions Platform",
+      "company": "Fanaticsfbg",
+      "location": "Leeds; London",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2 class=&quot;job-details__description-header text-color-secondary font-family-secondary&quot; data-bind=&quot;i18n: &#39;job-details.employer-description-title&#39;&quot;&gt;About Us&lt;/h2&gt;\n&lt;div class=&quot;job-details__description-content basic-formatter&quot; data-bind=&quot;html: pageData().job.corporateDescription&quot;&gt;\n&lt;p&gt;Fanatics is a leading global sports platform redefining how fans connect with the teams, players and mome",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/fanaticsfbg/staff-software-engineer-promotions-platform-leeds-london-203619",
       "remote": false,
       "tags": [
-        "Engineering"
+        "Gaming - Core Engineering"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1796474412,
-      "fetched_at": "2026-12-05T14:50:11.656874",
+      "posted_at": 1796486125,
+      "fetched_at": "2026-12-05T23:33:23.609594",
       "match_score": 0.0,
       "score_breakdown": {
-        "semantic_similarity": 0.1943,
+        "semantic_similarity": 0.1955,
         "semantic_score": 0.0,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-05T14:50:26.221673"
-    },
-    {
-      "id": "arbeitnow_staff-software-engineer-london-495917",
-      "title": "Staff Software Engineer",
-      "company": "Bjak",
-      "location": "United Kingdom",
-      "description": "<h2><strong>About BJAK</strong></h2><p style=\"min-height:1.5em\">The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.<br /><br />Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.<br /><br />Today, we are expanding ways to help people in the region \u2014 this includes ",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/bjak/staff-software-engineer-london-495917",
-      "remote": false,
-      "tags": [
-        "Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1796474411,
-      "fetched_at": "2026-12-05T14:50:11.656923",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1687,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-05T14:50:26.221697"
-    },
-    {
-      "id": "arbeitnow_talent-acquisition-cdi-paris-theodo-268299",
-      "title": "Talent Acquisition - CDI Paris - Theodo",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/talent-acquisition-cdi-paris-theodo-268299",
-      "remote": false,
-      "tags": [
-        "Recruitment"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1796440046,
-      "fetched_at": "2026-12-05T14:50:11.658711",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1928,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-05T14:50:26.221866"
-    },
-    {
-      "id": "arbeitnow_product-designer-confirme-cdi-paris-theodo-experience-490521",
-      "title": "Product Designer confirm\u00e9 - CDI Paris - Theodo Experience",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/product-designer-confirme-cdi-paris-theodo-experience-490521",
-      "remote": false,
-      "tags": [
-        "Design"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1796440046,
-      "fetched_at": "2026-12-05T14:50:11.658748",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.0626,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-05T14:50:26.221890"
-    },
-    {
-      "id": "arbeitnow_associate-staffing-manager-cdi-paris-theodo-data-499788",
-      "title": "Associate Staffing Manager - CDI Paris - Theodo Data",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/associate-staffing-manager-cdi-paris-theodo-data-499788",
-      "remote": false,
-      "tags": [
-        "Other"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1796440046,
-      "fetched_at": "2026-12-05T14:50:11.658787",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1383,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-05T14:50:26.221912"
-    },
-    {
-      "id": "arbeitnow_graduate-product-engineer-paris-269943",
-      "title": "Graduate Product Engineer",
-      "company": "Bigblue",
-      "location": "Paris",
-      "description": "<div>\n<p><strong>\ud83d\udccd Paris | Full-time | Fluent \ud83c\uddeb\ud83c\uddf7 &amp; \ud83c\uddec\ud83c\udde7</strong></p>\n<p>At Bigblue, we're building the logistics backbone that will power modern commerce operations at a global scale.</p>\n<p>Modern brands sell everywhere: through their own online stores, marketplaces, retail, socials, commerce, and more. Across every channel, customers expect the same fast, reliable, and transparent experience. What used to be Amazon's exclusive advantage is now becoming the standard for every ambitious brand.",
-      "url": "https://www.arbeitnow.fr/jobs/companies/bigblue/graduate-product-engineer-paris-269943",
-      "remote": false,
-      "tags": [
-        "Product"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1796440042,
-      "fetched_at": "2026-12-05T14:50:11.658956",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1713,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-05T14:50:26.221943"
+      "scored_at": "2026-12-05T23:33:39.700037"
     }
   ]
 }
