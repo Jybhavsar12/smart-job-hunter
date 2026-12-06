@@ -65,13 +65,13 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-06 14:48 UTC
+**Last updated:** 2026-12-06 23:42 UTC
 
 | Metric | Value |
 |--------|-------|
 | Search runs | 178 |
-| Jobs found (all time) | 5239 |
-| Jobs found (latest run, 2026-12-06) | 27 |
+| Jobs found (all time) | 5252 |
+| Jobs found (latest run, 2026-12-06) | 40 |
 | Best match (latest run) | Staff Software Engineer at Freenome (score 42) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
