@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "count": 37,
+  "count": 41,
   "jobs": [
     {
       "id": "arbeitnow_python-software-engineer-candidates-based-in-the-netherlands-amsterdam-357450",
@@ -15,7 +15,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1796699321,
-      "fetched_at": "2026-12-08T05:52:12.467100",
+      "fetched_at": "2026-12-08T17:20:03.520509",
       "match_score": 59.02,
       "score_breakdown": {
         "semantic_similarity": 0.6245,
@@ -23,7 +23,7 @@
         "location_match": 0,
         "priority_keywords": 5
       },
-      "scored_at": "2026-12-08T05:52:27.964203"
+      "scored_at": "2026-12-08T17:20:17.745119"
     },
     {
       "id": "remoteok_1138680",
@@ -67,7 +67,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-06T16:00:20+00:00",
-      "fetched_at": "2026-12-08T05:52:05.063478",
+      "fetched_at": "2026-12-08T17:19:56.292951",
       "match_score": 54.93,
       "score_breakdown": {
         "semantic_similarity": 0.5137,
@@ -75,30 +75,53 @@
         "location_match": 15,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-08T05:52:27.963670"
+      "scored_at": "2026-12-08T17:20:17.744152"
     },
     {
-      "id": "arbeitnow_senior-full-stack-developer-berlin-131402",
-      "title": "Senior Full Stack Developer (m/w/d)",
-      "company": "TechBiz Global GmbH",
-      "location": "Berlin, Berlin, Germany",
-      "description": "<p><span style=\"color:#292A2E\">At TechBiz Global, we\u2019re more than just a recruitment and software development company \u2014 we\u2019re aGerman based global partner dedicated to your business success. With a diverse, distributed team, we specialize in IT recruitment, outstaffing, outsourcing, software development, and consulting services for more than 100 clients around over 20 countries.<br>We are providing recruitment service to our TOP clients from our portfolio. We are currently seeking a Senior Full ",
-      "url": "https://www.arbeitnow.com/jobs/companies/techbiz-global-gmbh/senior-full-stack-developer-berlin-131402",
+      "id": "arbeitnow_senior-software-system-engineer-munich-61822",
+      "title": "Senior Software System Engineer",
+      "company": "The Exploration Company",
+      "location": "Munich, Germany",
+      "description": "<p style=\"min-height:1.5em\">Here at The Exploration Company, we are building spacecraft for humanity.</p><p style=\"min-height:1.5em\">We are seeking a highly motivated and experienced Senior Software System Engineer to support the certification activities of the flight software for the Nyx program.</p><p style=\"min-height:1.5em\">You will work in a dedicated team focused on verification &amp; validation (V&amp;V), software certification, requirements tracing, test planning and system engineering i",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/senior-software-system-engineer-munich-61822",
       "remote": false,
       "tags": [
         "Engineering"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1796689898,
-      "fetched_at": "2026-12-08T05:52:12.460587",
-      "match_score": 44.11,
+      "posted_at": 1796733621,
+      "fetched_at": "2026-12-08T17:20:03.512265",
+      "match_score": 41.11,
       "score_breakdown": {
-        "semantic_similarity": 0.5073,
-        "semantic_score": 39.11,
+        "semantic_similarity": 0.523,
+        "semantic_score": 41.11,
         "location_match": 0,
-        "priority_keywords": 5
+        "priority_keywords": 0
       },
-      "scored_at": "2026-12-08T05:52:27.963787"
+      "scored_at": "2026-12-08T17:20:17.744401"
+    },
+    {
+      "id": "arbeitnow_remote-technical-customer-support-engineer-uk-386361",
+      "title": "Technical Customer Support Engineer, UK",
+      "company": "Hercules",
+      "location": "Remote - UK",
+      "description": "<p style=\"min-height:1.5em\"><strong>What are we looking for?</strong></p><p style=\"min-height:1.5em\">We\u2019re hiring a <strong>Technical Support Engineer</strong> to help our top customers successful build and scale their apps.</p><h2></h2><p style=\"min-height:1.5em\"><strong>What will you do?</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\"><strong>Help resolve issues with customer apps:</strong> Our customers are non-technical. When  Hercules' AI agent fails them, they are ",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/hercules/remote-technical-customer-support-engineer-uk-386361",
+      "remote": false,
+      "tags": [
+        "Customer Support"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1796744427,
+      "fetched_at": "2026-12-08T17:20:03.515233",
+      "match_score": 38.41,
+      "score_breakdown": {
+        "semantic_similarity": 0.384,
+        "semantic_score": 23.41,
+        "location_match": 15,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-08T17:20:17.744701"
     },
     {
       "id": "arbeitnow_mobile-developer-candidates-based-in-the-netherlands-only-amsterdam-369073",
@@ -113,7 +136,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1796699321,
-      "fetched_at": "2026-12-08T05:52:12.467129",
+      "fetched_at": "2026-12-08T17:20:03.520550",
       "match_score": 36.39,
       "score_breakdown": {
         "semantic_similarity": 0.486,
@@ -121,53 +144,30 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-08T05:52:27.964221"
+      "scored_at": "2026-12-08T17:20:17.745145"
     },
     {
-      "id": "arbeitnow_lead-frontend-developer-rostock-358741",
-      "title": "Lead Frontend Developer (m/f/d)",
-      "company": "Quantum-Systems GmbH",
-      "location": "Rostock, Mecklenburg-Vorpommern, Germany",
-      "description": "<p><strong>About the role:</strong></p><p>As part of our Software team, you will take technical ownership of our frontend architecture and develop intuitive, reliable, and high-performance user interfaces for maritime drone operations. Combining technical leadership with hands-on development, you will drive engineering excellence, mentor fellow developers, and help shape the future of autonomous maritime technology.</p><p style=\"text-align:justify;min-height: 1.7em;\"></p><h4><strong>What is your",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/lead-frontend-developer-rostock-358741",
+      "id": "arbeitnow_full-stack-product-engineer-typescript-zurich-205555",
+      "title": "Full-stack Product Engineer - TypeScript",
+      "company": "Everyman Health",
+      "location": "Z\u00fcrich",
+      "description": "<h2><strong>TL;DR</strong></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Full-stack Product Engineer at Everyman Health, owning core features end to end</p></li><li><p style=\"min-height:1.5em\">TypeScript stack with React, tRPC and PostgreSQL</p></li><li><p style=\"min-height:1.5em\">Projects like a mobile app, secure multi-participant chat and pharmacy inventory tracking</p></li><li><p style=\"min-height:1.5em\">Product-minded, high agency, solid production experience, uses LLMs w",
+      "url": "https://www.arbeitnow.ch/jobs/companies/everyman-health/full-stack-product-engineer-typescript-zurich-205555",
       "remote": false,
       "tags": [
-        "Software"
+        "Engineering"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1796668292,
-      "fetched_at": "2026-12-08T05:52:16.289259",
-      "match_score": 35.16,
+      "posted_at": 1796744431,
+      "fetched_at": "2026-12-08T17:20:03.518045",
+      "match_score": 34.24,
       "score_breakdown": {
-        "semantic_similarity": 0.4762,
-        "semantic_score": 35.16,
+        "semantic_similarity": 0.4297,
+        "semantic_score": 29.24,
         "location_match": 0,
-        "priority_keywords": 0
+        "priority_keywords": 5
       },
-      "scored_at": "2026-12-08T05:52:27.964467"
-    },
-    {
-      "id": "arbeitnow_linux-software-engineer-gilching-461773",
-      "title": "Linux Software Engineer (m/f/d)",
-      "company": "Quantum-Systems GmbH",
-      "location": "Gilching, Bayern, Germany",
-      "description": "<p style=\"text-align:start;\">As <strong>Linux Software Engineer</strong>, you will be a key part of our <strong>System Architecture team</strong> to develop and maintain the Linux-based systems powering our unmanned aerial vehicles at Quantum-Systems. Together with our World-Class-Team, currently 3 team members, you will take an empowering role: pushing the boundaries of drone technologies.</p><p style=\"text-align:start;\">You will be working closely with stakeholders from the <strong>Avionics, S",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/linux-software-engineer-gilching-461773",
-      "remote": false,
-      "tags": [
-        "Software"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1796668292,
-      "fetched_at": "2026-12-08T05:52:12.461531",
-      "match_score": 35.07,
-      "score_breakdown": {
-        "semantic_similarity": 0.4756,
-        "semantic_score": 35.07,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-08T05:52:27.963819"
+      "scored_at": "2026-12-08T17:20:17.744886"
     },
     {
       "id": "arbeitnow_senior-software-developer-c-net-data-analysis-tricht-288630",
@@ -182,7 +182,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1796689901,
-      "fetched_at": "2026-12-08T05:52:13.874306",
+      "fetched_at": "2026-12-08T17:20:04.729327",
       "match_score": 31.98,
       "score_breakdown": {
         "semantic_similarity": 0.4513,
@@ -190,7 +190,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-08T05:52:27.964446"
+      "scored_at": "2026-12-08T17:20:17.745313"
     },
     {
       "id": "arbeitnow_ai-software-architect-zurich-412456",
@@ -205,7 +205,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1796689897,
-      "fetched_at": "2026-12-08T05:52:12.466167",
+      "fetched_at": "2026-12-08T17:20:03.518616",
       "match_score": 31.53,
       "score_breakdown": {
         "semantic_similarity": 0.4478,
@@ -213,76 +213,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-08T05:52:27.964074"
-    },
-    {
-      "id": "arbeitnow_software-engineer-zwolle-374381",
-      "title": "Software Engineer",
-      "company": "Salland Engineering",
-      "location": "Zwolle, Overijssel, Netherlands",
-      "description": "<p><strong>Do you want to work in a high tech environment where innovation is not a promise, but daily practice? At Salland Engineering, you work on technology for testing the chips of tomorrow. You will have access to state of the art tooling, modern test facilities and an environment where your own ideas, creativity and initiative are valued.</strong></p><p>Salland Engineering is growing fast. This year, we are doubling our effective workspace, further expanding our testers and investing heavi",
-      "url": "https://www.arbeitnow.nl/jobs/companies/salland-engineering/software-engineer-zwolle-374381",
-      "remote": false,
-      "tags": [
-        "Instruments"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1796646702,
-      "fetched_at": "2026-12-08T05:52:12.468126",
-      "match_score": 30.88,
-      "score_breakdown": {
-        "semantic_similarity": 0.4426,
-        "semantic_score": 30.88,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-08T05:52:27.964376"
-    },
-    {
-      "id": "remoteok_1138655",
-      "title": "Staff Software Engineer",
-      "company": "AECOM",
-      "location": "US Only",
-      "description": "<h3>Company Description</h3><p><strong>Work with Us. Change the World.</strong></p><p>At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world\u00e2\u0080\u0099s most complex challenges and build legacies for future generations.</p><p>There has never been a better ti",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-aecom-1138655",
-      "salary": "",
-      "tags": [
-        "devops"
-      ],
-      "source": "RemoteOK",
-      "posted_at": "2026-12-06T08:00:05+00:00",
-      "fetched_at": "2026-12-08T05:52:05.063483",
-      "match_score": 30.68,
-      "score_breakdown": {
-        "semantic_similarity": 0.4411,
-        "semantic_score": 30.68,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-08T05:52:27.963701"
-    },
-    {
-      "id": "arbeitnow_software-engineer-net-woerden-145203",
-      "title": "Software Engineer (.NET)",
-      "company": "CCS Connects",
-      "location": "Woerden, Utrecht, Nederland",
-      "description": "<p class=\"MsoNormal\"><strong>Your Mission</strong></p><p class=\"MsoNormal\"><br>As a Software Engineer at CCS, you'll play a key role in our modernization journey\u2014bridging legacy systems with future-ready solutions. You\u2019ll help deliver innovative, high-quality software that transforms how our clients operate. Modernization is not just about adopting new technologies\u2014it\u2019s about continuously improving how we build, learn, and grow. You love experimenting, learning by doing, and inspiring others to ",
-      "url": "https://www.arbeitnow.nl/jobs/companies/ccs-connects/software-engineer-net-woerden-145203",
-      "remote": false,
-      "tags": [
-        "Development"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1796646703,
-      "fetched_at": "2026-12-08T05:52:12.468061",
-      "match_score": 30.35,
-      "score_breakdown": {
-        "semantic_similarity": 0.4385,
-        "semantic_score": 30.35,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-08T05:52:27.964353"
+      "scored_at": "2026-12-08T17:20:17.744969"
     },
     {
       "id": "remoteok_1138632",
@@ -297,7 +228,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-06T00:20:04+00:00",
-      "fetched_at": "2026-12-08T05:52:05.063489",
+      "fetched_at": "2026-12-08T17:19:56.292961",
       "match_score": 29.07,
       "score_breakdown": {
         "semantic_similarity": 0.4284,
@@ -305,7 +236,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-08T05:52:27.963728"
+      "scored_at": "2026-12-08T17:20:17.744187"
     },
     {
       "id": "arbeitnow_ai-engineer-azure-generative-ai-relocation-provided-amsterdam-86584",
@@ -320,7 +251,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1796699321,
-      "fetched_at": "2026-12-08T05:52:12.467265",
+      "fetched_at": "2026-12-08T17:20:03.520730",
       "match_score": 28.85,
       "score_breakdown": {
         "semantic_similarity": 0.4267,
@@ -328,7 +259,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-08T05:52:27.964286"
+      "scored_at": "2026-12-08T17:20:17.745230"
     },
     {
       "id": "arbeitnow_azure-devops-engineer-relocation-provided-amsterdam-5737",
@@ -343,7 +274,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1796699321,
-      "fetched_at": "2026-12-08T05:52:12.467184",
+      "fetched_at": "2026-12-08T17:20:03.520622",
       "match_score": 27.67,
       "score_breakdown": {
         "semantic_similarity": 0.4174,
@@ -351,30 +282,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-08T05:52:27.964264"
-    },
-    {
-      "id": "arbeitnow_fde-ai-solutions-engineer-switzerland-460704",
-      "title": "(FDE)/ AI Solutions Engineer",
-      "company": "Jobgether",
-      "location": "Switzerland",
-      "description": "<div>\n<p><strong>This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Forward Deployed Engineer (FDE) / AI Solutions Engineer based in Switzerland.</strong></p>\n<p>The Forward Deployed Engineer will work directly with clients to transform complex business challenges into practical, production-ready technology solutions.<br>Combining software engineering, AI development, and system integration, this role bridges the gap ",
-      "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/fde-ai-solutions-engineer-switzerland-460704",
-      "remote": false,
-      "tags": [
-        "IT"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1796612829,
-      "fetched_at": "2026-12-08T05:52:12.466711",
-      "match_score": 26.82,
-      "score_breakdown": {
-        "semantic_similarity": 0.4107,
-        "semantic_score": 26.82,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-08T05:52:27.964138"
+      "scored_at": "2026-12-08T17:20:17.745201"
     },
     {
       "id": "arbeitnow_machine-learning-engineer-cloud-mlops-genai-relocation-provided-amsterdam-126520",
@@ -389,7 +297,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1796699321,
-      "fetched_at": "2026-12-08T05:52:12.467157",
+      "fetched_at": "2026-12-08T17:20:03.520587",
       "match_score": 25.08,
       "score_breakdown": {
         "semantic_similarity": 0.397,
@@ -397,53 +305,53 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-08T05:52:27.964245"
+      "scored_at": "2026-12-08T17:20:17.745176"
     },
     {
-      "id": "arbeitnow_staff-digital-product-designer-e-commerce-web-platform-lille-upline-nord-paris-paris-291926",
-      "title": "Staff Digital Product Designer \u2013 E-Commerce / Web Platform",
-      "company": "Junior Data Scientist - Downstream Demand Forecast - Value Chain ...",
-      "location": "Lille, Upline, Nord; Paris, Paris",
-      "description": "&lt;h1&gt;&lt;strong&gt;Staff Digital Product Designer \u2013 E-Commerce / Web Platform&lt;/strong&gt;&lt;/h1&gt;\n&lt;p&gt;&lt;strong&gt;Department:&lt;/strong&gt; E-Commerce &amp;amp; Customer Experience / Web Team&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Level:&lt;/strong&gt; Individual Contributor Lead (Staff Level)&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Location:&lt;/strong&gt; Lille / Paris&amp;nbsp;&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;1. Context &amp;amp; Project&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;Decathlon&#3",
-      "url": "https://www.arbeitnow.fr/jobs/companies/junior-data-scientist-downstream-demand-forecast-value-chain/staff-digital-product-designer-e-commerce-web-platform-lille-upline-nord-paris-paris-291926",
-      "remote": false,
-      "tags": [
-        "Product Design"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1796669733,
-      "fetched_at": "2026-12-08T05:52:12.465592",
-      "match_score": 24.11,
-      "score_breakdown": {
-        "semantic_similarity": 0.3894,
-        "semantic_score": 24.11,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-08T05:52:27.963978"
-    },
-    {
-      "id": "arbeitnow_senior-platform-engineer-lille-btwin-village-nord-paris-paris-25777",
-      "title": "Senior Platform Engineer",
-      "company": "Decathlontechnology",
-      "location": "Lille - Btwin Village, Nord; Paris, Paris",
-      "description": "&lt;h2&gt;&lt;strong&gt;Senior Platform Engineer&amp;nbsp;&lt;/strong&gt;&lt;/h2&gt;\n&lt;h3&gt;&lt;strong&gt;\u00c0 propos du r\u00f4le et de l&#39;\u00e9quipe&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;La &lt;strong&gt;Cloud Platform Engineering (CPE)&lt;/strong&gt; est une Business Unit de pr\u00e8s de 200 personnes qui continue de se renforcer pour accompagner les ambitions tech de Decathlon. Notre objectif principal est de rationaliser le catalogue de produits techniques et de fournir des services cl\u00e9 en main pour les ",
-      "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/senior-platform-engineer-lille-btwin-village-nord-paris-paris-25777",
+      "id": "arbeitnow_staff-ai-engineer-zurich-297988",
+      "title": "Staff AI Engineer",
+      "company": "Visium",
+      "location": "Z\u00fcrich, Switzerland",
+      "description": "<p><strong>Visium combines strategy, frontier AI, and deep regulated-industry expertise to build and deploy AI-native systems that reinvent how businesses operate - unlocking the value of AI at scale.</strong></p><p>We're not a strategy firm that ships slide decks and walks away. Not a tech consultancy that builds what won't get adopted. Not a product company chasing problems it doesn't understand. We're all three at once: strategy, deep technical and integration expertise, and product, working ",
+      "url": "https://www.arbeitnow.ch/jobs/companies/visium/staff-ai-engineer-zurich-297988",
       "remote": false,
       "tags": [
         "Engineering"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1796669733,
-      "fetched_at": "2026-12-08T05:52:12.465690",
-      "match_score": 21.12,
+      "posted_at": 1796732404,
+      "fetched_at": "2026-12-08T17:20:03.518330",
+      "match_score": 23.94,
       "score_breakdown": {
-        "semantic_similarity": 0.3659,
-        "semantic_score": 21.12,
+        "semantic_similarity": 0.3881,
+        "semantic_score": 23.94,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-08T05:52:27.964003"
+      "scored_at": "2026-12-08T17:20:17.744916"
+    },
+    {
+      "id": "arbeitnow_staff-ai-engineer-lausanne-452486",
+      "title": "Staff AI Engineer",
+      "company": "Visium",
+      "location": "Lausanne, Switzerland",
+      "description": "<p><strong>Visium combines strategy, frontier AI, and deep regulated-industry expertise to build and deploy AI-native systems that reinvent how businesses operate - unlocking the value of AI at scale.</strong></p><p>We're not a strategy firm that ships slide decks and walks away. Not a tech consultancy that builds what won't get adopted. Not a product company chasing problems it doesn't understand. We're all three at once: strategy, deep technical and integration expertise, and product, working ",
+      "url": "https://www.arbeitnow.ch/jobs/companies/visium/staff-ai-engineer-lausanne-452486",
+      "remote": false,
+      "tags": [
+        "Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1796732404,
+      "fetched_at": "2026-12-08T17:20:03.518359",
+      "match_score": 23.94,
+      "score_breakdown": {
+        "semantic_similarity": 0.3881,
+        "semantic_score": 23.94,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-08T17:20:17.744942"
     },
     {
       "id": "arbeitnow_senior-mlops-engineer-rpd-paris-52013",
@@ -458,7 +366,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1796699320,
-      "fetched_at": "2026-12-08T05:52:12.464219",
+      "fetched_at": "2026-12-08T17:20:03.517727",
       "match_score": 20.85,
       "score_breakdown": {
         "semantic_similarity": 0.3638,
@@ -466,7 +374,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-08T05:52:27.963954"
+      "scored_at": "2026-12-08T17:20:17.744860"
     },
     {
       "id": "remoteok_1138691",
@@ -481,7 +389,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-07T03:00:05+00:00",
-      "fetched_at": "2026-12-08T05:52:05.063452",
+      "fetched_at": "2026-12-08T17:19:56.292935",
       "match_score": 19.87,
       "score_breakdown": {
         "semantic_similarity": 0.3561,
@@ -489,7 +397,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-08T05:52:27.963597"
+      "scored_at": "2026-12-08T17:20:17.744067"
     },
     {
       "id": "remoteok_1138690",
@@ -504,7 +412,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-07T02:40:04+00:00",
-      "fetched_at": "2026-12-08T05:52:05.063467",
+      "fetched_at": "2026-12-08T17:19:56.292945",
       "match_score": 19.45,
       "score_breakdown": {
         "semantic_similarity": 0.3528,
@@ -512,53 +420,30 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-08T05:52:27.963633"
+      "scored_at": "2026-12-08T17:20:17.744110"
     },
     {
-      "id": "arbeitnow_ai-product-manager-switzerland-98559",
-      "title": "AI Product Manager",
-      "company": "Jobgether",
-      "location": "Switzerland",
-      "description": "<div>\n<p data-pm-slice=\"1 1 []\"><strong>This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for an AI Product Manager based in Switzerland.</strong></p>\n<p>As an AI Product Manager, you will shape the strategy and development of innovative products at the intersection of artificial intelligence, web data, and agentic software development. You will define how developers and AI-powered applications access and leverage web da",
-      "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/ai-product-manager-switzerland-98559",
+      "id": "arbeitnow_operations-manager-headington-oxford-44825",
+      "title": "Operations Manager",
+      "company": "Lumai",
+      "location": "Oxford HQ",
+      "description": "<h1><strong>The Role</strong></h1><p style=\"min-height:1.5em\">Lumai is growing quickly, and we're looking for our first Operations Manager to build the operational heart of a fast-growing company. With new offices and laboratories on the way and our footprint expanding into new locations, you'll lead office moves and new lab builds from first plan to opening day. You'll also own everything that keeps the business running safely and smoothly, from facilities, health &amp; safety and corporate sup",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/lumai/operations-manager-headington-oxford-44825",
       "remote": false,
       "tags": [
-        "Product"
+        "Central Teams"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1796612829,
-      "fetched_at": "2026-12-08T05:52:13.873505",
-      "match_score": 18.6,
+      "posted_at": 1796744429,
+      "fetched_at": "2026-12-08T17:20:03.514440",
+      "match_score": 18.2,
       "score_breakdown": {
-        "semantic_similarity": 0.3462,
-        "semantic_score": 18.6,
+        "semantic_similarity": 0.343,
+        "semantic_score": 18.2,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-08T05:52:27.964422"
-    },
-    {
-      "id": "arbeitnow_senior-software-engineer-software-architect-ai-cloud-dusseldorf-33110",
-      "title": "Senior Software Engineer / Software Architect \u2013 AI & Cloud (m/w/d)",
-      "company": "ProcuVia AG",
-      "location": "D\u00fcsseldorf",
-      "description": "<p>Die ProcuVia AG entwickelt praxisnahe Softwarel\u00f6sungen f\u00fcr Einkauf, Supply Chain und angrenzende Unternehmensprozesse. Unsere St\u00e4rke liegt in der Verbindung aus Fachlichkeit, Digitalisierung und KI. Wir arbeiten eng an realen Anwendungsf\u00e4llen unserer Kunden und entwickeln daraus Software, die operativ echten Mehrwert schafft.</p><p>Daf\u00fcr suchen wir einen Senior Full-Stack-Entwickler (m/w/d), der aus fachlichen Anforderungen, Analysen und bestehenden Prototypen stabile, wartbare und weiterentw",
-      "url": "https://www.arbeitnow.com/jobs/companies/procuvia-ag/senior-software-engineer-software-architect-ai-cloud-dusseldorf-33110",
-      "remote": false,
-      "tags": [
-        "Software Development"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1796659255,
-      "fetched_at": "2026-12-08T05:52:12.462167",
-      "match_score": 16.97,
-      "score_breakdown": {
-        "semantic_similarity": 0.3333,
-        "semantic_score": 16.97,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-08T05:52:27.963874"
+      "scored_at": "2026-12-08T17:20:17.744618"
     },
     {
       "id": "remoteok_1138559",
@@ -573,7 +458,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-04T08:40:03+00:00",
-      "fetched_at": "2026-12-08T05:52:05.063502",
+      "fetched_at": "2026-12-08T17:19:56.292977",
       "match_score": 16.18,
       "score_breakdown": {
         "semantic_similarity": 0.3271,
@@ -581,99 +466,99 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-08T05:52:27.963750"
+      "scored_at": "2026-12-08T17:20:17.744215"
     },
     {
-      "id": "arbeitnow_senior-resource-manager-glasgow-369581",
-      "title": "Senior Resource Manager",
-      "company": "Waracle",
-      "location": "Glasgow, Scotland, United Kingdom",
-      "description": "<p><span style=\"color:#000000\">Waracle are looking for a </span><strong><span style=\"color:#000000\">Senior Resource Manager</span></strong><span style=\"color:#000000\"> for an exciting new role joining our world-class digital technology consultancy and home to a diverse, smart, curious and ambitious community of specialists in technology-driven transformation.</span></p><p><span style=\"color:#000000\">We work with ambitious clients to help them solve their biggest business and customer challenges.",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/waracle/senior-resource-manager-glasgow-369581",
+      "id": "arbeitnow_pod-lead-ai-london-373986",
+      "title": "Pod Lead, AI",
+      "company": "Datatonic",
+      "location": "London",
+      "description": "<h1><strong>Shape the Future of AI &amp; Data with Us</strong></h1><p style=\"min-height:1.5em\">Datatonic is Google Cloud's premier AI and data partner, specializing in designing, building, and operating production AI systems. We combine software engineering, machine learning, data engineering, and analytics on Google Cloud Platform (GCP) with top-tier consulting skills to turn complex business requirements into reliable, production-grade products.</p><p style=\"min-height:1.5em\"></p><h2><strong>Y",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/datatonic/pod-lead-ai-london-373986",
       "remote": false,
       "tags": [
-        "Operations"
+        "Technical Delivery"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1796700678,
-      "fetched_at": "2026-12-08T05:52:12.463263",
-      "match_score": 15.49,
+      "posted_at": 1796744428,
+      "fetched_at": "2026-12-08T17:20:03.514749",
+      "match_score": 13.83,
       "score_breakdown": {
-        "semantic_similarity": 0.3217,
-        "semantic_score": 15.49,
+        "semantic_similarity": 0.3087,
+        "semantic_score": 13.83,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-08T05:52:27.963935"
+      "scored_at": "2026-12-08T17:20:17.744671"
     },
     {
-      "id": "arbeitnow_staff-software-engineer-agentic-search-runtime-zurich-392953",
-      "title": "Staff Software Engineer (Agentic Search) - Runtime",
-      "company": "Nebius",
-      "location": "Zurich",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Nebius:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.&lt;/p&gt;\n&lt;p&gt;Built by engineers, for engineers. From large-scale GPU ",
-      "url": "https://www.arbeitnow.ch/jobs/companies/nebius/staff-software-engineer-agentic-search-runtime-zurich-392953",
+      "id": "arbeitnow_senior-software-engineer-platform-berlin-85960",
+      "title": "Senior Software Engineer, Platform",
+      "company": "Gigs",
+      "location": "Berlin",
+      "description": "<h2><strong>About Gigs</strong></h2><p style=\"min-height:1.5em\">At Gigs, we're building the operating system for mobile services\u2014a platform that lets tech companies embed global connectivity into their products effortlessly.</p><p style=\"min-height:1.5em\">Just as Stripe lets any business add a payment button in seconds, Gigs empowers platforms to weave in connectivity\u2014bridging the traditional world of telecom with modern tech. From fintechs launching mobile services to HR platforms offering work",
+      "url": "https://www.arbeitnow.com/jobs/companies/gigs/senior-software-engineer-platform-berlin-85960",
       "remote": false,
       "tags": [
-        "Agentic Search"
+        "Engineering"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1796583322,
-      "fetched_at": "2026-12-08T05:52:12.466856",
-      "match_score": 14.89,
+      "posted_at": 1796733618,
+      "fetched_at": "2026-12-08T17:20:03.512536",
+      "match_score": 13.47,
       "score_breakdown": {
-        "semantic_similarity": 0.317,
-        "semantic_score": 14.89,
+        "semantic_similarity": 0.3059,
+        "semantic_score": 13.47,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-08T05:52:27.964159"
+      "scored_at": "2026-12-08T17:20:17.744436"
     },
     {
-      "id": "arbeitnow_staff-software-engineer-agentic-search-crawler-zurich-369908",
-      "title": "Staff  Software Engineer (Agentic Search) - Crawler",
-      "company": "Nebius",
-      "location": "Zurich",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Nebius:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.&lt;/p&gt;\n&lt;p&gt;Built by engineers, for engineers. From large-scale GPU ",
-      "url": "https://www.arbeitnow.ch/jobs/companies/nebius/staff-software-engineer-agentic-search-crawler-zurich-369908",
+      "id": "arbeitnow_ai-quality-evaluation-intern-paris-142829",
+      "title": "AI Quality & Evaluation Intern",
+      "company": "Backmarket",
+      "location": "Paris",
+      "description": "<h2>Hi, we\u2019re Back Market.</h2><p style=\"min-height:1.5em\">We\u2019re here to help <strong>make tech reliable, affordable, and better than new</strong>. We're a global marketplace for refurbished devices, helping lower our collective environmental impact by providing trustworthy, affordable tech with 92% less carbon emissions than new.</p><p style=\"min-height:1.5em\">Yep, you read that right. Turns out refurbished tech is way better for the planet than new. In fact, With every device purchased on Back",
+      "url": "https://www.arbeitnow.fr/jobs/companies/backmarket/ai-quality-evaluation-intern-paris-142829",
       "remote": false,
       "tags": [
-        "Agentic Search"
+        "INTERNSHIPS"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1796583322,
-      "fetched_at": "2026-12-08T05:52:12.466859",
-      "match_score": 14.37,
+      "posted_at": 1796712012,
+      "fetched_at": "2026-12-08T17:20:03.516946",
+      "match_score": 13.17,
       "score_breakdown": {
-        "semantic_similarity": 0.3129,
-        "semantic_score": 14.37,
+        "semantic_similarity": 0.3035,
+        "semantic_score": 13.17,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-08T05:52:27.964177"
+      "scored_at": "2026-12-08T17:20:17.744821"
     },
     {
-      "id": "arbeitnow_backend-developer-s-hertogenbosch-46953",
-      "title": "Backend Developer",
-      "company": "Prijsvrij Vakanties",
-      "location": "'s-Hertogenbosch, Noord-Brabant, Nederland",
-      "description": "<p class=\"MsoNormal\"><strong>Wil jij bouwen aan de systemen achter onze reisplatformen en meewerken aan innovatieve oplossingen voor duizenden klanten per dag? Dan is deze functie iets voor jou. Jij zorgt dat de techniek soepel draait en dat onze idee\u00ebn werkelijkheid worden.</strong></p><p class=\"MsoNormal\"><strong>&nbsp;</strong></p><p class=\"MsoNormal\"><strong>Check(-in), maar wat ga je dan precies doen?<br></strong>Als Backend Developer bouw je mee aan de ruggengraat van onze applicaties. Je ",
-      "url": "https://www.arbeitnow.nl/jobs/companies/prijsvrij-vakanties/backend-developer-s-hertogenbosch-46953",
+      "id": "arbeitnow_evaluation-engineer-applied-ai-paris-91045",
+      "title": "Evaluation Engineer, Applied AI",
+      "company": "Mistral.ai",
+      "location": "Paris",
+      "description": "<h2><strong>About Mistral</strong></h2><p style=\"min-height:1.5em\">Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms.</p><p style=\"min-height:1.5em\">We are a dynamic, collaborative team passionate about AI and it",
+      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/evaluation-engineer-applied-ai-paris-91045",
       "remote": false,
       "tags": [
-        "Tech"
+        "Solutions"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1796646704,
-      "fetched_at": "2026-12-08T05:52:16.295900",
-      "match_score": 10.93,
+      "posted_at": 1796722816,
+      "fetched_at": "2026-12-08T17:20:03.516645",
+      "match_score": 12.96,
       "score_breakdown": {
-        "semantic_similarity": 0.2859,
-        "semantic_score": 10.93,
+        "semantic_similarity": 0.3019,
+        "semantic_score": 12.96,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-08T05:52:27.964492"
+      "scored_at": "2026-12-08T17:20:17.744755"
     },
     {
       "id": "arbeitnow_staff-applied-ai-engineer-autonomous-supply-chains-amsterdam-268144",
@@ -688,7 +573,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1796691319,
-      "fetched_at": "2026-12-08T05:52:12.467328",
+      "fetched_at": "2026-12-08T17:20:03.520816",
       "match_score": 10.43,
       "score_breakdown": {
         "semantic_similarity": 0.2819,
@@ -696,78 +581,122 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-08T05:52:27.964327"
+      "scored_at": "2026-12-08T17:20:17.745282"
     },
     {
-      "id": "arbeitnow_java-software-engineer-deviens-un-developpeur-augmente-bordeaux-389748",
-      "title": "Java Software Engineer \u2013 Deviens un d\u00e9veloppeur augment\u00e9",
-      "company": "SFEIR",
-      "location": "Bordeaux",
-      "description": "<div>\n<h3><span style=\"color: #000000;\">\ud83d\udd0e Qui sommes-nous ?&nbsp;</span></h3>\n<p><span style=\"color: #000000;\">SFEIR est un catalyseur d'innovation technologique \u00e0 la pointe de la r\u00e9volution IA. Nous transformons les organisations en cr\u00e9ant un impact tangible et durable, non pas en suivant les tendances, mais en les industrialisant aux c\u00f4t\u00e9s de nos clients.&nbsp;Nous croyons que l'avenir de l'ing\u00e9nierie logicielle r\u00e9side dans la synergie entre un artisanat code rigoureux et la ma\u00eetrise du Contex",
-      "url": "https://www.arbeitnow.fr/jobs/companies/sfeir/java-software-engineer-deviens-un-developpeur-augmente-bordeaux-389748",
+      "id": "arbeitnow_forward-deployed-engineer-london-340442",
+      "title": "Forward Deployed Engineer",
+      "company": "Artificial Societies",
+      "location": "London",
+      "description": "<p style=\"min-height:1.5em\">Artificial Societies helps organisations understand how real-world audiences think, feel, and respond, without the cost, delay, or limitations of traditional research. We build large-scale simulated populations grounded in real-world data, enabling clients to test messages, strategies, and concepts. Our clients love the ability to receive insights backed by thousands of responses in hours rather than months, and to access previously inaccessible audiences (e.g. invest",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/artificial-societies/forward-deployed-engineer-london-340442",
+      "remote": false,
+      "tags": [
+        "Deployment"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1796744427,
+      "fetched_at": "2026-12-08T17:20:03.515448",
+      "match_score": 10.18,
+      "score_breakdown": {
+        "semantic_similarity": 0.28,
+        "semantic_score": 10.18,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-08T17:20:17.744728"
+    },
+    {
+      "id": "arbeitnow_staff-product-engineer-connect-berlin-170920",
+      "title": "Staff Product Engineer (Connect)",
+      "company": "Gigs",
+      "location": "Berlin",
+      "description": "<h2><strong>About Gigs</strong></h2><p style=\"min-height:1.5em\">At Gigs, we're building the operating system for mobile services\u2014a platform that lets tech companies embed global connectivity into their products effortlessly.</p><p style=\"min-height:1.5em\">Just as Stripe lets any business add a payment button in seconds, Gigs empowers platforms to weave in connectivity\u2014bridging the traditional world of telecom with modern tech. From fintechs launching mobile services to HR platforms offering work",
+      "url": "https://www.arbeitnow.com/jobs/companies/gigs/staff-product-engineer-connect-berlin-170920",
+      "remote": false,
+      "tags": [
+        "Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1796733618,
+      "fetched_at": "2026-12-08T17:20:03.512809",
+      "match_score": 9.33,
+      "score_breakdown": {
+        "semantic_similarity": 0.2733,
+        "semantic_score": 9.33,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-08T17:20:17.744526"
+    },
+    {
+      "id": "arbeitnow_software-release-configuration-manager-gilching-225202",
+      "title": "Software Release & Configuration Manager (m/f/d)",
+      "company": "Quantum-Systems GmbH",
+      "location": "Gilching, Bayern, Germany",
+      "description": "<p><strong>About the role:</strong></p><p class=\"Paragraph SCXW82668455 BCX8\">As a Software Release &amp; Configuration Manager (m/f/d), you will be the central point of control for all software delivery activities across multiple software engineering teams. You will oversee feature development progress, manage release schedules, and ensure timely delivery of high-quality software for our advanced drone systems.</p><p class=\"Paragraph SCXW82668455 BCX8\">You will coordinate daily operations, mana",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/software-release-configuration-manager-gilching-225202",
       "remote": false,
       "tags": [
         "Software"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1796645272,
-      "fetched_at": "2026-12-08T05:52:12.465995",
-      "match_score": 10.21,
+      "posted_at": 1796743885,
+      "fetched_at": "2026-12-08T17:20:03.511277",
+      "match_score": 8.94,
       "score_breakdown": {
-        "semantic_similarity": 0.2802,
-        "semantic_score": 10.21,
+        "semantic_similarity": 0.2702,
+        "semantic_score": 8.94,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-08T05:52:27.964052"
+      "scored_at": "2026-12-08T17:20:17.744286"
     },
     {
-      "id": "arbeitnow_software-developer-android-stuttgart-baden-wurttemberg-100293",
-      "title": "Software Developer - Android (m/f/d)",
-      "company": "Anydesk",
-      "location": "Stuttgart, Baden-W\u00fcrttemberg",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;div class=&quot;container&quot;&gt;\n&lt;div class=&quot;row&quot;&gt;\n&lt;div class=&quot;col-12&quot;&gt;\n&lt;h4&gt;About Us&lt;/h4&gt;\n&lt;br&gt;AnyDesk was founded under the belief that software technology and global connectivity can be a means to improve the way society functions. Today, AnyDesk builds a platform technology to reinvent the internet.&lt;br&gt;&lt;br&gt;&lt;strong&gt;Join us in shaping the future of software technology!&lt;/strong",
-      "url": "https://www.arbeitnow.com/jobs/companies/anydesk/software-developer-android-stuttgart-baden-wurttemberg-100293",
+      "id": "arbeitnow_senior-engineering-manager-connect-berlin-267416",
+      "title": "Senior Engineering Manager (Connect)",
+      "company": "Gigs",
+      "location": "Berlin",
+      "description": "<h2><strong>About Gigs</strong></h2><p style=\"min-height:1.5em\">At Gigs, we're building the operating system for mobile services\u2014a platform that lets tech companies embed global connectivity into their products effortlessly.</p><p style=\"min-height:1.5em\">Just as Stripe lets any business add a payment button in seconds, Gigs empowers platforms to weave in connectivity\u2014bridging the traditional world of telecom with modern tech. From fintechs launching mobile services to HR platforms offering work",
+      "url": "https://www.arbeitnow.com/jobs/companies/gigs/senior-engineering-manager-connect-berlin-267416",
       "remote": false,
       "tags": [
-        "Development"
+        "Engineering"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1796669728,
-      "fetched_at": "2026-12-08T05:52:13.867949",
-      "match_score": 9.35,
+      "posted_at": 1796733618,
+      "fetched_at": "2026-12-08T17:20:03.512641",
+      "match_score": 8.45,
       "score_breakdown": {
-        "semantic_similarity": 0.2734,
-        "semantic_score": 9.35,
+        "semantic_similarity": 0.2664,
+        "semantic_score": 8.45,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-08T05:52:27.964400"
+      "scored_at": "2026-12-08T17:20:17.744497"
     },
     {
-      "id": "arbeitnow_engineering-manager-data-enrichment-london-488625",
-      "title": "Engineering Manager, Data Enrichment",
-      "company": "Wayve",
-      "location": "London, United Kingdom",
-      "description": "<div><div style=\"left:0px;width:100%;height:0px;position:relative;padding-bottom:56.25%\"><iframe src=\"https://embedded-media.ashbyhq.com/embed/c3dedbb7-82c2-4668-a1bf-b53c8f870af0/8c1bb54c-6e60-48b5-8dbb-5631ddd06204\" style=\"top:0px;left:0px;width:100%;height:100%;position:absolute;border:0px\" allowfullscreen=\"true\" scrolling=\"no\" allow=\"encrypted-media *; picture-in-picture *;\" sandbox=\"allow-scripts allow-same-origin allow-presentation\"></iframe></div></div><p style=\"min-height:1.5em\"></p><p s",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/wayve/engineering-manager-data-enrichment-london-488625",
+      "id": "arbeitnow_langfuse-senior-software-engineer-sdk-berlin-296958",
+      "title": "Langfuse - Senior Software Engineer, SDK",
+      "company": "Clickhouse",
+      "location": "Germany",
+      "description": "<h1><strong>Why SDK Engineering at Langfuse</strong></h1><h2><strong>Your work will have an outsized impact.</strong></h2><p style=\"min-height:1.5em\">Our SDKs are downloaded 26M+ times per month. When you ship a new integration or improve SDK performance, thousands of developers benefit the same day \u2014 and they'll tell you about it in GitHub issues, on Twitter, and in our community channels. Everything you build is open source (MIT-licensed) and immediately visible.</p><p style=\"min-height:1.5em\"",
+      "url": "https://www.arbeitnow.com/jobs/companies/clickhouse/langfuse-senior-software-engineer-sdk-berlin-296958",
       "remote": false,
       "tags": [
-        "Simulation",
-        "Evaluation",
-        "Validation"
+        "Engineering"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1796701216,
-      "fetched_at": "2026-12-08T05:52:12.462991",
-      "match_score": 8.5,
+      "posted_at": 1796744424,
+      "fetched_at": "2026-12-08T17:20:03.511094",
+      "match_score": 8.42,
       "score_breakdown": {
-        "semantic_similarity": 0.2668,
-        "semantic_score": 8.5,
+        "semantic_similarity": 0.2662,
+        "semantic_score": 8.42,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-08T05:52:27.963885"
+      "scored_at": "2026-12-08T17:20:17.744257"
     },
     {
       "id": "arbeitnow_data-engineer-zurich-or-lausanne-switzerland-480703",
@@ -783,7 +712,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1796689218,
-      "fetched_at": "2026-12-08T05:52:12.466242",
+      "fetched_at": "2026-12-08T17:20:03.518709",
       "match_score": 7.34,
       "score_breakdown": {
         "semantic_similarity": 0.2577,
@@ -791,7 +720,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-08T05:52:27.964097"
+      "scored_at": "2026-12-08T17:20:17.744996"
     },
     {
       "id": "arbeitnow_data-engineer-zurich-or-lausanne-switzerland-zurich-417999",
@@ -807,7 +736,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1796689218,
-      "fetched_at": "2026-12-08T05:52:12.466258",
+      "fetched_at": "2026-12-08T17:20:03.518729",
       "match_score": 7.34,
       "score_breakdown": {
         "semantic_similarity": 0.2577,
@@ -815,30 +744,76 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-08T05:52:27.964116"
+      "scored_at": "2026-12-08T17:20:17.745022"
     },
     {
-      "id": "arbeitnow_technical-product-owner-integrations-berlin-496458",
-      "title": "Technical Product Owner | Integrations (m/f/d)",
-      "company": "Superchat",
+      "id": "arbeitnow_engineering-manager-usage-berlin-127861",
+      "title": "Engineering Manager (Usage)",
+      "company": "Gigs",
       "location": "Berlin",
-      "description": "<p><strong>At Superchat, we're rebuilding how businesses talk to their customers. AI is becoming the engine of that communication. Integrations are what give that engine teeth: the data, the tools, the systems that turn a clever agent into one that actually closes loops.</strong></p>\n<p>Founded in 2020, Superchat has become the platform of choice for <strong>10,000+ businesses worldwide</strong>, from globally recognized brands like Allianz, Auto1, Enpal, Danone, and GASAG to the small businesse",
-      "url": "https://www.arbeitnow.com/jobs/companies/superchat/technical-product-owner-integrations-berlin-496458",
+      "description": "<h2><strong>About Gigs</strong></h2><p style=\"min-height:1.5em\">At Gigs, we're building the operating system for mobile services\u2014a platform that lets tech companies embed global connectivity into their products effortlessly.</p><p style=\"min-height:1.5em\">Just as Stripe lets any business add a payment button in seconds, Gigs empowers platforms to weave in connectivity\u2014bridging the traditional world of telecom with modern tech. From fintechs launching mobile services to HR platforms offering work",
+      "url": "https://www.arbeitnow.com/jobs/companies/gigs/engineering-manager-usage-berlin-127861",
       "remote": false,
       "tags": [
-        "Product Management"
+        "Engineering"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1796662850,
-      "fetched_at": "2026-12-08T05:52:12.462075",
-      "match_score": 4.35,
+      "posted_at": 1796733618,
+      "fetched_at": "2026-12-08T17:20:03.512590",
+      "match_score": 6.28,
       "score_breakdown": {
-        "semantic_similarity": 0.2342,
-        "semantic_score": 4.35,
+        "semantic_similarity": 0.2493,
+        "semantic_score": 6.28,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-08T05:52:27.963845"
+      "scored_at": "2026-12-08T17:20:17.744467"
+    },
+    {
+      "id": "arbeitnow_tech-lead-android-united-kingdom-54996",
+      "title": "Tech Lead - Android",
+      "company": "I6",
+      "location": "United Kingdom",
+      "description": "<p style=\"min-height:1.5em\"><strong><u>About i6 Group</u></strong></p><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\">\u00a0</div><p style=\"min-height:1.5em\">i6 provides the world\u2019s most advanced end-to-end Aviation fuel management technology - enabling operational efficiency, transparency, and sustainability for airlines, fuel service providers, and suppliers.</p><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\">\u00a0</div><p style=\"min-height:1.5em\">Our cloud-based solutions",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/i6/tech-lead-android-united-kingdom-54996",
+      "remote": false,
+      "tags": [
+        "Product & Tech"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1796744428,
+      "fetched_at": "2026-12-08T17:20:03.514495",
+      "match_score": 4.28,
+      "score_breakdown": {
+        "semantic_similarity": 0.2336,
+        "semantic_score": 4.28,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-08T17:20:17.744644"
+    },
+    {
+      "id": "arbeitnow_data-engineer-zwolle-137594",
+      "title": "Data Engineer",
+      "company": "Univ\u00e9",
+      "location": "Zwolle, Overijssel, Nederland",
+      "description": "<p class=\"MsoNormal\">Wil jij bouwen aan betrouwbare dataproducten die door heel Univ\u00e9 worden gebruikt? Binnen het Data &amp; AI Office werk je met Snowflake, dbt, Azure, Git en CI/CD. Je maakt van beschikbare brondata goed gemodelleerde, geteste en beheersbare dataproducten voor analyses, rapportages, self-service en AI-toepassingen.</p><p class=\"MsoNormal\">We zoeken een Data Engineer die data engineering combineert met software-engineering. Iemand die verantwoordelijkheid neemt voor wat hij of ",
+      "url": "https://www.arbeitnow.nl/jobs/companies/unive/data-engineer-zwolle-137594",
+      "remote": false,
+      "tags": [
+        "IT & Data"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1796733107,
+      "fetched_at": "2026-12-08T17:20:03.519737",
+      "match_score": 2.43,
+      "score_breakdown": {
+        "semantic_similarity": 0.2191,
+        "semantic_score": 2.43,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-08T17:20:17.745054"
     },
     {
       "id": "arbeitnow_senior-software-engineer-agentic-search-web-access-engineer-amsterdam-456382",
@@ -853,7 +828,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1796691320,
-      "fetched_at": "2026-12-08T05:52:12.467267",
+      "fetched_at": "2026-12-08T17:20:03.520732",
       "match_score": 1.6,
       "score_breakdown": {
         "semantic_similarity": 0.2126,
@@ -861,30 +836,146 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-08T05:52:27.964301"
+      "scored_at": "2026-12-08T17:20:17.745248"
     },
     {
-      "id": "arbeitnow_research-engineer-london-121463",
-      "title": "Research Engineer",
-      "company": "Relationrx",
-      "location": "London",
-      "description": "<h2><strong>About Relation</strong></h2><p style=\"min-height:1.5em\">Relation is a sector defining TechBio company developing transformational medicines, with technology at our core. Our ambition is to understand human biology in unprecedented ways, discovering therapies to treat some of life\u2019s most devastating diseases. We leverage single-cell multi-omics from patient tissue, functional assays, and machine learning to drive disease understanding, from cause to cure.</p><p style=\"min-height:1.5em",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/relationrx/research-engineer-london-121463",
+      "id": "arbeitnow_software-engineer-vehicle-connectivity-munich-204165",
+      "title": "Software Engineer Vehicle & Connectivity (m/w/d)",
+      "company": "HEERO Motors",
+      "location": "Munich",
+      "description": "<h2>Du schreibst die Software, mit der die neue Generation mit ihren Betreibern spricht.</h2><p>Bei HEERO Motors entwickeln wir die neue Generation elektrischer Nutzfahrzeuge \u2013 Designed in Munich, vernetzt vom ersten Tag an. F\u00fcr unsere Kunden ist ein Fahrzeug nur so gut wie die Daten, die es liefert: Ladezustand, Verf\u00fcgbarkeit, Wartungsbedarf, Einsatzplanung. Daraus entsteht Zuverl\u00e4ssigkeit \u2013 und Zuverl\u00e4ssigkeit ist unsere eigentliche W\u00e4hrung.</p><p>Du baust die Br\u00fccke zwischen Fahrzeug und HEER",
+      "url": "https://www.arbeitnow.com/jobs/companies/heero-motors/software-engineer-vehicle-connectivity-munich-204165",
       "remote": false,
       "tags": [
-        "Engineering"
+        "Embedded Systems",
+        "Firmware Development"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1796701214,
-      "fetched_at": "2026-12-08T05:52:12.463214",
+      "posted_at": 1796736722,
+      "fetched_at": "2026-12-08T17:20:03.511842",
       "match_score": 0.0,
       "score_breakdown": {
-        "semantic_similarity": 0.1615,
+        "semantic_similarity": 0.0931,
         "semantic_score": 0.0,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-08T05:52:27.963915"
+      "scored_at": "2026-12-08T17:20:17.744334"
+    },
+    {
+      "id": "arbeitnow_senior-marketing-manager-b2b-automation-und-growth-marketing-gescher-398303",
+      "title": "Senior Marketing Manager B2B (m/w/d) (Automation und Growth Marketing)",
+      "company": "Windhoff Group",
+      "location": "Gescher",
+      "description": "<p><strong>Sich. Gemeinsam. Entwickeln.</strong></p><p>Die Windhoff Group ist ein IT-Dienstleister mit den Schwerpunkten Data & AI und Software Engineering mit rund 250 Mitarbeitenden. Unser Marketing entwickeln wir gezielt weiter. Wir wollen neue Zielkunden erreichen, Interesse an unserem Portfolio wecken und gemeinsam mit dem Vertrieb neue Gesch\u00e4ftschancen schaffen.</p><p>Daf\u00fcr suchen wir dich. Du entwickelst B2B-Kampagnen, machst komplexe Beratungsthemen verst\u00e4ndlich und bringst Ideen bis zur",
+      "url": "https://www.arbeitnow.com/jobs/companies/windhoff-group/senior-marketing-manager-b2b-automation-und-growth-marketing-gescher-398303",
+      "remote": false,
+      "tags": [
+        "Marketing Manager"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1796734854,
+      "fetched_at": "2026-12-08T17:20:03.512070",
+      "match_score": 0.0,
+      "score_breakdown": {
+        "semantic_similarity": 0.1611,
+        "semantic_score": 0.0,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-08T17:20:17.744372"
+    },
+    {
+      "id": "arbeitnow_software-engineer-managed-nfs-berlin-441117",
+      "title": "Software Engineer (w/m/d) Managed NFS",
+      "company": "IONOS SE",
+      "location": "Berlin",
+      "description": "<h2>\u00dcber IONOS</h2>\n<p>Bei IONOS verwalten wir nicht nur Server, wir pr\u00e4gen mit unseren L\u00f6sungen die digitale Zukunft f\u00fcr \u00fcber 6,2 Millionen Kundinnen und Kunden weltweit. Als Europas f\u00fchrender Hosting-Anbieter und Pionier f\u00fcr unabh\u00e4ngige Cloud-L\u00f6sungen bauen wir eine Infrastruktur der n\u00e4chsten Generation: von souver\u00e4nen Cloud-Architekturen und hochperformanten GPU-Clustern bis hin zu integrierten KI-Automatisierungstools. </p>\n<p>Was uns antreibt: Digitale Entscheidungsfreiheit f\u00fcr Europa und e",
+      "url": "https://www.arbeitnow.com/jobs/companies/ionos-se/software-engineer-managed-nfs-berlin-441117",
+      "remote": false,
+      "tags": [
+        "Software Development"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1796731271,
+      "fetched_at": "2026-12-08T17:20:03.513283",
+      "match_score": 0.0,
+      "score_breakdown": {
+        "semantic_similarity": 0.1999,
+        "semantic_score": 0.0,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-08T17:20:17.744559"
+    },
+    {
+      "id": "arbeitnow_software-engineer-block-storage-provisioning-berlin-23236",
+      "title": "Software Engineer (w/m/d) Block Storage Provisioning",
+      "company": "IONOS SE",
+      "location": "Berlin",
+      "description": "<h2>\u00dcber IONOS</h2>\n<p>Bei IONOS verwalten wir nicht nur Server, wir pr\u00e4gen mit unseren L\u00f6sungen die digitale Zukunft f\u00fcr \u00fcber 6,2 Millionen Kundinnen und Kunden weltweit. Als Europas f\u00fchrender Hosting-Anbieter und Pionier f\u00fcr unabh\u00e4ngige Cloud-L\u00f6sungen bauen wir eine Infrastruktur der n\u00e4chsten Generation: von souver\u00e4nen Cloud-Architekturen und hochperformanten GPU-Clustern bis hin zu integrierten KI-Automatisierungstools. </p>\n<p>Was uns antreibt: Digitale Entscheidungsfreiheit f\u00fcr Europa und e",
+      "url": "https://www.arbeitnow.com/jobs/companies/ionos-se/software-engineer-block-storage-provisioning-berlin-23236",
+      "remote": false,
+      "tags": [
+        "Software Development"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1796729449,
+      "fetched_at": "2026-12-08T17:20:03.513485",
+      "match_score": 0.0,
+      "score_breakdown": {
+        "semantic_similarity": 0.1588,
+        "semantic_score": 0.0,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-08T17:20:17.744590"
+    },
+    {
+      "id": "arbeitnow_hr-business-partner-software-paris-203200",
+      "title": "HR Business Partner - Software",
+      "company": "Alta Ares",
+      "location": "Paris",
+      "description": "<h3>About Alta Ares</h3><p style=\"min-height:1.5em\"><br />Alta Ares is an air defense Neoprime. We build AI-guided interceptors to counter drones and cruise missiles, along with the software platform that powers them.</p><p style=\"min-height:1.5em\">Our customers are NATO-aligned militaries and defense institutions, and our systems are regularly deployed during live exercises and operational demonstrations across Europe, the Middle East, and Asia.</p><p style=\"min-height:1.5em\">Founded in 2024, w",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alta-ares/hr-business-partner-software-paris-203200",
+      "remote": false,
+      "tags": [
+        "People"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1796722814,
+      "fetched_at": "2026-12-08T17:20:03.516761",
+      "match_score": 0.0,
+      "score_breakdown": {
+        "semantic_similarity": 0.1815,
+        "semantic_score": 0.0,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-08T17:20:17.744781"
+    },
+    {
+      "id": "arbeitnow_data-engineer-heerenveen-390888",
+      "title": "Data Engineer",
+      "company": "Univ\u00e9",
+      "location": "Heerenveen, Friesland, Nederland",
+      "description": "<p class=\"MsoNormal\">Zorg jij ervoor dat data niet alleen beschikbaar is, maar ook \u00e9cht goed gebruikt kan worden? Als Data Engineer bij Univ\u00e9 Dichtbij onderhoud en verbeter je bestaande datapipelines en datamodellen en bouw je verder aan een betrouwbare en toekomstbestendige dataomgeving.</p><h4>Wie ben jij</h4><p class=\"MsoNormal\">Je bent een technisch sterke professional die graag uitzoekt hoe systemen, databronnen en processen met elkaar verbonden kunnen worden. Je houdt van complexe vraagstu",
+      "url": "https://www.arbeitnow.nl/jobs/companies/unive/data-engineer-heerenveen-390888",
+      "remote": false,
+      "tags": [
+        "IT & Data"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1796733107,
+      "fetched_at": "2026-12-08T17:20:03.519814",
+      "match_score": 0.0,
+      "score_breakdown": {
+        "semantic_similarity": 0.1515,
+        "semantic_score": 0.0,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-08T17:20:17.745086"
     }
   ]
 }
