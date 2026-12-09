@@ -65,14 +65,14 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-08 17:20 UTC
+**Last updated:** 2026-12-09 02:59 UTC
 
 | Metric | Value |
 |--------|-------|
-| Search runs | 180 |
-| Jobs found (all time) | 5339 |
-| Jobs found (latest run, 2026-12-08) | 41 |
-| Best match (latest run) | Python Software Engineer (Candidates Based in the Netherlands) at Wypoon (score 59) |
+| Search runs | 181 |
+| Jobs found (all time) | 5389 |
+| Jobs found (latest run, 2026-12-09) | 50 |
+| Best match (latest run) | Software Engineer at BHG Financial (score 55) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
 
