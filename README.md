@@ -65,13 +65,13 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-09 19:33 UTC
+**Last updated:** 2026-12-10 10:03 UTC
 
 | Metric | Value |
 |--------|-------|
-| Search runs | 181 |
-| Jobs found (all time) | 5378 |
-| Jobs found (latest run, 2026-12-09) | 39 |
+| Search runs | 182 |
+| Jobs found (all time) | 5418 |
+| Jobs found (latest run, 2026-12-10) | 40 |
 | Best match (latest run) | Software Engineer at BHG Financial (score 55) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
