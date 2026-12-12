@@ -65,14 +65,14 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-12 02:57 UTC
+**Last updated:** 2026-12-12 21:11 UTC
 
 | Metric | Value |
 |--------|-------|
 | Search runs | 184 |
-| Jobs found (all time) | 5524 |
-| Jobs found (latest run, 2026-12-12) | 56 |
-| Best match (latest run) | Software Integration Engineer (C++/Linux) at Benchmark (score 39) |
+| Jobs found (all time) | 5515 |
+| Jobs found (latest run, 2026-12-12) | 47 |
+| Best match (latest run) | Senior Full Stack Developer (PHP & Vue.js) at Dyflexis (score 37) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
 
