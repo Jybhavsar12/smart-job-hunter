@@ -65,14 +65,14 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-11 06:52 UTC
+**Last updated:** 2026-12-12 02:57 UTC
 
 | Metric | Value |
 |--------|-------|
-| Search runs | 183 |
-| Jobs found (all time) | 5468 |
-| Jobs found (latest run, 2026-12-11) | 50 |
-| Best match (latest run) | AWS DevOps Engineer (Candidates based in the Netherlands) at Wypoon (score 41) |
+| Search runs | 184 |
+| Jobs found (all time) | 5524 |
+| Jobs found (latest run, 2026-12-12) | 56 |
+| Best match (latest run) | Software Integration Engineer (C++/Linux) at Benchmark (score 39) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
 
