@@ -65,14 +65,14 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-12 21:11 UTC
+**Last updated:** 2026-12-13 09:21 UTC
 
 | Metric | Value |
 |--------|-------|
-| Search runs | 184 |
-| Jobs found (all time) | 5515 |
-| Jobs found (latest run, 2026-12-12) | 47 |
-| Best match (latest run) | Senior Full Stack Developer (PHP & Vue.js) at Dyflexis (score 37) |
+| Search runs | 185 |
+| Jobs found (all time) | 5564 |
+| Jobs found (latest run, 2026-12-13) | 49 |
+| Best match (latest run) | Software Engineer - Java at Xdesign (score 48) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
 
