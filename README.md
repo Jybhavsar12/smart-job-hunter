@@ -65,14 +65,14 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-14 01:27 UTC
+**Last updated:** 2026-12-14 23:44 UTC
 
 | Metric | Value |
 |--------|-------|
 | Search runs | 186 |
-| Jobs found (all time) | 5594 |
-| Jobs found (latest run, 2026-12-14) | 30 |
-| Best match (latest run) | Staff Software Engineer, Blockchain at Paxos (score 39) |
+| Jobs found (all time) | 5598 |
+| Jobs found (latest run, 2026-12-14) | 34 |
+| Best match (latest run) | Software Engineer, Web (Full stack) at Amo (score 43) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
 
