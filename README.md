@@ -65,14 +65,14 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-13 09:21 UTC
+**Last updated:** 2026-12-14 01:27 UTC
 
 | Metric | Value |
 |--------|-------|
-| Search runs | 185 |
-| Jobs found (all time) | 5564 |
-| Jobs found (latest run, 2026-12-13) | 49 |
-| Best match (latest run) | Software Engineer - Java at Xdesign (score 48) |
+| Search runs | 186 |
+| Jobs found (all time) | 5594 |
+| Jobs found (latest run, 2026-12-14) | 30 |
+| Best match (latest run) | Staff Software Engineer, Blockchain at Paxos (score 39) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
 
