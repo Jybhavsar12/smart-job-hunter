@@ -65,14 +65,14 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-16 16:25 UTC
+**Last updated:** 2026-12-16 23:38 UTC
 
 | Metric | Value |
 |--------|-------|
 | Search runs | 187 |
-| Jobs found (all time) | 5626 |
-| Jobs found (latest run, 2026-12-16) | 28 |
-| Best match (latest run) | Staff Software Engineer, Blockchain at Paxos (score 39) |
+| Jobs found (all time) | 5639 |
+| Jobs found (latest run, 2026-12-16) | 41 |
+| Best match (latest run) | Senior Software Engineer | Security Platform at Arq (score 46) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
 

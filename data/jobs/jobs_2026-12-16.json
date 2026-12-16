@@ -1,7 +1,30 @@
 {
   "date": "2026-12-16",
-  "count": 28,
+  "count": 41,
   "jobs": [
+    {
+      "id": "arbeitnow_senior-software-engineer-security-platform-london-119463",
+      "title": "Senior Software Engineer | Security Platform",
+      "company": "Arq",
+      "location": "London",
+      "description": "<h1><strong>About the role</strong></h1><p style=\"min-height:1.5em\">You\u2019ll be the first software engineer in ARQ\u2019s Security team, building our internal security platform from the ground up. You\u2019ll work with Security and Engineering to decide what the platform should do first, design the architecture and take the first services into production.</p><p style=\"min-height:1.5em\">This is a hands-on backend engineering role. You\u2019ll build Python services, APIs and integrations that connect our security ",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/arq/senior-software-engineer-security-platform-london-119463",
+      "remote": false,
+      "tags": [
+        "Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797457211,
+      "fetched_at": "2026-12-16T23:38:44.842115",
+      "match_score": 46.42,
+      "score_breakdown": {
+        "semantic_similarity": 0.5254,
+        "semantic_score": 41.42,
+        "location_match": 0,
+        "priority_keywords": 5
+      },
+      "scored_at": "2026-12-16T23:38:57.774422"
+    },
     {
       "id": "remoteok_1138896",
       "title": "Staff Software Engineer, Blockchain",
@@ -15,7 +38,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-12T03:20:08+00:00",
-      "fetched_at": "2026-12-16T16:25:08.940345",
+      "fetched_at": "2026-12-16T23:38:37.615344",
       "match_score": 38.75,
       "score_breakdown": {
         "semantic_similarity": 0.5044,
@@ -23,7 +46,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-16T16:25:29.676938"
+      "scored_at": "2026-12-16T23:38:57.773926"
     },
     {
       "id": "arbeitnow_data-engineer-weather-geospatial-zurich-167841",
@@ -39,7 +62,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1797431446,
-      "fetched_at": "2026-12-16T16:25:16.325481",
+      "fetched_at": "2026-12-16T23:38:44.845586",
       "match_score": 37.38,
       "score_breakdown": {
         "semantic_similarity": 0.4937,
@@ -47,7 +70,53 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-16T16:25:29.677224"
+      "scored_at": "2026-12-16T23:38:57.774569"
+    },
+    {
+      "id": "arbeitnow_senior-software-engineer-node-search-inference-platform-238399",
+      "title": "Senior Software Engineer - Node - Search Inference - Platform",
+      "company": "Elastic",
+      "location": "",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing a",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/elastic/senior-software-engineer-node-search-inference-platform-238399",
+      "remote": false,
+      "tags": [
+        "Search - Core Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797458137,
+      "fetched_at": "2026-12-16T23:38:44.841884",
+      "match_score": 36.61,
+      "score_breakdown": {
+        "semantic_similarity": 0.3698,
+        "semantic_score": 21.61,
+        "location_match": 15,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-16T23:38:57.774317"
+    },
+    {
+      "id": "arbeitnow_working-student-flight-software-engineering-px4-autopilot-all-genders-88403",
+      "title": "Working Student \u2013 Flight Software Engineering (PX4 / Autopilot) (All Genders)",
+      "company": "Skdse",
+      "location": "",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge the future of European and national security through cutting-edge, AI-driven technology and unmatched engineering precision. As a premier defence technology company, our mission is clear: to equip NATO Allies and their partners &amp;nbsp;with next-generation autonomous defence platforms and advanced AI-driven software built to perform in",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/working-student-flight-software-engineering-px4-autopilot-all-genders-88403",
+      "remote": false,
+      "tags": [
+        "Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797436526,
+      "fetched_at": "2026-12-16T23:38:44.840364",
+      "match_score": 34.28,
+      "score_breakdown": {
+        "semantic_similarity": 0.3515,
+        "semantic_score": 19.28,
+        "location_match": 15,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-16T23:38:57.774179"
     },
     {
       "id": "arbeitnow_ai-software-architect-zurich-264589",
@@ -62,7 +131,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1797424293,
-      "fetched_at": "2026-12-16T16:25:16.325666",
+      "fetched_at": "2026-12-16T23:38:44.845855",
       "match_score": 31.53,
       "score_breakdown": {
         "semantic_similarity": 0.4478,
@@ -70,53 +139,238 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-16T16:25:29.677262"
+      "scored_at": "2026-12-16T23:38:57.774614"
     },
     {
-      "id": "arbeitnow_software-engineer-net-woerden-458517",
-      "title": "Software Engineer (.NET)",
-      "company": "CCS Connects",
-      "location": "Woerden, Utrecht, Nederland",
-      "description": "<p class=\"MsoNormal\"><strong>Your Mission</strong></p><p class=\"MsoNormal\"><br>As a Software Engineer at CCS, you'll play a key role in our modernization journey\u2014bridging legacy systems with future-ready solutions. You\u2019ll help deliver innovative, high-quality software that transforms how our clients operate. Modernization is not just about adopting new technologies\u2014it\u2019s about continuously improving how we build, learn, and grow. You love experimenting, learning by doing, and inspiring others to ",
-      "url": "https://www.arbeitnow.nl/jobs/companies/ccs-connects/software-engineer-net-woerden-458517",
+      "id": "arbeitnow_senior-software-engineer-kotlin-spring-boot-384521",
+      "title": "Senior Software Engineer (Kotlin, Spring Boot)",
+      "company": "Xdesign",
+      "location": "",
+      "description": "&lt;p&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;Working at CreateFuture&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;&lt;a href=&quot;https://createfuture.com/&quot; target=&quot;_blank&quot;&gt;CreateFuture&lt;/a&gt; is an&amp;nbsp;AI-native consulting partner&amp;nbsp;where people do work that matters and are supported to do it well. We work alongside organisations such as PayPal, adidas, NatWest, FanDuel and Money Saving Expert, building digital produ",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/xdesign/senior-software-engineer-kotlin-spring-boot-384521",
       "remote": false,
       "tags": [
-        "Development"
+        "Backend"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1797402716,
-      "fetched_at": "2026-12-16T16:25:16.327106",
-      "match_score": 30.35,
+      "posted_at": 1797447322,
+      "fetched_at": "2026-12-16T23:38:44.842616",
+      "match_score": 30.91,
       "score_breakdown": {
-        "semantic_similarity": 0.4385,
-        "semantic_score": 30.35,
+        "semantic_similarity": 0.325,
+        "semantic_score": 15.91,
+        "location_match": 15,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-16T23:38:57.774442"
+    },
+    {
+      "id": "arbeitnow_principal-software-engineer-search-infra-elasticsearch-345968",
+      "title": "Principal Software Engineer - Search Infra - Elasticsearch",
+      "company": "Elastic",
+      "location": "",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing a",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/elastic/principal-software-engineer-search-infra-elasticsearch-345968",
+      "remote": false,
+      "tags": [
+        "Platform - Elasticsearch"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797458137,
+      "fetched_at": "2026-12-16T23:38:44.841889",
+      "match_score": 30.9,
+      "score_breakdown": {
+        "semantic_similarity": 0.3249,
+        "semantic_score": 15.9,
+        "location_match": 15,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-16T23:38:57.774394"
+    },
+    {
+      "id": "arbeitnow_principal-software-engineer-search-infra-elasticsearch-416882",
+      "title": "Principal Software Engineer - Search Infra - Elasticsearch",
+      "company": "Elastic",
+      "location": "",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing a",
+      "url": "https://www.arbeitnow.ch/jobs/companies/elastic/principal-software-engineer-search-infra-elasticsearch-416882",
+      "remote": false,
+      "tags": [
+        "Platform - Elasticsearch"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797458138,
+      "fetched_at": "2026-12-16T23:38:44.845248",
+      "match_score": 30.9,
+      "score_breakdown": {
+        "semantic_similarity": 0.3249,
+        "semantic_score": 15.9,
+        "location_match": 15,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-16T23:38:57.774490"
+    },
+    {
+      "id": "arbeitnow_working-student-ai-software-engineer-langchain-all-genders-boblingen-370191",
+      "title": "Working Student AI Software Engineer, LangChain (all genders)",
+      "company": "Thorit",
+      "location": "B\u00f6blingen Headquater",
+      "description": "<p style=\"min-height:1.5em\">Thorit GmbH \u00b7 B\u00f6blingen, Germany \u00b7 Hybrid, mostly on-site \u00b7 Working student (Werkstudent), 15 to 20 hours per week \u00b7 Start as early as possible</p><p style=\"min-height:1.5em\"></p><h2><strong>About the Role</strong></h2><p style=\"min-height:1.5em\">You'll build the agent stack an AI consultancy runs on. We use several LLMs across many internal tools, and today each one is wired up differently. You'll turn that into one LangChain foundation: one model-agnostic layer, sha",
+      "url": "https://www.arbeitnow.com/jobs/companies/thorit/working-student-ai-software-engineer-langchain-all-genders-boblingen-370191",
+      "remote": false,
+      "tags": [
+        "AI & Engineering Practice"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797446410,
+      "fetched_at": "2026-12-16T23:38:44.839950",
+      "match_score": 29.59,
+      "score_breakdown": {
+        "semantic_similarity": 0.4325,
+        "semantic_score": 29.59,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-16T16:25:29.677418"
+      "scored_at": "2026-12-16T23:38:57.774156"
     },
     {
-      "id": "arbeitnow_senior-software-engineer-visual-optimization-backend-focused-zurich-479038",
-      "title": "Senior Software Engineer, Visual Optimization (Backend focused)",
-      "company": "Getyourguide",
-      "location": "Zurich",
-      "description": "<h3><strong>Change the way the world travels</strong></h3><p style=\"min-height:1.5em\">Join the GetYourGuide journey to connect people with unforgettable travel experiences around the world. Millions look to us for unique activities they can trust, and it\u2019s all powered by our commitment to make every single journey extraordinary - including yours. </p><p style=\"min-height:1.5em\">Ready to unlock your potential with a community of fellow explorers? Find your next role at our Berlin HQ or one of our",
-      "url": "https://www.arbeitnow.ch/jobs/companies/getyourguide/senior-software-engineer-visual-optimization-backend-focused-zurich-479038",
+      "id": "arbeitnow_senior-software-engineer-agent-framework-346283",
+      "title": "Senior Software Engineer - Agent Framework",
+      "company": "Elastic",
+      "location": "",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing a",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/elastic/senior-software-engineer-agent-framework-346283",
       "remote": false,
       "tags": [
-        "Engineering"
+        "Obs - Application Observability"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1797370816,
-      "fetched_at": "2026-12-16T16:25:16.326083",
-      "match_score": 24.29,
+      "posted_at": 1797458137,
+      "fetched_at": "2026-12-16T23:38:44.841888",
+      "match_score": 29.25,
       "score_breakdown": {
-        "semantic_similarity": 0.3909,
-        "semantic_score": 24.29,
+        "semantic_similarity": 0.312,
+        "semantic_score": 14.25,
+        "location_match": 15,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-16T23:38:57.774370"
+    },
+    {
+      "id": "arbeitnow_staff-forward-deployed-engineer-berlin-munich-361346",
+      "title": "Staff Forward Deployed Engineer",
+      "company": "databricks",
+      "location": "Berlin; Munich",
+      "description": "&lt;p&gt;&lt;strong&gt;CSQ427R243&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;As a Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data &amp;amp; AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product",
+      "url": "https://www.arbeitnow.com/jobs/companies/databricks/staff-forward-deployed-engineer-berlin-munich-361346",
+      "remote": false,
+      "tags": [
+        "Professional Services Operations"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797447320,
+      "fetched_at": "2026-12-16T23:38:44.839821",
+      "match_score": 29.13,
+      "score_breakdown": {
+        "semantic_similarity": 0.4289,
+        "semantic_score": 29.13,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-16T16:25:29.677344"
+      "scored_at": "2026-12-16T23:38:57.774095"
+    },
+    {
+      "id": "arbeitnow_senior-reinforcement-learning-engineer-zurich-switzerland-344351",
+      "title": "Senior Reinforcement Learning Engineer",
+      "company": "Anybotics",
+      "location": "Zurich, Switzerland",
+      "description": "<div>ANYbotics is a fast-growing tech company dedicated to shaping the future of mobile robotics across multiple industries. Join our highly talented and motivated team of more than 200 people and work on cutting-edge robot technology.</div><div><br></div><div>\n<h3>The Opportunity&nbsp;</h3>\n<p>We are looking for a Senior Reinforcement Learning Engineer to join our Motion Intelligence team. You should bring deep expertise in reinforcement learning and policy optimisation, grounded in real-world ",
+      "url": "https://www.arbeitnow.ch/jobs/companies/anybotics/senior-reinforcement-learning-engineer-zurich-switzerland-344351",
+      "remote": false,
+      "tags": [
+        "Motion Intelligence"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797456445,
+      "fetched_at": "2026-12-16T23:38:44.845300",
+      "match_score": 27.95,
+      "score_breakdown": {
+        "semantic_similarity": 0.4196,
+        "semantic_score": 27.95,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-16T23:38:57.774514"
+    },
+    {
+      "id": "arbeitnow_senior-software-engineer-ai-observability-312813",
+      "title": "Senior Software Engineer, AI Observability",
+      "company": "Elastic",
+      "location": "",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing a",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/elastic/senior-software-engineer-ai-observability-312813",
+      "remote": false,
+      "tags": [
+        "Obs - Application Observability"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797458137,
+      "fetched_at": "2026-12-16T23:38:44.841886",
+      "match_score": 25.13,
+      "score_breakdown": {
+        "semantic_similarity": 0.2796,
+        "semantic_score": 10.13,
+        "location_match": 15,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-16T23:38:57.774343"
+    },
+    {
+      "id": "arbeitnow_senior-go-kubernetes-platform-engineer-freelance-remote-bonn-308349",
+      "title": "Senior Go / Kubernetes Platform Engineer (m/f/d) \u2013 Freelance, Remote",
+      "company": "Sidekick Network GmbH & Co. KG",
+      "location": "Bonn",
+      "description": "<p>For a long-term EU cloud and edge infrastructure project, we are looking for an experienced Go / Kubernetes Platform Engineer to join an international engineering team.</p><p>The project focuses on developing a distributed, provider-independent cloud platform, incl. multi-cloud orchestration, Kubernetes-native infrastructure automation, networking and federation across heterogeneous cloud and edge environments.</p><p>We are looking for a hands-on software engineer with strong Kubernetes inter",
+      "url": "https://www.arbeitnow.com/jobs/companies/sidekick-network-gmbh-co-kg/senior-go-kubernetes-platform-engineer-freelance-remote-bonn-308349",
+      "remote": true,
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797435051,
+      "fetched_at": "2026-12-16T23:38:44.841282",
+      "match_score": 24.93,
+      "score_breakdown": {
+        "semantic_similarity": 0.3958,
+        "semantic_score": 24.93,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-16T23:38:57.774265"
+    },
+    {
+      "id": "arbeitnow_software-engineer-build-platform-london-140493",
+      "title": "Software Engineer - Build Platform",
+      "company": "Optiverus",
+      "location": "London",
+      "description": "&lt;p&gt;At Optiver, the velocity of our software development is a critical part of our competitive advantage. Our ability to compete depends on how quickly new ideas can move from insight to production. The Developer Experience team is a strategic engineering function with a clear mandate: improve the development lifecycle across the company in ways that accelerate delivery and reduce our time to market. We build the tools, systems, and platforms that shape how software is developed at Optiver.",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/optiverus/software-engineer-build-platform-london-140493",
+      "remote": false,
+      "tags": [
+        "Software"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797458141,
+      "fetched_at": "2026-12-16T23:38:44.841881",
+      "match_score": 22.94,
+      "score_breakdown": {
+        "semantic_similarity": 0.3802,
+        "semantic_score": 22.94,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-16T23:38:57.774288"
     },
     {
       "id": "arbeitnow_senior-cloud-infrastructure-engineer-berlin-18974",
@@ -129,7 +383,7 @@
       "tags": [],
       "source": "Arbeitnow",
       "posted_at": 1797432332,
-      "fetched_at": "2026-12-16T16:25:19.945555",
+      "fetched_at": "2026-12-16T23:38:48.281093",
       "match_score": 22.12,
       "score_breakdown": {
         "semantic_similarity": 0.3738,
@@ -137,7 +391,30 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-16T16:25:29.677491"
+      "scored_at": "2026-12-16T23:38:57.774874"
+    },
+    {
+      "id": "arbeitnow_devops-engineer-all-genders-berlin-496169",
+      "title": "DevOps Engineer (All genders)",
+      "company": "Skdse",
+      "location": "Berlin",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge the future of European and national security through cutting-edge, AI-driven technology and unmatched engineering precision. As a premier defence technology company, our mission is clear: to equip NATO Allies and their partners &amp;nbsp;with next-generation autonomous defence platforms and advanced AI-driven software built to perform in",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/devops-engineer-all-genders-berlin-496169",
+      "remote": false,
+      "tags": [
+        "Corp IT Core"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797436526,
+      "fetched_at": "2026-12-16T23:38:44.840492",
+      "match_score": 21.97,
+      "score_breakdown": {
+        "semantic_similarity": 0.3726,
+        "semantic_score": 21.97,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-16T23:38:57.774200"
     },
     {
       "id": "remoteok_1138839",
@@ -152,7 +429,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-10T03:20:21+00:00",
-      "fetched_at": "2026-12-16T16:25:08.940355",
+      "fetched_at": "2026-12-16T23:38:37.615357",
       "match_score": 21.95,
       "score_breakdown": {
         "semantic_similarity": 0.3725,
@@ -160,7 +437,30 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-16T16:25:29.676988"
+      "scored_at": "2026-12-16T23:38:57.773988"
+    },
+    {
+      "id": "arbeitnow_data-engineer-all-genders-munich-bavaria-433598",
+      "title": "Data Engineer (All Genders)",
+      "company": "Skdse",
+      "location": "Munich, Bavaria",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge the future of European and national security through cutting-edge, AI-driven technology and unmatched engineering precision. As a premier defence technology company, our mission is clear: to equip NATO Allies and their partners &amp;nbsp;with next-generation autonomous defence platforms and advanced AI-driven software built to perform in",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/data-engineer-all-genders-munich-bavaria-433598",
+      "remote": false,
+      "tags": [
+        "Flight Science"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797436526,
+      "fetched_at": "2026-12-16T23:38:44.840531",
+      "match_score": 21.71,
+      "score_breakdown": {
+        "semantic_similarity": 0.3706,
+        "semantic_score": 21.71,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-16T23:38:57.774219"
     },
     {
       "id": "remoteok_1138911",
@@ -175,7 +475,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-14T00:20:08+00:00",
-      "fetched_at": "2026-12-16T16:25:08.940330",
+      "fetched_at": "2026-12-16T23:38:37.615330",
       "match_score": 21.08,
       "score_breakdown": {
         "semantic_similarity": 0.3656,
@@ -183,214 +483,49 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-16T16:25:29.676905"
+      "scored_at": "2026-12-16T23:38:57.773890"
     },
     {
-      "id": "arbeitnow_principal-forward-deployed-engineer-paris-58751",
-      "title": "Principal Forward Deployed Engineer",
-      "company": "UiPath",
-      "location": "Paris",
-      "description": "<h1><strong>Life at UiPath</strong></h1><p style=\"min-height:1.5em\">The people at UiPath believe in the transformative power of automation to change how the world works. We\u2019re committed to creating category-leading enterprise software that unleashes that power.</p><p style=\"min-height:1.5em\">To make that happen, we need people who are curious, self-propelled, generous, and genuine. People who love being part of a fast-moving, fast-thinking growth company. And people who care\u2014about each other, ab",
-      "url": "https://www.arbeitnow.fr/jobs/companies/uipath/principal-forward-deployed-engineer-paris-58751",
+      "id": "arbeitnow_software-engineer-net-veenendaal-235808",
+      "title": "Software Engineer (.NET)",
+      "company": "Friday Recruitment",
+      "location": "Veenendaal, Utrecht, Nederland",
+      "description": "<p><strong>Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op!</strong></p><p style=\"min-height: 1.7em;\"></p><p>Als Software Engineer werk je aan Single Page Application (SPA) met React, ondersteund door back-end in C# en ASP.NET Core, draaiend op Microsoft Azure. Je cre\u00ebrt de ultieme User Experience voor de vele gebruikers en lost problemen binnen bestaande software op. Je test, analyseert en controleert o",
+      "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/software-engineer-net-veenendaal-235808",
       "remote": false,
-      "tags": [
-        "Engineering"
-      ],
+      "tags": [],
       "source": "Arbeitnow",
-      "posted_at": 1797381614,
-      "fetched_at": "2026-12-16T16:25:16.325313",
-      "match_score": 20.25,
+      "posted_at": 1797456710,
+      "fetched_at": "2026-12-16T23:38:44.847056",
+      "match_score": 18.22,
       "score_breakdown": {
-        "semantic_similarity": 0.3591,
-        "semantic_score": 20.25,
+        "semantic_similarity": 0.3039,
+        "semantic_score": 13.22,
+        "location_match": 0,
+        "priority_keywords": 5
+      },
+      "scored_at": "2026-12-16T23:38:57.774747"
+    },
+    {
+      "id": "arbeitnow_software-developer-harderwijk-269897",
+      "title": "Software developer",
+      "company": "Friday Recruitment",
+      "location": "Harderwijk, Gelderland, Nederland",
+      "description": "<p><strong>Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op!</strong><br><br>Dit bedrijf bouwt applicaties en koppelingen op basis van Low-code. Als software developer bij dit bedrijf ga je&nbsp;innovatieve onderdelen ontwikkelen die het potentieel van Low-Code nog krachtiger maken. Jij gaat verder waar Low-code stopt.&nbsp;De onderdelen zullen onder andere bestaan uit front-end componenten, API\u2019s en jobs",
+      "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/software-developer-harderwijk-269897",
+      "remote": false,
+      "tags": [],
+      "source": "Arbeitnow",
+      "posted_at": 1797456710,
+      "fetched_at": "2026-12-16T23:38:46.023233",
+      "match_score": 16.07,
+      "score_breakdown": {
+        "semantic_similarity": 0.3262,
+        "semantic_score": 16.07,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-16T16:25:29.677200"
-    },
-    {
-      "id": "arbeitnow_public-sector-account-executive-uk-451400",
-      "title": "Public Sector Account Executive - UK",
-      "company": "chainguard",
-      "location": "",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk.&amp;nbsp;&lt;br&gt;&lt;br&gt;Our customers include Fortune 500 enterprises and global industry leaders, including Anduril, Canva, Fortinet, Hewlett Packard Enterprise, OpenAI, Snap Inc., and S",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/chainguard/public-sector-account-executive-uk-451400",
-      "remote": false,
-      "tags": [
-        "International Sales"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797425719,
-      "fetched_at": "2026-12-16T16:25:16.322671",
-      "match_score": 18.84,
-      "score_breakdown": {
-        "semantic_similarity": 0.2301,
-        "semantic_score": 3.84,
-        "location_match": 15,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-16T16:25:29.677120"
-    },
-    {
-      "id": "arbeitnow_senior-software-engineer-dom-lws-452643",
-      "title": "Senior Software Engineer, DOM LWS",
-      "company": "mozilla",
-      "location": "",
-      "description": "&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt;\n&lt;p&gt;&lt;strong&gt;Why Mozilla?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we\u2019re shaping the next 25 years of technology and helping t",
-      "url": "https://www.arbeitnow.com/jobs/companies/mozilla/senior-software-engineer-dom-lws-452643",
-      "remote": false,
-      "tags": [
-        "Firefox"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797425721,
-      "fetched_at": "2026-12-16T16:25:16.321133",
-      "match_score": 15.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1861,
-        "semantic_score": 0.0,
-        "location_match": 15,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-16T16:25:29.677019"
-    },
-    {
-      "id": "arbeitnow_senior-software-engineer-dom-lws-259596",
-      "title": "Senior Software Engineer, DOM LWS",
-      "company": "mozilla",
-      "location": "",
-      "description": "&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt;\n&lt;p&gt;&lt;strong&gt;Why Mozilla?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we\u2019re shaping the next 25 years of technology and helping t",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/mozilla/senior-software-engineer-dom-lws-259596",
-      "remote": false,
-      "tags": [
-        "Firefox"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797425723,
-      "fetched_at": "2026-12-16T16:25:16.322414",
-      "match_score": 15.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1861,
-        "semantic_score": 0.0,
-        "location_match": 15,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-16T16:25:29.677100"
-    },
-    {
-      "id": "arbeitnow_remote-director-of-sales-europe-144133",
-      "title": "Director of Sales, Europe",
-      "company": "planetlabs",
-      "location": "Remote",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;Welcome to Planet. We believe in using space to help life on Earth.&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a space company and dat",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/planetlabs/remote-director-of-sales-europe-144133",
-      "remote": true,
-      "tags": [
-        "Sales Manager"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797414921,
-      "fetched_at": "2026-12-16T16:25:16.323609",
-      "match_score": 15.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1939,
-        "semantic_score": 0.0,
-        "location_match": 15,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-16T16:25:29.677157"
-    },
-    {
-      "id": "arbeitnow_senior-software-engineer-dom-lws-492808",
-      "title": "Senior Software Engineer, DOM LWS",
-      "company": "mozilla",
-      "location": "",
-      "description": "&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt;\n&lt;p&gt;&lt;strong&gt;Why Mozilla?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we\u2019re shaping the next 25 years of technology and helping t",
-      "url": "https://www.arbeitnow.fr/jobs/companies/mozilla/senior-software-engineer-dom-lws-492808",
-      "remote": false,
-      "tags": [
-        "Firefox"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797425722,
-      "fetched_at": "2026-12-16T16:25:16.323774",
-      "match_score": 15.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1861,
-        "semantic_score": 0.0,
-        "location_match": 15,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-16T16:25:29.677177"
-    },
-    {
-      "id": "arbeitnow_senior-software-engineer-dom-lws-270828",
-      "title": "Senior Software Engineer, DOM LWS",
-      "company": "mozilla",
-      "location": "",
-      "description": "&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt;\n&lt;p&gt;&lt;strong&gt;Why Mozilla?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we\u2019re shaping the next 25 years of technology and helping t",
-      "url": "https://www.arbeitnow.nl/jobs/companies/mozilla/senior-software-engineer-dom-lws-270828",
-      "remote": false,
-      "tags": [
-        "Firefox"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797425722,
-      "fetched_at": "2026-12-16T16:25:16.326280",
-      "match_score": 15.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1861,
-        "semantic_score": 0.0,
-        "location_match": 15,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-16T16:25:29.677364"
-    },
-    {
-      "id": "arbeitnow_staff-backend-developer-threat-intelligence-183915",
-      "title": "Staff Backend Developer - Threat Intelligence",
-      "company": "zscaler",
-      "location": "",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zer",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/zscaler/staff-backend-developer-threat-intelligence-183915",
-      "remote": false,
-      "tags": [
-        "Exposure Management & Security Operations"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797414926,
-      "fetched_at": "2026-12-16T16:25:17.500621",
-      "match_score": 15.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1896,
-        "semantic_score": 0.0,
-        "location_match": 15,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-16T16:25:29.677475"
-    },
-    {
-      "id": "arbeitnow_senior-quantitative-modeller-developer-stochastic-simulations-in-power-markets-amsterdam-452372",
-      "title": "Senior Quantitative Modeller/Developer - Stochastic Simulations in Power Markets",
-      "company": "Baringa",
-      "location": "Amsterdam",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;*Keeping recruitment human - &lt;/strong&gt;Baringa\u2019s offices are closed over the festive period and reopen on 4 January, so it may take us a little longer than usual to respond. We value the time you invest in considering a career with Baringa and believe your experience deserves thoughtful, human consideration.&lt;/p&gt;\n&lt;h3&gt;&lt;span style=&quot;color: rgb(0, 53, 142); font-family: helvetica, arial, sans-serif;&quot;&gt;Ab",
-      "url": "https://www.arbeitnow.nl/jobs/companies/baringa/senior-quantitative-modeller-developer-stochastic-simulations-in-power-markets-amsterdam-452372",
-      "remote": false,
-      "tags": [
-        "Energy Products"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797393319,
-      "fetched_at": "2026-12-16T16:25:16.327396",
-      "match_score": 13.32,
-      "score_breakdown": {
-        "semantic_similarity": 0.3046,
-        "semantic_score": 13.32,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-16T16:25:29.677458"
+      "scored_at": "2026-12-16T23:38:57.774777"
     },
     {
       "id": "remoteok_1138880",
@@ -405,7 +540,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-11T18:40:08+00:00",
-      "fetched_at": "2026-12-16T16:25:08.940349",
+      "fetched_at": "2026-12-16T23:38:37.615349",
       "match_score": 13.13,
       "score_breakdown": {
         "semantic_similarity": 0.3031,
@@ -413,7 +548,28 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-16T16:25:29.676963"
+      "scored_at": "2026-12-16T23:38:57.773957"
+    },
+    {
+      "id": "arbeitnow_full-stack-developer-harderwijk-468114",
+      "title": "Full Stack Developer",
+      "company": "Friday Recruitment",
+      "location": "Harderwijk, Gelderland, Nederland",
+      "description": "<p><strong>Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op!</strong></p><p style=\"min-height: 1.7em;\"></p><p>Als Full Stack Developer werk je aan digitale oplossingen voor verschillende klanten. Je schakelt tussen front-end en back-end. Je bouwt applicaties als klantportalen en websites met diverse tools, maar denkt ook mee over technische oplossingen en deelt jouw vakkennis met collega\u2019s. Je werkt samen",
+      "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/full-stack-developer-harderwijk-468114",
+      "remote": false,
+      "tags": [],
+      "source": "Arbeitnow",
+      "posted_at": 1797456710,
+      "fetched_at": "2026-12-16T23:38:47.158733",
+      "match_score": 12.02,
+      "score_breakdown": {
+        "semantic_similarity": 0.2552,
+        "semantic_score": 7.02,
+        "location_match": 0,
+        "priority_keywords": 5
+      },
+      "scored_at": "2026-12-16T23:38:57.774854"
     },
     {
       "id": "arbeitnow_data-ml-engineer-music-data-infrastructure-intelligence-lucerne-239336",
@@ -429,7 +585,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1797424323,
-      "fetched_at": "2026-12-16T16:25:16.325615",
+      "fetched_at": "2026-12-16T23:38:44.845783",
       "match_score": 11.14,
       "score_breakdown": {
         "semantic_similarity": 0.2875,
@@ -437,30 +593,162 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-16T16:25:29.677244"
+      "scored_at": "2026-12-16T23:38:57.774593"
     },
     {
-      "id": "arbeitnow_software-engineer-c-angular-noord-limburg-66759",
-      "title": "Software Engineer C# / Angular",
-      "company": "GradeMatch",
-      "location": "Noord Limburg, Limburg, Nederland",
-      "description": "<h2>De uitdaging</h2><p>Werk je graag aan software die diep in complexe high-tech systemen draait? Vind je het leuk om slimme afwegingen te maken tussen functionaliteit, architectuur en gebruikerservaring? Onze opdrachtgever is een internationale high-tech organisatie die geavanceerde productiesystemen en bijbehorende workflowsoftware ontwikkelt. Wij zoeken voor hen een Software Engineer die met C# en Angular onze producten tot leven brengt.</p><h2>Wat ga je doen?</h2><p>Je ontwerpt en ontwikkel",
-      "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/software-engineer-c-angular-noord-limburg-66759",
+      "id": "arbeitnow_php-backend-developer-utrecht-165320",
+      "title": "PHP-Backend Developer",
+      "company": "Friday Recruitment",
+      "location": "Utrecht, Utrecht, Nederland",
+      "description": "<p><strong>Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op!</strong></p><p style=\"min-height: 1.7em;\"></p><p>Als PHP-Backend Developer werk je in een team met collega-developers aan de optimalisatie van bedrijfsprocessen en ontwikkeling van reporting tools voor verschillende klanten. Dit zijn zowel bestaande als nieuwe applicaties en technische oplossingen. Jij bedenkt, onderhoudt en breidt het pakket vo",
+      "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/php-backend-developer-utrecht-165320",
       "remote": false,
-      "tags": [
-        "Software Engineering"
-      ],
+      "tags": [],
       "source": "Arbeitnow",
-      "posted_at": 1797402716,
-      "fetched_at": "2026-12-16T16:25:16.327130",
-      "match_score": 10.72,
+      "posted_at": 1797456710,
+      "fetched_at": "2026-12-16T23:38:48.286837",
+      "match_score": 10.41,
       "score_breakdown": {
-        "semantic_similarity": 0.2843,
-        "semantic_score": 10.72,
+        "semantic_similarity": 0.2818,
+        "semantic_score": 10.41,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-16T16:25:29.677437"
+      "scored_at": "2026-12-16T23:38:57.774916"
+    },
+    {
+      "id": "arbeitnow_senior-full-stack-developer-zeewolde-433302",
+      "title": "Senior Full Stack Developer",
+      "company": "Friday Recruitment",
+      "location": "Zeewolde, Flevoland, Nederland",
+      "description": "<p><strong>Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op!</strong></p><p><br></p><p>Als Senior Full Stack Developer heb jij kennis van AWS en Front End.&nbsp;Dit bedrijf heeft zijn eigen systeem om de productieprocessen te optimaliseren en te monitoren. Jij draagt, met een team, bij aan de doorontwikkeling van dit systeem. Samen met de teams Manufacturing en IT implementeer jij verbeteringen waardoor h",
+      "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/senior-full-stack-developer-zeewolde-433302",
+      "remote": false,
+      "tags": [],
+      "source": "Arbeitnow",
+      "posted_at": 1797456710,
+      "fetched_at": "2026-12-16T23:38:47.158564",
+      "match_score": 10.29,
+      "score_breakdown": {
+        "semantic_similarity": 0.2416,
+        "semantic_score": 5.29,
+        "location_match": 0,
+        "priority_keywords": 5
+      },
+      "scored_at": "2026-12-16T23:38:57.774826"
+    },
+    {
+      "id": "arbeitnow_venture-engineering-intern-berlin-51389",
+      "title": "Venture Engineering Intern (f/m/x)",
+      "company": "Enpal",
+      "location": "Berlin",
+      "description": "<p style=\"min-height:1.5em\">Our goal is to have a solar system on every roof, a storage unit in every house, and an electric car in every garage. Enpal makes this possible with an integrated total solution for decentralized energy - from solar systems and battery storage to wall boxes, smart meters, and heat pumps. At the heart of it all is our AI-powered platform <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"http://Enpal.One\"><u>Enpal.One</u></a>+, which intelligently connects tho",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/venture-engineering-intern-berlin-51389",
+      "remote": false,
+      "tags": [
+        "Sales"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797435615,
+      "fetched_at": "2026-12-16T23:38:44.841097",
+      "match_score": 10.08,
+      "score_breakdown": {
+        "semantic_similarity": 0.2792,
+        "semantic_score": 10.08,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-16T23:38:57.774241"
+    },
+    {
+      "id": "arbeitnow_data-engineer-berlin-47325",
+      "title": "Data Engineer",
+      "company": "Kayak",
+      "location": "Berlin Office",
+      "description": "<p style=\"min-height:1.5em\">KAYAK, part of Booking Holdings (NASDAQ: BKNG), is the world's leading travel search engine. With billions of queries across our platforms, we help people find their perfect flight, stay, rental car and vacation package. We're also transforming business travel with a new corporate travel solution, KAYAK for Business.</p><p style=\"min-height:1.5em\">As an employee of KAYAK, you will be part of a travel company that operates a portfolio of global metasearch brands includ",
+      "url": "https://www.arbeitnow.com/jobs/companies/kayak/data-engineer-berlin-47325",
+      "remote": false,
+      "tags": [
+        "Cost Centers"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797446411,
+      "fetched_at": "2026-12-16T23:38:44.839947",
+      "match_score": 9.02,
+      "score_breakdown": {
+        "semantic_similarity": 0.2709,
+        "semantic_score": 9.02,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-16T23:38:57.774127"
+    },
+    {
+      "id": "arbeitnow_senior-backend-core-engineer-paris-109591",
+      "title": "Senior Backend Core Engineer",
+      "company": "Odaseva",
+      "location": "Paris",
+      "description": "<div><strong>Odaseva</strong> provides enterprise data management and security solutions that help organizations exercise sovereignty over their critical data.</div>\n<div>Companies representing 10% of global market capitalization trust Odaseva, including Schneider Electric, Volkswagen and Robert Half.</div>\n<div>Its Excalibur Data Platform enables customers to protect, secure, move, and use data and code independently of application vendors.</div>\n<div>The platform supports complex and high-volu",
+      "url": "https://www.arbeitnow.fr/jobs/companies/odaseva/senior-backend-core-engineer-paris-109591",
+      "remote": false,
+      "tags": [
+        "Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797456446,
+      "fetched_at": "2026-12-16T23:38:48.283598",
+      "match_score": 8.45,
+      "score_breakdown": {
+        "semantic_similarity": 0.2664,
+        "semantic_score": 8.45,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-16T23:38:57.774895"
+    },
+    {
+      "id": "arbeitnow_full-stack-java-developer-amersfoort-172000",
+      "title": "Full-stack Java Developer",
+      "company": "Friday Recruitment",
+      "location": "Amersfoort, Utrecht, Nederland",
+      "description": "<p><strong>Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op!</strong></p><p><br></p><p>Als Senior Java Developer&nbsp;ben je&nbsp;verantwoordelijk voor het ontwikkelen van applicaties van het begin tot aan het eind voor onze klant, voornamelijk uit&nbsp;FinTech, HealthTech, Retail, Industrie of Overheid.&nbsp;Daarnaast ben je altijd bezig met verbeteringen en innovaties.</p><p><br></p><p>Deze werkgever is",
+      "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/full-stack-java-developer-amersfoort-172000",
+      "remote": false,
+      "tags": [],
+      "source": "Arbeitnow",
+      "posted_at": 1797456710,
+      "fetched_at": "2026-12-16T23:38:44.847045",
+      "match_score": 8.27,
+      "score_breakdown": {
+        "semantic_similarity": 0.265,
+        "semantic_score": 8.27,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-16T23:38:57.774721"
+    },
+    {
+      "id": "arbeitnow_lead-automation-engineer-paris-67593",
+      "title": "Lead Automation Engineer",
+      "company": "Odaseva",
+      "location": "Paris",
+      "description": "<div><strong>Odaseva</strong> provides enterprise data management and security solutions that help organizations exercise sovereignty over their critical data.</div>\n<div>Companies representing 10% of global market capitalization trust Odaseva, including Schneider Electric, Volkswagen and Robert Half.</div>\n<div>Its Excalibur Data Platform enables customers to protect, secure, move, and use data and code independently of application vendors.</div>\n<div>The platform supports complex and high-volu",
+      "url": "https://www.arbeitnow.fr/jobs/companies/odaseva/lead-automation-engineer-paris-67593",
+      "remote": false,
+      "tags": [
+        "Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797456446,
+      "fetched_at": "2026-12-16T23:38:44.843960",
+      "match_score": 7.47,
+      "score_breakdown": {
+        "semantic_similarity": 0.2587,
+        "semantic_score": 7.47,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-16T23:38:57.774464"
     },
     {
       "id": "arbeitnow_senior-it-recruiter-80-100-zug-83159",
@@ -475,7 +763,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1797424290,
-      "fetched_at": "2026-12-16T16:25:16.325696",
+      "fetched_at": "2026-12-16T23:38:44.845899",
       "match_score": 6.93,
       "score_breakdown": {
         "semantic_similarity": 0.2545,
@@ -483,53 +771,74 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-16T16:25:29.677284"
+      "scored_at": "2026-12-16T23:38:57.774641"
     },
     {
-      "id": "arbeitnow_safety-engineer-backend-leaning-united-kingdom-56172",
-      "title": "Safety Engineer (Backend Leaning)",
-      "company": "Elevenlabs",
-      "location": "United Kingdom",
-      "description": "<h2>About ElevenLabs</h2><p style=\"min-height:1.5em\">ElevenLabs is an AI research and product company transforming how we interact with technology.</p><p style=\"min-height:1.5em\">We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequ",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/elevenlabs/safety-engineer-backend-leaning-united-kingdom-56172",
+      "id": "arbeitnow_medior-software-developer-harderwijk-93148",
+      "title": "Medior Software Developer",
+      "company": "Friday Recruitment",
+      "location": "Harderwijk, Gelderland, Nederland",
+      "description": "<p><strong>Je vindt hier een korte omschrijving van deze vacature. Nog vragen? Of benieuwd of dit een passende rol voor jou is? Neem contact met ons op!</strong></p><p><strong><br></strong></p><p>Als Medior Software Developer ben je onderdeel van het development- en scrumteam en bouw je mee aan de software die dit bedrijf levert aan haar klanten. In een klein team bedenk, ontwerp en ontwikkel je softwareoplossingen voor de klant. Ook adviseer en ondersteun je de klant bij het cre\u00ebren en implemen",
+      "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/medior-software-developer-harderwijk-93148",
       "remote": false,
-      "tags": [
-        "Engineering & Product"
-      ],
+      "tags": [],
       "source": "Arbeitnow",
-      "posted_at": 1797424812,
-      "fetched_at": "2026-12-16T16:25:16.322977",
-      "match_score": 6.1,
+      "posted_at": 1797456710,
+      "fetched_at": "2026-12-16T23:38:46.023265",
+      "match_score": 5.6,
       "score_breakdown": {
-        "semantic_similarity": 0.248,
-        "semantic_score": 6.1,
+        "semantic_similarity": 0.244,
+        "semantic_score": 5.6,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-16T16:25:29.677139"
+      "scored_at": "2026-12-16T23:38:57.774803"
     },
     {
-      "id": "arbeitnow_startup-operations-generalist-lausanne-118506",
-      "title": "Startup Operations Generalist",
-      "company": "Adaptyv",
-      "location": "Lausanne",
-      "description": "<p style=\"min-height:1.5em\"><strong>Adaptyv is building an automated lab that lets AI agents run biology experiments. </strong></p><p style=\"min-height:1.5em\">We're entering the era of agentic science where AI models can now design novel proteins, propose hypotheses, and iterate on experimental results. But they can't run the experiments themselves - that's still a manual, months-long process. We're building the infrastructure that gives AI agents access to the physical world.</p><p style=\"min-h",
-      "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/startup-operations-generalist-lausanne-118506",
+      "id": "arbeitnow_software-engineer-huisartsenzorg-oosterhout-176915",
+      "title": "Software Engineer Huisartsenzorg",
+      "company": "PharmaPartners",
+      "location": "Oosterhout, Noord-Brabant, Nederland",
+      "description": "<p class=\"MsoNormal\"><strong>Met je hoofd in AI-first engineering en je hart bij betrouwbare zorgsoftware!</strong></p><p class=\"MsoNormal\">PharmaPartners ontwikkelt en beheert software waarmee duizenden zorgverleners dagelijks werken. Binnen onze Business Unit Huisartsenzorg ondersteunen we huisartsenpraktijken, zorggroepen en huisartsenposten met innovatieve softwareoplossingen zoals Medicom.</p><p class=\"MsoNormal\" style=\"min-height: 1.7em;\"></p><p class=\"MsoNormal\">Om onze oplossingen verder",
+      "url": "https://www.arbeitnow.nl/jobs/companies/pharmapartners/software-engineer-huisartsenzorg-oosterhout-176915",
       "remote": false,
       "tags": [
-        "Operations"
+        "Research and Development"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1797392425,
-      "fetched_at": "2026-12-16T16:25:16.325916",
-      "match_score": 4.46,
+      "posted_at": 1797456711,
+      "fetched_at": "2026-12-16T23:38:44.846270",
+      "match_score": 3.64,
       "score_breakdown": {
-        "semantic_similarity": 0.235,
-        "semantic_score": 4.46,
+        "semantic_similarity": 0.2286,
+        "semantic_score": 3.64,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-16T16:25:29.677321"
+      "scored_at": "2026-12-16T23:38:57.774699"
+    },
+    {
+      "id": "arbeitnow_senior-technical-product-manager-frankfurt-72973",
+      "title": "Senior Technical Product Manager (d/f/m)",
+      "company": "Vivenu",
+      "location": "Frankfurt",
+      "description": "<div><span style=\"font-size: 18px;\"><strong>Redefine the future of live entertainment tech</strong></span></div>\n<div>&nbsp;</div>\n<div>Welcome to vivenu, the global leader in event ticketing tech and one of the world\u2019s fastest-growing live entertainment tech firms. We are transforming event ticketing for global leaders like the Grammys, the Golden Globes, Stanford University and the Hockenheimring turning what was once a simple transaction into a strategic business advantage. Backed by over $65",
+      "url": "https://www.arbeitnow.com/jobs/companies/vivenu/senior-technical-product-manager-frankfurt-72973",
+      "remote": false,
+      "tags": [
+        "Product & Development"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797456446,
+      "fetched_at": "2026-12-16T23:38:44.839204",
+      "match_score": 1.77,
+      "score_breakdown": {
+        "semantic_similarity": 0.2139,
+        "semantic_score": 1.77,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-16T23:38:57.774070"
     },
     {
       "id": "arbeitnow_co-founder-cto-robotics-physical-ai-zurich-211065",
@@ -545,7 +854,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1797409854,
-      "fetched_at": "2026-12-16T16:25:16.325736",
+      "fetched_at": "2026-12-16T23:38:44.845957",
       "match_score": 1.31,
       "score_breakdown": {
         "semantic_similarity": 0.2103,
@@ -553,100 +862,77 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-16T16:25:29.677304"
+      "scored_at": "2026-12-16T23:38:57.774664"
     },
     {
-      "id": "arbeitnow_senior-director-of-engineering-civil-government-and-commercial-haarlem-378228",
-      "title": "Senior Director of Engineering - Civil Government and Commercial",
-      "company": "planetlabs",
-      "location": "Haarlem",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;Welcome to Planet. We believe in using space to help life on Earth.&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a space company and dat",
-      "url": "https://www.arbeitnow.nl/jobs/companies/planetlabs/senior-director-of-engineering-civil-government-and-commercial-haarlem-378228",
+      "id": "arbeitnow_engineering-manager-gini-run-berlin-87823",
+      "title": "Engineering Manager Gini Run (w/m/d)",
+      "company": "Arsipa GmbH",
+      "location": "Berlin, Berlin, Deutschland",
+      "description": "<figure><img style=\"width:894px\" src=\"https://recruitee-main.s3.eu-central-1.amazonaws.com/uploads/oo12w6nbw2r8ylpk4mr7nh9y1au83e/image.png\"></figure><p><strong><span style=\"color:#022642\">Du m\u00f6chtest Engineering-Teams f\u00fchren und weiterentwickeln, den stabilen Betrieb moderner Softwareplattformen sicherstellen und die technologische Weiterentwicklung im Arbeits- und Gesundheitsschutz aktiv vorantreiben? Dann suchen wir genau Dich zum n\u00e4chstm\u00f6glichen Zeitpunkt als:</span></strong></p><p style=\"mi",
+      "url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/engineering-manager-gini-run-berlin-87823",
       "remote": false,
       "tags": [
-        "Solutions (SWE)"
+        "Arsipa GmbH"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1797414922,
-      "fetched_at": "2026-12-16T16:25:16.326617",
-      "match_score": 1.26,
-      "score_breakdown": {
-        "semantic_similarity": 0.2099,
-        "semantic_score": 1.26,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-16T16:25:29.677380"
-    },
-    {
-      "id": "arbeitnow_senior-data-engineer-azure-cloud-german-speaking-berlin-163964",
-      "title": "Senior Data Engineer - Azure Cloud - german speaking (m/w/d)",
-      "company": "KRALLMANN AG",
-      "location": "Berlin",
-      "description": "<p>Du willst in Microsoft Azure Datenplattformen bauen, die Unternehmens- und Maschinendaten unserer Kunden f\u00fcr Auswertungen und KI nutzbar machen \u2013 mit klarer Perspektive zum Principal Architect? Dann lies weiter.</p><p></p><p>Die KRALLMANN AG ist ein inhabergef\u00fchrtes Familienunternehmen, 2006 gegr\u00fcndet von Prof. Dr. Hermann Krallmann, emeritiertem Professor der TU Berlin, der bis heute aktiv mitwirkt. Wir bieten Strategieberatung, KI-Beratung und -Implementierung, Business Process Management, ",
-      "url": "https://www.arbeitnow.com/jobs/companies/krallmann-ag/senior-data-engineer-azure-cloud-german-speaking-berlin-163964",
-      "remote": false,
-      "tags": [
-        "Data Processing",
-        "Data Engineer"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797424324,
-      "fetched_at": "2026-12-16T16:25:16.321615",
-      "match_score": 0.44,
-      "score_breakdown": {
-        "semantic_similarity": 0.2035,
-        "semantic_score": 0.44,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-16T16:25:29.677071"
-    },
-    {
-      "id": "arbeitnow_product-engineer-berlin-306164",
-      "title": "Product Engineer",
-      "company": "Bsteuern",
-      "location": "Berlin",
-      "description": "<p style=\"min-height:1.5em\">Betriebliche Steuern sind kompliziert \u2013 Steuerberatung muss es nicht sein. F\u00fcr die meisten Unternehmen bedeutet sie bis heute Papierstapel, lange E-Mail-Verl\u00e4ufe und Warten. Das wollen wir grundlegend \u00e4ndern.</p><p style=\"min-height:1.5em\">Bei b'steuern verbinden wir Steuerberatung, Software und KI von Anfang an miteinander. Unser Ziel ist nicht, eine klassische Steuerkanzlei einfach digitaler zu machen. Wir definieren neu, was Steuerberatung bedeutet: mit KI-Agenten,",
-      "url": "https://www.arbeitnow.com/jobs/companies/bsteuern/product-engineer-berlin-306164",
-      "remote": false,
-      "tags": [
-        "Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797424812,
-      "fetched_at": "2026-12-16T16:25:16.321369",
+      "posted_at": 1797456704,
+      "fetched_at": "2026-12-16T23:38:44.839080",
       "match_score": 0.0,
       "score_breakdown": {
-        "semantic_similarity": 0.1373,
+        "semantic_similarity": 0.1826,
         "semantic_score": 0.0,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-16T16:25:29.677045"
+      "scored_at": "2026-12-16T23:38:57.774034"
     },
     {
-      "id": "arbeitnow_machine-learning-specialist-amsterdam-323421",
-      "title": "Machine Learning Specialist",
-      "company": "Growy Group BV",
-      "location": "Amsterdam, Noord-Holland, Netherlands",
-      "description": "<p><span style=\"color:#121317\">At Growy, we're building the farms of the future. Indoors, vertically and pesticide-free. Our farm in Amsterdam is the first large-scale commercial vertical farm in the Netherlands, where we grow fresh salads, herbs and microgreens for supermarkets and restaurants.</span></p><p style=\"min-height: 1.7em;\"></p><p><span style=\"color:#121317\">But we're not just growing plants. We're also growing a whole lot of data.</span></p><p><span style=\"color:#121317\">By combining",
-      "url": "https://www.arbeitnow.nl/jobs/companies/growy-group-bv/machine-learning-specialist-amsterdam-323421",
+      "id": "arbeitnow_plc-software-engineer-satigny-355219",
+      "title": "PLC Software Engineer",
+      "company": "Secheron S Dot A",
+      "location": "Satigny, Switzerland",
+      "description": "<p>With over 140 years of Swiss engineering heritage, S\u00e9cheron Hasler Group is a global leader in high-power electrical and electronic equipment. Our solutions power railways, renewable energy, DC and AC networks, and industrial systems worldwide trusted for their precision, reliability, and innovation.</p><p>At the heart of modern rail infrastructure, our Traction Power Systems unit delivers cutting-edge DC and AC traction substations, protection systems, power conversion and digital monitoring",
+      "url": "https://www.arbeitnow.ch/jobs/companies/secheron-s-dot-a/plc-software-engineer-satigny-355219",
       "remote": false,
       "tags": [
-        "Data"
+        "Electrical/Electronic Manufacturing",
+        "Engineering & R&D"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1797413479,
-      "fetched_at": "2026-12-16T16:25:16.326723",
+      "posted_at": 1797434413,
+      "fetched_at": "2026-12-16T23:38:44.845499",
       "match_score": 0.0,
       "score_breakdown": {
-        "semantic_similarity": 0.1903,
+        "semantic_similarity": 0.1895,
         "semantic_score": 0.0,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-16T16:25:29.677397"
+      "scored_at": "2026-12-16T23:38:57.774541"
+    },
+    {
+      "id": "arbeitnow_product-engineer-huisartsenzorg-oosterhout-152350",
+      "title": "Product Engineer Huisartsenzorg",
+      "company": "PharmaPartners",
+      "location": "Oosterhout, Noord-Brabant, Nederland",
+      "description": "<p class=\"MsoNormal\"><strong>Met je hoofd in AI-first productontwikkeling en je hart bij de huisartsenpraktijk!</strong></p><p class=\"MsoNormal\">PharmaPartners ontwikkelt en beheert software waarmee duizenden zorgverleners dagelijks werken. Binnen onze Business Unit Huisartsenzorg ondersteunen we huisartsenpraktijken, zorggroepen en huisartsenposten met innovatieve softwareoplossingen zoals Medicom.</p><p style=\"min-height: 1.7em;\"></p><p class=\"MsoNormal\">Om klantbehoeften te vertalen naar waar",
+      "url": "https://www.arbeitnow.nl/jobs/companies/pharmapartners/product-engineer-huisartsenzorg-oosterhout-152350",
+      "remote": false,
+      "tags": [
+        "Research and Development"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797456711,
+      "fetched_at": "2026-12-16T23:38:44.846267",
+      "match_score": 0.0,
+      "score_breakdown": {
+        "semantic_similarity": 0.1791,
+        "semantic_score": 0.0,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-16T23:38:57.774682"
     }
   ]
 }
