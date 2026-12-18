@@ -65,14 +65,14 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-18 11:43 UTC
+**Last updated:** 2026-12-18 18:30 UTC
 
 | Metric | Value |
 |--------|-------|
 | Search runs | 189 |
-| Jobs found (all time) | 5708 |
-| Jobs found (latest run, 2026-12-18) | 43 |
-| Best match (latest run) | Senior Software Engineer, AI Platform Engineering (m/f/d) at autoscout24 (score 51) |
+| Jobs found (all time) | 5691 |
+| Jobs found (latest run, 2026-12-18) | 26 |
+| Best match (latest run) | Staff Software Engineer, Blockchain at Paxos (score 39) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
 
