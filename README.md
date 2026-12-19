@@ -65,13 +65,13 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-19 00:58 UTC
+**Last updated:** 2026-12-19 11:10 UTC
 
 | Metric | Value |
 |--------|-------|
 | Search runs | 190 |
-| Jobs found (all time) | 5726 |
-| Jobs found (latest run, 2026-12-19) | 35 |
+| Jobs found (all time) | 5715 |
+| Jobs found (latest run, 2026-12-19) | 24 |
 | Best match (latest run) | Senior Software Engineer AI Enablement at NinjaOne (score 38) |
 | Applications tracked | 0 |
 <!-- STATS_END -->

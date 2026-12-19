@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "count": 35,
+  "count": 24,
   "jobs": [
     {
       "id": "remoteok_1139116",
@@ -22,7 +22,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-18T00:00:40+00:00",
-      "fetched_at": "2026-12-19T00:57:51.564291",
+      "fetched_at": "2026-12-19T11:09:41.921163",
       "match_score": 37.73,
       "score_breakdown": {
         "semantic_similarity": 0.3786,
@@ -30,99 +30,53 @@
         "location_match": 15,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-19T00:58:14.062946"
+      "scored_at": "2026-12-19T11:10:02.201793"
     },
     {
-      "id": "arbeitnow_applied-ai-engineer-plugins-london-85173",
-      "title": "Applied AI Engineer, Plugins",
-      "company": "Openai",
-      "location": "London, UK",
-      "description": "<p style=\"min-height:1.5em\"><strong>About the Team</strong></p><p style=\"min-height:1.5em\">The Ecosystem Applied AI Engineering team supports strategic partners as they build high-quality technical integrations into ChatGPT and Codex. Our goal is to create products users depend on, drive adoption and retention, and build an ecosystem where partners win when OpenAI wins. This will be our first hire in the London office. </p><p style=\"min-height:1.5em\"><strong>About the Role</strong></p><p style=\"",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/openai/applied-ai-engineer-plugins-london-85173",
+      "id": "arbeitnow_senior-software-engineer-developer-infrastructure-gilching-342071",
+      "title": "Senior Software Engineer - Developer Infrastructure (m/f/d)",
+      "company": "Quantum-Systems GmbH",
+      "location": "Gilching, Bayern, Germany",
+      "description": "<p><strong>About the role:</strong></p><p>Quantum Systems has grown from 700 to about 2,500 people over the past year. Our Software Factory is responsible for the developer infrastructure and makes sure that every software engineer across the company can build, test and deliver software without friction. That way product teams can focus on their core domain of expertise, advancing unmanned systems.</p><p>We treat other engineers as our customers and our platform as a product they choose to use. ",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-software-engineer-developer-infrastructure-gilching-342071",
       "remote": false,
       "tags": [
-        "Go To Market"
+        "Software"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1797630013,
-      "fetched_at": "2026-12-19T00:57:59.034447",
-      "match_score": 33.39,
+      "posted_at": 1797651084,
+      "fetched_at": "2026-12-19T11:09:48.704019",
+      "match_score": 35.72,
       "score_breakdown": {
-        "semantic_similarity": 0.4623,
-        "semantic_score": 33.39,
+        "semantic_similarity": 0.4806,
+        "semantic_score": 35.72,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-19T00:58:14.063368"
+      "scored_at": "2026-12-19T11:10:02.201981"
     },
     {
-      "id": "arbeitnow_remote-staff-engineer-423749",
-      "title": "Staff Engineer",
-      "company": "Pennylane SAS",
-      "location": "Remote",
-      "description": "<p style=\"min-height:1.5em\">Are you looking to have an impact on the daily life of millions of entrepreneurs in France (and tomorrow in Europe)?</p><p style=\"min-height:1.5em\">Are you looking for a work environment that values trust, proactivity, and autonomy?</p><p style=\"min-height:1.5em\">Are our <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"postings-link\" href=\"https://medium.com/pennylane-engineering/our-engineering-principles-ab0613a0574d\">Engineering principles</a> aligned with your ",
-      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/remote-staff-engineer-423749",
-      "remote": true,
+      "id": "arbeitnow_senior-forward-deployed-engineer-digital-ai-sovereignty-171841",
+      "title": "Senior Forward-Deployed Engineer, Digital & AI Sovereignty",
+      "company": "Tailscale",
+      "location": "",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Thank you for considering Tailscale. If this job description resonates with you, please apply.&amp;nbsp;&lt;em data-stringify-type=&quot;italic&quot;&gt;Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. &lt;/em&gt;&lt;em data-stringify-type=&quot;italic&quot;&gt;We encourage you to help us break that statistic!&lt;/em&gt;&lt;/",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/tailscale/senior-forward-deployed-engineer-digital-ai-sovereignty-171841",
+      "remote": false,
       "tags": [
-        "Tech"
+        "Office of the CEO"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1797630014,
-      "fetched_at": "2026-12-19T00:57:59.035675",
-      "match_score": 32.67,
+      "posted_at": 1797652517,
+      "fetched_at": "2026-12-19T11:09:48.707085",
+      "match_score": 35.23,
       "score_breakdown": {
-        "semantic_similarity": 0.3388,
-        "semantic_score": 17.67,
+        "semantic_similarity": 0.3589,
+        "semantic_score": 20.23,
         "location_match": 15,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-19T00:58:14.063424"
-    },
-    {
-      "id": "arbeitnow_test-engineer-rotterdam-348821",
-      "title": "Test Engineer",
-      "company": "Payter B.V.",
-      "location": "Rotterdam, Zuid-Holland, Nederland",
-      "description": "<p>As Test Engineer, you will be the point of contact for developing and maintaining functionalities for payment terminals and our Payters portal. You\u2019ll work in a diverse team of engineers, including a hardware engineer, embedded software engineers, backend and frontend engineers, and test engineers. Together, you make sure new features work as intended: you ask questions, investigate, test, uncover the true meaning of the requirements, and make quality visible.</p><ul><li><p>You read and under",
-      "url": "https://www.arbeitnow.nl/jobs/companies/payter-bv/test-engineer-rotterdam-348821",
-      "remote": false,
-      "tags": [
-        "Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797607897,
-      "fetched_at": "2026-12-19T00:57:59.037843",
-      "match_score": 29.88,
-      "score_breakdown": {
-        "semantic_similarity": 0.4348,
-        "semantic_score": 29.88,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-19T00:58:14.063568"
-    },
-    {
-      "id": "arbeitnow_forward-deployed-engineer-full-stack-amsterdam-488717",
-      "title": "Forward Deployed Engineer - full Stack",
-      "company": "databricks",
-      "location": "Amsterdam",
-      "description": "&lt;p&gt;CSQ327R45&lt;/p&gt;\n&lt;p&gt;As a Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data &amp;amp; AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally to shape long-term strategic priorities and initiatives alongside engineering, product, and developer relations. FDE",
-      "url": "https://www.arbeitnow.nl/jobs/companies/databricks/forward-deployed-engineer-full-stack-amsterdam-488717",
-      "remote": false,
-      "tags": [
-        "Professional Services Operations"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797609323,
-      "fetched_at": "2026-12-19T00:57:59.037731",
-      "match_score": 29.8,
-      "score_breakdown": {
-        "semantic_similarity": 0.3948,
-        "semantic_score": 24.8,
-        "location_match": 0,
-        "priority_keywords": 5
-      },
-      "scored_at": "2026-12-19T00:58:14.063544"
+      "scored_at": "2026-12-19T11:10:02.202271"
     },
     {
       "id": "remoteok_1139082",
@@ -137,7 +91,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-17T05:20:06+00:00",
-      "fetched_at": "2026-12-19T00:57:51.564316",
+      "fetched_at": "2026-12-19T11:09:41.921183",
       "match_score": 28.6,
       "score_breakdown": {
         "semantic_similarity": 0.4247,
@@ -145,76 +99,53 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-19T00:58:14.063017"
+      "scored_at": "2026-12-19T11:10:02.201880"
     },
     {
-      "id": "arbeitnow_principal-silicon-logical-design-engineer-bristol-cambridge-223086",
-      "title": "Principal Silicon Logical Design Engineer",
-      "company": "Graphcore",
-      "location": "Bristol; Cambridge",
-      "description": "&lt;h1&gt;About the job&lt;/h1&gt;\n&lt;p&gt;&lt;strong&gt;Shape development strategy and provide hands-on technical leadership for a key logical design area spanning interconnected IP, subsystems, SoC workstreams, or projects. &lt;/strong&gt;&lt;strong&gt;Stay hands-on in critical design decisions and debug, and develop technical capability across teams.&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;As a Principal Silicon Logical Design Engineer, you\u2019ll contribute to Graphcore\u2019s AI compute silicon by settin",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/principal-silicon-logical-design-engineer-bristol-cambridge-223086",
+      "id": "arbeitnow_move-to-new-zealand-senior-software-engineer-munich-278213",
+      "title": "Move to New Zealand - Senior Software Engineer",
+      "company": "Propellerhead",
+      "location": "Munich",
+      "description": "<div><span style=\"font-size: 16px;\">Work alongside our innovative team based in Auckland, New Zealand! We are seeking talented individuals excited about the opportunity to learn, expand their skillset and support our company, while also seeking an opportunity to relocate to New Zealand.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size: 16px;\">We welcome applications from individuals located internationally looking to relocate to Auckland, New Zealand. This role is based in&nbsp;<strong",
+      "url": "https://www.arbeitnow.com/jobs/companies/propellerhead/move-to-new-zealand-senior-software-engineer-munich-278213",
       "remote": false,
       "tags": [
-        "Logical Design"
+        "Germany"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1797630922,
-      "fetched_at": "2026-12-19T00:57:59.033882",
-      "match_score": 28.36,
+      "posted_at": 1797638888,
+      "fetched_at": "2026-12-19T11:09:48.704950",
+      "match_score": 26.98,
       "score_breakdown": {
-        "semantic_similarity": 0.4229,
-        "semantic_score": 28.36,
+        "semantic_similarity": 0.412,
+        "semantic_score": 26.98,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-19T00:58:14.063284"
+      "scored_at": "2026-12-19T11:10:02.202145"
     },
     {
-      "id": "arbeitnow_senior-technical-seo-specialist-amsterdam-463968",
-      "title": "Senior Technical SEO Specialist",
-      "company": "Vmlenterprisesolutions",
-      "location": "Amsterdam",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h4&gt;&lt;strong&gt;Who We Are&lt;/strong&gt;&lt;/h4&gt;\n&lt;p&gt;WPP Enterprise Solutions designs, builds, and operates the growth systems that competitive businesses rely on. In a world where Al is reshaping how companies drive growth, we lead clients in business transformation and marketing modernization, connecting strategy directly to execution. Our 12,000 experts in engineering and platforms, commerce, consulting, content transformation, CRM, ",
-      "url": "https://www.arbeitnow.nl/jobs/companies/vmlenterprisesolutions/senior-technical-seo-specialist-amsterdam-463968",
+      "id": "arbeitnow_senior-full-stack-engineer-bordeaux-337649",
+      "title": "Senior Full Stack Engineer",
+      "company": "The Exploration Company",
+      "location": "Bordeaux, France",
+      "description": "<p style=\"min-height:1.5em\">Here at The Exploration Company, we are building spacecraft for humanity.</p><h2>About the role</h2><p style=\"min-height:1.5em\">Space Vault is The Exploration Company's in-house data management platform: the place where our engineers manage versioned documents, requirements, product breakdown structures (PBS) and configuration data for spacecraft such as Nyx. It combines real-time collaborative editing, fine-grained access control, smart search and AI-assisted authori",
+      "url": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/senior-full-stack-engineer-bordeaux-337649",
       "remote": false,
       "tags": [
-        "Technology & Innovation"
+        "Digital Systems"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1797587720,
-      "fetched_at": "2026-12-19T00:57:59.038150",
-      "match_score": 27.89,
+      "posted_at": 1797651615,
+      "fetched_at": "2026-12-19T11:09:48.708397",
+      "match_score": 25.83,
       "score_breakdown": {
-        "semantic_similarity": 0.4191,
-        "semantic_score": 27.89,
+        "semantic_similarity": 0.3636,
+        "semantic_score": 20.83,
         "location_match": 0,
-        "priority_keywords": 0
+        "priority_keywords": 5
       },
-      "scored_at": "2026-12-19T00:58:14.063605"
-    },
-    {
-      "id": "arbeitnow_graduate-asic-physical-design-engineer-london-424212",
-      "title": "Graduate ASIC Physical Design Engineer",
-      "company": "Optiverus",
-      "location": "London",
-      "description": "&lt;div class=&quot;_3iDTPbvLZJ renderer-heading-wrapper&quot; data-testid=&quot;renderer-heading-wrapper&quot; data-level=&quot;1&quot;&gt;&amp;nbsp;&lt;/div&gt;\n&lt;p&gt;We are looking for exceptional graduate engineers to take our custom silicon from RTL to GDSII and into the heart of Optiver&#39;s global trading systems. As a Graduate ASIC Physical Design Engineer, you&#39;ll contribute to the digital back-end flow for mission-critical trading blocks, achieving timing closure while optimisin",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/optiverus/graduate-asic-physical-design-engineer-london-424212",
-      "remote": false,
-      "tags": [
-        "Hardware"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797620145,
-      "fetched_at": "2026-12-19T00:57:59.035119",
-      "match_score": 25.57,
-      "score_breakdown": {
-        "semantic_similarity": 0.4009,
-        "semantic_score": 25.57,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-19T00:58:14.063385"
+      "scored_at": "2026-12-19T11:10:02.202368"
     },
     {
       "id": "arbeitnow_graduate-asic-physical-design-engineer-amsterdam-467152",
@@ -229,7 +160,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1797620145,
-      "fetched_at": "2026-12-19T00:57:59.037358",
+      "fetched_at": "2026-12-19T11:09:48.716394",
       "match_score": 25.57,
       "score_breakdown": {
         "semantic_similarity": 0.4009,
@@ -237,99 +168,30 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-19T00:58:14.063513"
+      "scored_at": "2026-12-19T11:10:02.202530"
     },
     {
-      "id": "arbeitnow_tech-lead-terminalexe-rotterdam-251592",
-      "title": "Tech Lead \u2013 Terminal.exe",
-      "company": "All Your BI",
-      "location": "Rotterdam, Zuid-Holland, Netherlands",
-      "description": "<p class=\"Paragraph SCXW52794344 BCX4\" style=\"text-align:justify;\"><span style=\"color:#000000\">Maybe you call yourself a Tech Lead, a Senior Backend Engineer, a Technical Owner, Chief \"How-Do-We-Make-This-Scale\" Officer\u2026 or maybe you just call yourself Larry.</span></p><p style=\"min-height: 1.7em;\"></p><p class=\"Paragraph SCXW52794344 BCX4\" style=\"text-align:justify;\"><span style=\"color:#000000\">Whatever you call yourself, you'll shape the technology behind Terminal.exe, All Your BI's AI-native ",
-      "url": "https://www.arbeitnow.nl/jobs/companies/all-your-bi/tech-lead-terminalexe-rotterdam-251592",
+      "id": "arbeitnow_analytics-engineer-amsterdam-243526",
+      "title": "Analytics Engineer",
+      "company": "BridgeFund",
+      "location": "Amsterdam, Noord-Holland, Nederland",
+      "description": "<p>Are you ready to turn complex raw data into a trusted foundation for an entire company? As our <strong>Analytics Engineer</strong>, you\u2019ll build and maintain the core data models that power analytics, reporting, and data science across BridgeFund.</p><h3></h3><p><strong>Your role</strong></p><p>As an Analytics Engineer, you help build the central data foundation that makes reliable analytics possible at BridgeFund. Working alongside a diverse team of analytics engineers, data engineers, data ",
+      "url": "https://www.arbeitnow.nl/jobs/companies/bridgefund/analytics-engineer-amsterdam-243526",
       "remote": false,
       "tags": [
-        "Products & Labs"
+        "Data"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1797597109,
-      "fetched_at": "2026-12-19T00:57:59.038073",
-      "match_score": 22.07,
+      "posted_at": 1797640293,
+      "fetched_at": "2026-12-19T11:09:48.715972",
+      "match_score": 25.02,
       "score_breakdown": {
-        "semantic_similarity": 0.3734,
-        "semantic_score": 22.07,
+        "semantic_similarity": 0.3966,
+        "semantic_score": 25.02,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-19T00:58:14.063587"
-    },
-    {
-      "id": "arbeitnow_remote-junior-software-data-engineer-288655",
-      "title": "Junior Software/Data Engineer",
-      "company": "CoW DAO",
-      "location": "Remote",
-      "description": "<h2><strong>About CoW DAO</strong></h2><p style=\"min-height:1.5em\">CoW DAO (the team behind CoW Protocol and CoW Swap) is on a mission to build the most user-protective trading infrastructure in DeFi. Operating as a dominant player in DeFi, CoW Protocol recently crossed a massive milestone of over <strong>$200 Billion in lifetime trading volume</strong> and consistently ranks as a top-two DEX aggregator by market share.</p><p style=\"min-height:1.5em\">Through combinatorial batch auctions, a compe",
-      "url": "https://www.arbeitnow.com/jobs/companies/cow-dao/remote-junior-software-data-engineer-288655",
-      "remote": true,
-      "tags": [
-        "Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797630012,
-      "fetched_at": "2026-12-19T00:57:59.032491",
-      "match_score": 21.4,
-      "score_breakdown": {
-        "semantic_similarity": 0.211,
-        "semantic_score": 1.4,
-        "location_match": 15,
-        "priority_keywords": 5
-      },
-      "scored_at": "2026-12-19T00:58:14.063085"
-    },
-    {
-      "id": "remoteok_1138911",
-      "title": "AI Software Engineer",
-      "company": "Ensono",
-      "location": "Europe",
-      "description": "<p><span><span></span></span></p>\n<p><span>At Ensono, our purpose is to be a relentless ally, disrupting the status quo and unleashing our clients to Do Great Things! We enable our clients to achieve key business outcomes that reshape how our world runs. As an expert technology adviser and managed service provider with cross-platform certifications, Ensono empowers our clients to keep up with continuous change and embrace innovation.</span><span>\u00c2\u00a0</span></p>\n<p><span>Developing impactful soluti",
-      "url": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911",
-      "salary": "",
-      "tags": [
-        "programming"
-      ],
-      "source": "RemoteOK",
-      "posted_at": "2026-12-14T00:20:08+00:00",
-      "fetched_at": "2026-12-19T00:57:51.564339",
-      "match_score": 21.08,
-      "score_breakdown": {
-        "semantic_similarity": 0.3656,
-        "semantic_score": 21.08,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-19T00:58:14.063045"
-    },
-    {
-      "id": "arbeitnow_senior-director-system-software-bristol-328071",
-      "title": "Senior Director, System Software",
-      "company": "Graphcore",
-      "location": "Bristol",
-      "description": "&lt;h3&gt;About the job&lt;/h3&gt;\n&lt;p&gt;Lead the system software organisation that turns complex hardware platforms into reliable Graphcore systems.&amp;nbsp;As Director of System Software, you will report to the VP of Software and turn software strategy into clear priorities, plans and outcomes. You will lead the teams delivering firmware, drivers, OpenBMC and system software QA.&amp;nbsp;Your work will shape platform bring-up, production release and long-term support across Graphcore syste",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/senior-director-system-software-bristol-328071",
-      "remote": false,
-      "tags": [
-        "SW Device"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797630922,
-      "fetched_at": "2026-12-19T00:57:59.033842",
-      "match_score": 20.78,
-      "score_breakdown": {
-        "semantic_similarity": 0.3632,
-        "semantic_score": 20.78,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-19T00:58:14.063262"
+      "scored_at": "2026-12-19T11:10:02.202502"
     },
     {
       "id": "remoteok_1139093",
@@ -344,7 +206,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-17T09:00:08+00:00",
-      "fetched_at": "2026-12-19T00:57:51.564313",
+      "fetched_at": "2026-12-19T11:09:41.921179",
       "match_score": 20.61,
       "score_breakdown": {
         "semantic_similarity": 0.3227,
@@ -352,145 +214,76 @@
         "location_match": 0,
         "priority_keywords": 5
       },
-      "scored_at": "2026-12-19T00:58:14.062993"
+      "scored_at": "2026-12-19T11:10:02.201846"
     },
     {
-      "id": "arbeitnow_forward-deployed-engineer-applied-ai-munich-47196",
-      "title": "Forward Deployed Engineer, Applied AI",
-      "company": "Se3",
-      "location": "Munich",
-      "description": "<h1><strong>Join SE3 Labs as Forward Deployed Engineer, Applied AI</strong></h1><p style=\"min-height:1.5em\">Help bring applied AI into the real world by building Python and LLM-powered solutions for defence customers, owning client relationships and turning real operational needs into software that works.</p><h2><strong>About SE3</strong></h2><p style=\"min-height:1.5em\">SE3 Labs builds spatial intelligence and autonomy software for unmanned systems. We combine 3D computer vision, state estimatio",
-      "url": "https://www.arbeitnow.com/jobs/companies/se3/forward-deployed-engineer-applied-ai-munich-47196",
+      "id": "arbeitnow_research-engineer-robotics-paris-143465",
+      "title": "Research Engineer,  Robotics",
+      "company": "Mistral.ai",
+      "location": "Paris",
+      "description": "<h2><strong>About Mistral</strong></h2><p style=\"min-height:1.5em\">Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms.</p><p style=\"min-height:1.5em\">We are a dynamic, collaborative team passionate about AI and it",
+      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/research-engineer-robotics-paris-143465",
       "remote": false,
       "tags": [
-        "Software"
+        "Science"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1797619212,
-      "fetched_at": "2026-12-19T00:57:59.033128",
-      "match_score": 20.49,
+      "posted_at": 1797640816,
+      "fetched_at": "2026-12-19T11:09:49.990372",
+      "match_score": 18.84,
       "score_breakdown": {
-        "semantic_similarity": 0.3217,
-        "semantic_score": 15.49,
+        "semantic_similarity": 0.348,
+        "semantic_score": 18.84,
         "location_match": 0,
-        "priority_keywords": 5
+        "priority_keywords": 0
       },
-      "scored_at": "2026-12-19T00:58:14.063130"
+      "scored_at": "2026-12-19T11:10:02.202609"
     },
     {
-      "id": "arbeitnow_enterprise-account-executive-benelux-76890",
-      "title": "Enterprise Account Executive - Benelux",
-      "company": "chainguard",
-      "location": "",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk.&amp;nbsp;&lt;br&gt;&lt;br&gt;Our customers include Fortune 500 enterprises and global industry leaders, including Anduril, Canva, Fortinet, Hewlett Packard Enterprise, OpenAI, Snap Inc., and S",
-      "url": "https://www.arbeitnow.nl/jobs/companies/chainguard/enterprise-account-executive-benelux-76890",
+      "id": "arbeitnow_software-engineer-ml-infrastructure-london-271654",
+      "title": "Software Engineer - ML Infrastructure",
+      "company": "Epicgames",
+      "location": "London",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;WHAT MAKES US EPIC?&lt;/h2&gt;\n&lt;p&gt;At the core of Epic\u2019s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it\u2019s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we\u2019re always innovating.&lt;/p&gt;\n&lt;p&gt;Being Epic means being a part of a team that continually strives to do r",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/epicgames/software-engineer-ml-infrastructure-london-271654",
       "remote": false,
       "tags": [
-        "International Sales"
+        "Engineering Generalist"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1797587718,
-      "fetched_at": "2026-12-19T00:57:59.038202",
-      "match_score": 19.11,
+      "posted_at": 1797674114,
+      "fetched_at": "2026-12-19T11:09:48.705446",
+      "match_score": 18.56,
       "score_breakdown": {
-        "semantic_similarity": 0.2323,
-        "semantic_score": 4.11,
+        "semantic_similarity": 0.3458,
+        "semantic_score": 18.56,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-19T11:10:02.202209"
+    },
+    {
+      "id": "arbeitnow_digital-design-programme-director-london-36945",
+      "title": "Digital Design Programme Director",
+      "company": "Volta",
+      "location": "United Kingdom - Remote",
+      "description": "<h2><strong>About Volta</strong></h2><p style=\"min-height:1.5em\">Volta is the category-defining, fully vertically integrated AI infrastructure platform \u2013 from capital to clusters to software, under a founder-led enterprise. Our mission is The Utility of Compute\u2122: AI infrastructure as dependable and available as electricity, for every organization that needs it. Launched with a $10B strategic partnership with one of the leading frontier AI labs, a Series A led by Andreessen Horowitz, and a $5B AI",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/volta/digital-design-programme-director-london-36945",
+      "remote": false,
+      "tags": [
+        "Delivery"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797673213,
+      "fetched_at": "2026-12-19T11:09:48.705909",
+      "match_score": 18.2,
+      "score_breakdown": {
+        "semantic_similarity": 0.2251,
+        "semantic_score": 3.2,
         "location_match": 15,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-19T00:58:14.063622"
-    },
-    {
-      "id": "arbeitnow_senior-software-engineer-ml-qa-cambridge-474952",
-      "title": "Senior Software Engineer (ML QA)",
-      "company": "Graphcore",
-      "location": "Cambridge",
-      "description": "&lt;h2&gt;About the job&lt;/h2&gt;\n&lt;p&gt;Help Graphcore\u2019s ML software stack run accurately, reliably and efficiently on AI accelerators.&lt;/p&gt;\n&lt;p&gt;As a senior software engineer in ML QA, you\u2019ll own testing and benchmarking tools that span frameworks and hardware. Your work will help teams catch regressions early and understand how software changes affect model behaviour.&amp;nbsp;You\u2019ll use open-source models to investigate correctness and performance, from individual operations and ",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/senior-software-engineer-ml-qa-cambridge-474952",
-      "remote": false,
-      "tags": [
-        "Software Ops"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797630922,
-      "fetched_at": "2026-12-19T00:57:59.033793",
-      "match_score": 16.87,
-      "score_breakdown": {
-        "semantic_similarity": 0.3326,
-        "semantic_score": 16.87,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-19T00:58:14.063164"
-    },
-    {
-      "id": "arbeitnow_senior-software-engineer-ml-qa-london-481497",
-      "title": "Senior Software Engineer (ML QA)",
-      "company": "Graphcore",
-      "location": "London",
-      "description": "&lt;h2&gt;About the job&lt;/h2&gt;\n&lt;p&gt;Help Graphcore\u2019s ML software stack run accurately, reliably and efficiently on AI accelerators.&lt;/p&gt;\n&lt;p&gt;As a senior software engineer in ML QA, you\u2019ll own testing and benchmarking tools that span frameworks and hardware. Your work will help teams catch regressions early and understand how software changes affect model behaviour.&amp;nbsp;You\u2019ll use open-source models to investigate correctness and performance, from individual operations and ",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/senior-software-engineer-ml-qa-london-481497",
-      "remote": false,
-      "tags": [
-        "Software Ops"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797630922,
-      "fetched_at": "2026-12-19T00:57:59.033795",
-      "match_score": 16.87,
-      "score_breakdown": {
-        "semantic_similarity": 0.3326,
-        "semantic_score": 16.87,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-19T00:58:14.063188"
-    },
-    {
-      "id": "arbeitnow_senior-software-engineer-ml-qa-bristol-274322",
-      "title": "Senior Software Engineer (ML QA)",
-      "company": "Graphcore",
-      "location": "Bristol",
-      "description": "&lt;h2&gt;About the job&lt;/h2&gt;\n&lt;p&gt;Help Graphcore\u2019s ML software stack run accurately, reliably and efficiently on AI accelerators.&lt;/p&gt;\n&lt;p&gt;As a senior software engineer in ML QA, you\u2019ll own testing and benchmarking tools that span frameworks and hardware. Your work will help teams catch regressions early and understand how software changes affect model behaviour.&amp;nbsp;You\u2019ll use open-source models to investigate correctness and performance, from individual operations and ",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/senior-software-engineer-ml-qa-bristol-274322",
-      "remote": false,
-      "tags": [
-        "Software Ops"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797630922,
-      "fetched_at": "2026-12-19T00:57:59.033796",
-      "match_score": 16.87,
-      "score_breakdown": {
-        "semantic_similarity": 0.3326,
-        "semantic_score": 16.87,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-19T00:58:14.063208"
-    },
-    {
-      "id": "arbeitnow_senior-security-engineer-secops-paris-492922",
-      "title": "Senior Security Engineer - SecOps",
-      "company": "Backmarket",
-      "location": "Paris",
-      "description": "<h2>Hi, we\u2019re Back Market.</h2><p style=\"min-height:1.5em\">We\u2019re here to help <strong>make tech reliable, affordable, and better than new</strong>. We're a global marketplace for refurbished devices, helping lower our collective environmental impact by providing trustworthy, affordable tech with 92% less carbon emissions than new.</p><p style=\"min-height:1.5em\">Yep, you read that right. Turns out refurbished tech is way better for the planet than new. In fact, With every device purchased on Back",
-      "url": "https://www.arbeitnow.fr/jobs/companies/backmarket/senior-security-engineer-secops-paris-492922",
-      "remote": false,
-      "tags": [
-        "BUREAU OF TECHNOLOGY"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797630016,
-      "fetched_at": "2026-12-19T00:57:59.035423",
-      "match_score": 16.59,
-      "score_breakdown": {
-        "semantic_similarity": 0.3304,
-        "semantic_score": 16.59,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-19T00:58:14.063409"
+      "scored_at": "2026-12-19T11:10:02.202245"
     },
     {
       "id": "arbeitnow_senior-software-engineer-aachen-492743",
@@ -505,7 +298,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1797630919,
-      "fetched_at": "2026-12-19T00:57:59.032060",
+      "fetched_at": "2026-12-19T11:09:48.704978",
       "match_score": 14.31,
       "score_breakdown": {
         "semantic_similarity": 0.3124,
@@ -513,76 +306,145 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-19T00:58:14.063065"
+      "scored_at": "2026-12-19T11:10:02.202174"
     },
     {
-      "id": "arbeitnow_ui-ux-software-engineer-munich-86585",
-      "title": "UI/UX Software Engineer",
-      "company": "Se3",
-      "location": "Munich",
-      "description": "<h1><strong>Join SE3 Labs as a UI/UX Software Engineer</strong></h1><p style=\"min-height:1.5em\">Design and build intuitive, high-performance interfaces for autonomous systems, turning complex operational capabilities into software that people can use confidently in the real world.</p><h2><strong>About SE3</strong></h2><p style=\"min-height:1.5em\">SE3 Labs builds spatial intelligence and autonomy software for unmanned systems. We combine 3D computer vision, state estimation and AI to help autonomo",
-      "url": "https://www.arbeitnow.com/jobs/companies/se3/ui-ux-software-engineer-munich-86585",
+      "id": "arbeitnow_senior-software-engineer-reporting-ia-f-h-lyon-307514",
+      "title": "Senior Software Engineer \u2013 Reporting & IA (F/H)",
+      "company": "Agicap",
+      "location": "Lyon \ud83c\uddeb\ud83c\uddf7",
+      "description": "<div><b style=\"font-size: 18px;\">About Agicap</b></div><div><br></div><div><span style=\"font-size: 16px;\">Cr\u00e9\u00e9e \u00e0 Lyon en 2016 par trois entrepreneurs fran\u00e7ais, Agicap est l'une des scale-ups avec la plus forte croissance d\u2019Europe, avec plus de 8 000 clients, 600 employ\u00e9s et une croissance rapide du chiffre d'affaires (multipli\u00e9 par 7 entre 2021 et 2024). Agicap fait partie du French Tech 120, qui r\u00e9compense les startups les plus prometteuses de France.</span></div><div><br></div><div><span styl",
+      "url": "https://www.arbeitnow.fr/jobs/companies/agicap/senior-software-engineer-reporting-ia-f-h-lyon-307514",
       "remote": false,
       "tags": [
-        "Software"
+        "Software developer"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1797619212,
-      "fetched_at": "2026-12-19T00:57:59.033062",
-      "match_score": 13.33,
+      "posted_at": 1797649611,
+      "fetched_at": "2026-12-19T11:09:48.708549",
+      "match_score": 14.05,
       "score_breakdown": {
-        "semantic_similarity": 0.3047,
-        "semantic_score": 13.33,
+        "semantic_similarity": 0.3104,
+        "semantic_score": 14.05,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-19T00:58:14.063104"
+      "scored_at": "2026-12-19T11:10:02.202404"
     },
     {
-      "id": "arbeitnow_senior-silicon-logical-design-engineer-bristol-cambridge-36759",
-      "title": "Senior Silicon Logical Design Engineer",
-      "company": "Graphcore",
-      "location": "Bristol; Cambridge",
-      "description": "&lt;h1&gt;About the job&lt;/h1&gt;\n&lt;p&gt;&lt;strong&gt;Own a defined IP, subsystem, or SoC design deliverable from planning through handoff.&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;As a Senior Silicon Logical Design Engineer, you\u2019ll contribute to Graphcore\u2019s AI compute silicon by owning a defined IP, subsystem or system-on-chip (SoC) deliverable. You\u2019ll set the design approach, estimate the effort and agree how to manage risks and dependencies with internal and external teams.&lt;/p&gt;\n&lt;p&gt;Yo",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/senior-silicon-logical-design-engineer-bristol-cambridge-36759",
-      "remote": false,
-      "tags": [
-        "Logical Design"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797630922,
-      "fetched_at": "2026-12-19T00:57:59.033823",
-      "match_score": 12.94,
-      "score_breakdown": {
-        "semantic_similarity": 0.3017,
-        "semantic_score": 12.94,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-19T00:58:14.063245"
-    },
-    {
-      "id": "arbeitnow_staff-software-engineer-new-products-london-245060",
-      "title": "Staff Software Engineer, New Products",
-      "company": "Airwallex",
-      "location": "UK - London",
-      "description": "<h2><strong>About Airwallex</strong></h2><p style=\"min-height:1.5em\">Airwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their financial operations or build and monetize financial products of their own.</p><p style=\"min-height:1.5em\">We started in Melbourne in 2015 to build the infrastructure global commerce runs on. ",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/airwallex/staff-software-engineer-new-products-london-245060",
+      "id": "arbeitnow_senior-bms-software-engineer-all-genders-munich-89627",
+      "title": "Senior BMS Software Engineer (all genders)",
+      "company": "v\u00e6ridion",
+      "location": "Munich HQ",
+      "description": "<p style=\"min-height:1.5em\"><strong>Your Mission:</strong></p><p style=\"min-height:1.5em\">In this BMS Software Engineer role, you will join the V\u00c6RIDION Airborne Software team within the Technology division. You will be responsible to lead the design of software required for our propulsion battery management and power distribution for V\u00c6RIDION\u2019s CS-23 all-electric aircraft. Your contributions will be instrumental in ensuring the safety, reliability, and performance of the High Voltage Propulsion",
+      "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-bms-software-engineer-all-genders-munich-89627",
       "remote": false,
       "tags": [
         "Engineering"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1797630015,
-      "fetched_at": "2026-12-19T00:57:59.034417",
-      "match_score": 9.81,
+      "posted_at": 1797640813,
+      "fetched_at": "2026-12-19T11:09:48.704607",
+      "match_score": 13.66,
       "score_breakdown": {
-        "semantic_similarity": 0.2771,
-        "semantic_score": 9.81,
+        "semantic_similarity": 0.3073,
+        "semantic_score": 13.66,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-19T00:58:14.063349"
+      "scored_at": "2026-12-19T11:10:02.202114"
+    },
+    {
+      "id": "arbeitnow_senior-ml-engineer-agents-berlin-392501",
+      "title": "Senior ML Engineer - Agents (m/f/d)",
+      "company": "Voize",
+      "location": "Berlin",
+      "description": "<h2>\ud83c\udfa4 Why voize?</h2><p style=\"min-height:1.5em\">At voize, we believe the greatest gift to frontline workers is time: time to care, connect and be present. Our AI helps care professionals turn spoken notes into structured documentation, so they can spend less time on administrative work and more time with people.</p><p style=\"min-height:1.5em\">More than 200,000 care workers use voize. Join us to build technology that makes a difference in their daily work.</p><p style=\"min-height:1.5em\"></p><h2>",
+      "url": "https://www.arbeitnow.com/jobs/companies/voize/senior-ml-engineer-agents-berlin-392501",
+      "remote": false,
+      "tags": [
+        "Tech"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797640821,
+      "fetched_at": "2026-12-19T11:09:48.704367",
+      "match_score": 12.22,
+      "score_breakdown": {
+        "semantic_similarity": 0.296,
+        "semantic_score": 12.22,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-19T11:10:02.202070"
+    },
+    {
+      "id": "arbeitnow_manager-i-engineering-runtime-security-sensor-paris-165428",
+      "title": "Manager I, Engineering \u2013 Runtime Security Sensor",
+      "company": "Datadog",
+      "location": "Paris",
+      "description": "&lt;p&gt;Datadog\u2019s Runtime Security Sensor runs alongside customer applications and observes what happens inside their production workloads. The signals it collects help customers detect threats, investigate suspicious behavior, and take protective action. The engineering challenge is to expand what customers can see and protect while keeping the sensor lightweight, reliable, and compatible across cloud and container environments.&lt;/p&gt;\n&lt;p&gt;We\u2019re hiring an Engineering Manager to lead a ",
+      "url": "https://www.arbeitnow.fr/jobs/companies/datadog/manager-i-engineering-runtime-security-sensor-paris-165428",
+      "remote": false,
+      "tags": [
+        "Dev Eng"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797652516,
+      "fetched_at": "2026-12-19T11:09:48.708223",
+      "match_score": 9.73,
+      "score_breakdown": {
+        "semantic_similarity": 0.2764,
+        "semantic_score": 9.73,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-19T11:10:02.202339"
+    },
+    {
+      "id": "arbeitnow_forward-deployed-engineer-munich-3086",
+      "title": "Forward Deployed Engineer",
+      "company": "Sanovio",
+      "location": "Munich",
+      "description": "<p style=\"min-height:1.5em\"><strong>About SANOVIO</strong></p><p style=\"min-height:1.5em\">SANOVIO is the collaborative AI platform for healthcare procurement. We connect healthcare providers, purchasing groups, and suppliers in a shared workspace.</p><p style=\"min-height:1.5em\">At its core is SANOVIO aOS, our agentic operating system. Teams work alongside AI agents on a shared data foundation to clean master data, compare requests, products, and offers, pool demand, and coordinate procurement pr",
+      "url": "https://www.arbeitnow.com/jobs/companies/sanovio/forward-deployed-engineer-munich-3086",
+      "remote": false,
+      "tags": [
+        "Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797662417,
+      "fetched_at": "2026-12-19T11:09:48.702621",
+      "match_score": 9.22,
+      "score_breakdown": {
+        "semantic_similarity": 0.2724,
+        "semantic_score": 9.22,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-19T11:10:02.201944"
+    },
+    {
+      "id": "arbeitnow_solution-engineer-vehicle-os-stuttgart-308295",
+      "title": "Solution Engineer - Vehicle OS",
+      "company": "Applied",
+      "location": "Stuttgart",
+      "description": "<p style=\"min-height:1.5em\">Applied Intuition, Inc. is powering the future of physical AI. Founded in 2017 and now valued at $15 billion, the Silicon Valley company is creating the digital infrastructure needed to bring intelligence to every moving machine on the planet. Applied Intuition services the automotive, defense, trucking, construction, mining and agriculture industries in three core areas: tools and infrastructure, operating systems, and autonomy. Eighteen of the top 20 global automake",
+      "url": "https://www.arbeitnow.com/jobs/companies/applied/solution-engineer-vehicle-os-stuttgart-308295",
+      "remote": false,
+      "tags": [
+        "Sales"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797640822,
+      "fetched_at": "2026-12-19T11:09:49.985711",
+      "match_score": 8.77,
+      "score_breakdown": {
+        "semantic_similarity": 0.2689,
+        "semantic_score": 8.77,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-19T11:10:02.202581"
     },
     {
       "id": "arbeitnow_graduate-asic-front-end-design-engineer-amsterdam-368147",
@@ -597,7 +459,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1797620145,
-      "fetched_at": "2026-12-19T00:57:59.037406",
+      "fetched_at": "2026-12-19T11:09:48.716483",
       "match_score": 6.16,
       "score_breakdown": {
         "semantic_similarity": 0.2484,
@@ -605,7 +467,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-19T00:58:14.063527"
+      "scored_at": "2026-12-19T11:10:02.202552"
     },
     {
       "id": "arbeitnow_leiterin-competence-center-ai-80-100-rotkreuz-210465",
@@ -620,7 +482,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1797629494,
-      "fetched_at": "2026-12-19T00:57:59.036733",
+      "fetched_at": "2026-12-19T11:09:48.714192",
       "match_score": 1.0,
       "score_breakdown": {
         "semantic_similarity": 0.2079,
@@ -628,191 +490,76 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-19T00:58:14.063498"
+      "scored_at": "2026-12-19T11:10:02.202437"
     },
     {
-      "id": "arbeitnow_senior-software-engineer-bristol-291113",
-      "title": "Senior Software Engineer",
-      "company": "Graphcore",
-      "location": "Bristol",
-      "description": "&lt;h3&gt;&lt;strong&gt;&lt;span data-contrast=&quot;none&quot;&gt;About the job&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134233118&amp;quot;:false,&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:0,&amp;quot;335559739&amp;quot;:160,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/h3&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;none&quot;&gt;Bringing system software components together and making each",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/senior-software-engineer-bristol-291113",
+      "id": "arbeitnow_talent-acquisition-specialist-puteaux-142913",
+      "title": "Talent Acquisition Specialist",
+      "company": "ILLUIN Technology",
+      "location": "Paris La D\u00e9fense",
+      "description": "<h2><strong>L'entreprise</strong></h2><p style=\"min-height:1.5em\">ILLUIN Technology est un acteur fran\u00e7ais de l'IA g\u00e9n\u00e9rative. Nous concevons et d\u00e9ployons des solutions d'IA pour de grandes entreprises, de l'identification des cas d\u2019usages jusqu'\u00e0 leur mise en production.</p><p style=\"min-height:1.5em\">Notre mod\u00e8le repose sur trois piliers :</p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\"><strong>Make</strong> : des r\u00e9alisations sur mesure en IA agentique, IA g\u00e9n\u00e9rative, IA docum",
+      "url": "https://www.arbeitnow.fr/jobs/companies/illuin-technology/talent-acquisition-specialist-puteaux-142913",
       "remote": false,
       "tags": [
-        "SW Device"
+        "Fonction support"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1797630922,
-      "fetched_at": "2026-12-19T00:57:59.033798",
+      "posted_at": 1797662419,
+      "fetched_at": "2026-12-19T11:09:48.707779",
+      "match_score": 0.78,
+      "score_breakdown": {
+        "semantic_similarity": 0.2062,
+        "semantic_score": 0.78,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-19T11:10:02.202304"
+    },
+    {
+      "id": "arbeitnow_key-account-director-hamburg-83485",
+      "title": "Key Account Director",
+      "company": "freiheit.com technologies",
+      "location": "Hamburg",
+      "description": "<div>\n<p><strong>\u00dcBER UNSERE COMPANY</strong></p>\n<p>freiheit.com wurde 1999 in Hamburg gegr\u00fcndet und entwickelt seitdem custom large-scale Softwareprodukte. Unsere Mission ist: \u201cShip great software\u201d.</p>\n<p>In mehr als zwei Jahrzehnten haben wir immer das ausgeliefert, was wir versprochen haben \u2013 \u201calways on time, on budget, on target and on quality\u201d.</p>\n<p>85% unserer Members sind Software Engineers mit Abschl\u00fcssen in Informatik, Physik oder Mathematik, viele auch mit fundierten Kenntnissen in",
+      "url": "https://www.arbeitnow.com/jobs/companies/freiheitcom-technologies/key-account-director-hamburg-83485",
+      "remote": false,
+      "tags": [
+        "Client Success"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797649613,
+      "fetched_at": "2026-12-19T11:09:48.704210",
       "match_score": 0.0,
       "score_breakdown": {
-        "semantic_similarity": 0.1461,
+        "semantic_similarity": 0.1897,
         "semantic_score": 0.0,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-19T00:58:14.063222"
+      "scored_at": "2026-12-19T11:10:02.202028"
     },
     {
-      "id": "arbeitnow_principal-debug-validation-engineer-bristol-69193",
-      "title": "Principal Debug Validation Engineer",
-      "company": "Graphcore",
-      "location": "Bristol",
-      "description": "&lt;div class=&quot;job__description body&quot;&gt;\n&lt;h2&gt;&lt;strong&gt;About Graphcore&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;none&quot;&gt;&lt;span data-ccp-charstyle=&quot;normaltextrun&quot; data-ccp-charstyle-defn=&quot;{&amp;quot;ObjectId&amp;quot;:&amp;quot;ac0262f4-8a9e-5820-b908-2d943c5f7113|1&amp;quot;,&amp;quot;ClassId&amp;quot;:1073872969,&amp;quot;Properties&amp;quot;:[201342446,&amp;quot;1&amp;quot;,201342447,&amp;quot;5&amp;quot;,201342448,&amp;quot;1&",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/principal-debug-validation-engineer-bristol-69193",
+      "id": "arbeitnow_engineering-manager-clickpipes-platform-amsterdam-100859",
+      "title": "Engineering Manager - ClickPipes Platform",
+      "company": "Clickhouse",
+      "location": "The Netherlands",
+      "description": "<p style=\"min-height:1.5em\"><strong>About ClickPipes</strong></p><p style=\"min-height:1.5em\">ClickPipes is ClickHouse's managed ingestion platform. It makes it seamless for customers to bring data from the systems they rely on directly into ClickHouse, whether that's streaming data, files landing in object storage, or a database kept in sync with change data capture. It handles both continuous ingestion and one-time loads across a wide range of sources.</p><ul style=\"min-height:1.5em\"><li><p sty",
+      "url": "https://www.arbeitnow.nl/jobs/companies/clickhouse/engineering-manager-clickpipes-platform-amsterdam-100859",
       "remote": false,
       "tags": [
-        "Post Silicon Validation"
+        "Engineering"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1797630922,
-      "fetched_at": "2026-12-19T00:57:59.033914",
+      "posted_at": 1797651618,
+      "fetched_at": "2026-12-19T11:09:48.715434",
       "match_score": 0.0,
       "score_breakdown": {
-        "semantic_similarity": 0.0714,
+        "semantic_similarity": 0.1298,
         "semantic_score": 0.0,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-19T00:58:14.063296"
-    },
-    {
-      "id": "arbeitnow_director-silicon-dft-bristol-330510",
-      "title": "Director, Silicon DFT",
-      "company": "Graphcore",
-      "location": "Bristol",
-      "description": "&lt;h2&gt;About the job&lt;/h2&gt;\n&lt;p&gt;Lead the team that builds testability into Graphcore\u2019s next generation of AI chips.&lt;/p&gt;\n&lt;p&gt;As Director of DFT, you\u2019ll set the DFT strategy across several silicon programs. Your decisions will shape&amp;nbsp;the&amp;nbsp;DFT architecture and implementation on&amp;nbsp;silicon&amp;nbsp;as well as across multiple dies.&lt;/p&gt;\n&lt;p&gt;Your sign-off criteria will give engineers a clear measure of whether fault coverage is sufficient for prod",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/director-silicon-dft-bristol-330510",
-      "remote": false,
-      "tags": [
-        "DFT"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797630922,
-      "fetched_at": "2026-12-19T00:57:59.033937",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1576,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-19T00:58:14.063317"
-    },
-    {
-      "id": "arbeitnow_software-engineer-iii-data-fmx-london-131063",
-      "title": "Software Engineer III - Data - FMX",
-      "company": "Fanaticsfbg",
-      "location": "London",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2 class=&quot;job-details__description-header text-color-secondary font-family-secondary&quot; data-bind=&quot;i18n: &#39;job-details.employer-description-title&#39;&quot;&gt;About Us&lt;/h2&gt;\n&lt;div class=&quot;job-details__description-content basic-formatter&quot; data-bind=&quot;html: pageData().job.corporateDescription&quot;&gt;\n&lt;p&gt;Fanatics is a leading global sports platform redefining how fans connect with the teams, players and mome",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/fanaticsfbg/software-engineer-iii-data-fmx-london-131063",
-      "remote": false,
-      "tags": [
-        "Gaming - Core Data"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797630922,
-      "fetched_at": "2026-12-19T00:57:59.033938",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1547,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-19T00:58:14.063331"
-    },
-    {
-      "id": "arbeitnow_stage-software-engineer-paris-9th-arrondissement-of-paris-75009-paris-116926",
-      "title": "Stage Software Engineer - Paris - H/F/X",
-      "company": "Artefactlinkedin",
-      "location": "9th arrondissement of Paris, 75009, Paris",
-      "description": "&lt;p&gt;&lt;strong&gt;Qui sommes-nous ?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Fond\u00e9e en 2014, Artefact est une soci\u00e9t\u00e9 internationale de services autour de l&#39;IA et de la data, sp\u00e9cialis\u00e9e dans le conseil en IA, transformation data et en data &amp;amp; digital marketing. L\u2019approche unique d\u2019Artefact, qui fait le pont entre la donn\u00e9e et le business, permet \u00e0 nos clients d\u2019atteindre leurs objectifs business de fa\u00e7on d\u00e9di\u00e9e et efficace. Nos 2500 collaborateurs r\u00e9partis dans 27 bureaux \u00e0 travers le ",
-      "url": "https://www.arbeitnow.fr/jobs/companies/artefactlinkedin/stage-software-engineer-paris-9th-arrondissement-of-paris-75009-paris-116926",
-      "remote": false,
-      "tags": [
-        "Data Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797620139,
-      "fetched_at": "2026-12-19T00:57:59.035817",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1585,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-19T00:58:14.063451"
-    },
-    {
-      "id": "arbeitnow_software-engineer-9th-arrondissement-of-paris-75009-paris-109233",
-      "title": "Software Engineer",
-      "company": "Artefact",
-      "location": "9th arrondissement of Paris, 75009, Paris",
-      "description": "&lt;p&gt;&lt;strong&gt;Qui sommes-nous ?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Fond\u00e9e en 2014, Artefact est une soci\u00e9t\u00e9 internationale de services autour de l&#39;IA et de la data, sp\u00e9cialis\u00e9e dans le conseil en IA, transformation data et en data &amp;amp; digital marketing. L\u2019approche unique d\u2019Artefact, qui fait le pont entre la donn\u00e9e et le business, permet \u00e0 nos clients d\u2019atteindre leurs objectifs business de fa\u00e7on d\u00e9di\u00e9e et efficace. Nos 2500 collaborateurs r\u00e9partis dans 27 bureaux \u00e0 travers le ",
-      "url": "https://www.arbeitnow.fr/jobs/companies/artefact/software-engineer-9th-arrondissement-of-paris-75009-paris-109233",
-      "remote": false,
-      "tags": [
-        "Data Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797609326,
-      "fetched_at": "2026-12-19T00:57:59.036052",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1856,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-19T00:58:14.063473"
-    },
-    {
-      "id": "arbeitnow_iam-software-engineer-waardenburg-gelderland-430641",
-      "title": "IAM Software Engineer",
-      "company": "Sitsgroup",
-      "location": "Waardenburg, Gelderland",
-      "description": "&lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt;\n&lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt;\n&lt;p&gt;&lt;/p&gt;\n&lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt;\n&lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt;\n&lt;p&gt;&lt;/p&gt;\n&lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt;\n&lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt;\n&lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt;\n&lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt;\n&lt;p&gt;&lt;/p&gt;\n&lt;div class=&quot;sc-1fwbcuw-0 kmPvct&",
-      "url": "https://www.arbeitnow.nl/jobs/companies/sitsgroup/iam-software-engineer-waardenburg-gelderland-430641",
-      "remote": false,
-      "tags": [
-        "Software Development"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797576927,
-      "fetched_at": "2026-12-19T00:57:59.038393",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1165,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-19T00:58:14.063638"
-    },
-    {
-      "id": "arbeitnow_director-enterprise-customer-success-emea-uk-304086",
-      "title": "Director, Enterprise Customer Success- EMEA",
-      "company": "CodeRabbit",
-      "location": "UK",
-      "description": "<h2><strong>About CodeRabbit</strong></h2><p style=\"min-height:1.5em\">CodeRabbit is the governance and control layer for agentic software development, helping engineering teams trust the code they ship. AI can generate code faster than people can review and understand it. Teams still need to know whether each change solves the right problem, fits their architecture, and is safe to ship.<br /><br />We provide independent validation grounded in codebase context and team standards, giving people th",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/coderabbit/director-enterprise-customer-success-emea-uk-304086",
-      "remote": false,
-      "tags": [
-        "Customer Success"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797630016,
-      "fetched_at": "2026-12-19T00:58:00.348880",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1468,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-19T00:58:14.063657"
+      "scored_at": "2026-12-19T11:10:02.202466"
     }
   ]
 }
