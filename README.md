@@ -65,14 +65,14 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-19 20:48 UTC
+**Last updated:** 2026-12-20 00:14 UTC
 
 | Metric | Value |
 |--------|-------|
-| Search runs | 190 |
-| Jobs found (all time) | 5725 |
-| Jobs found (latest run, 2026-12-19) | 34 |
-| Best match (latest run) | Senior Software Engineer - AI/ML at mitratech (score 46) |
+| Search runs | 191 |
+| Jobs found (all time) | 5757 |
+| Jobs found (latest run, 2026-12-20) | 32 |
+| Best match (latest run) | Engineering Manager, Business Technology  (m/f/d) at autoscout24 (score 53) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
 
