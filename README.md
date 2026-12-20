@@ -65,13 +65,13 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-20 00:14 UTC
+**Last updated:** 2026-12-20 11:18 UTC
 
 | Metric | Value |
 |--------|-------|
 | Search runs | 191 |
-| Jobs found (all time) | 5757 |
-| Jobs found (latest run, 2026-12-20) | 32 |
+| Jobs found (all time) | 5773 |
+| Jobs found (latest run, 2026-12-20) | 48 |
 | Best match (latest run) | Engineering Manager, Business Technology  (m/f/d) at autoscout24 (score 53) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
