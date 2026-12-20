@@ -65,14 +65,14 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-20 11:18 UTC
+**Last updated:** 2026-12-20 18:02 UTC
 
 | Metric | Value |
 |--------|-------|
 | Search runs | 191 |
-| Jobs found (all time) | 5773 |
-| Jobs found (latest run, 2026-12-20) | 48 |
-| Best match (latest run) | Engineering Manager, Business Technology  (m/f/d) at autoscout24 (score 53) |
+| Jobs found (all time) | 5768 |
+| Jobs found (latest run, 2026-12-20) | 43 |
+| Best match (latest run) | Senior Software Engineer AI Enablement at NinjaOne (score 38) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
 
