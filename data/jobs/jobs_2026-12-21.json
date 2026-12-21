@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "count": 59,
+  "count": 53,
   "jobs": [
     {
       "id": "arbeitnow_full-stack-engineer-london-theodo-uk-102534",
@@ -15,7 +15,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1797800867,
-      "fetched_at": "2026-12-21T00:50:41.666823",
+      "fetched_at": "2026-12-21T13:42:19.098166",
       "match_score": 40.66,
       "score_breakdown": {
         "semantic_similarity": 0.4409,
@@ -23,30 +23,30 @@
         "location_match": 0,
         "priority_keywords": 10
       },
-      "scored_at": "2026-12-21T00:50:55.234524"
+      "scored_at": "2026-12-21T13:42:30.495454"
     },
     {
-      "id": "arbeitnow_recruiter-uk-london-436087",
-      "title": "Recruiter - UK",
-      "company": "Cognition",
-      "location": "London",
-      "description": "<h2><strong>We are an applied AI lab building end-to-end software agents.</strong></h2><p style=\"min-height:1.5em\">We're the makers of Devin, the first AI software engineer. </p><p style=\"min-height:1.5em\">Our team is extremely talent-dense. Among our founding team, we have world-class competitive programmers, former founders, and leaders from companies at the cutting edge of AI including Scale AI, Palantir, Cursor, Waymo, Tesla, Lunchclub, Modal, Google DeepMind, and Nuro.</p><p style=\"min-heig",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/cognition/recruiter-uk-london-436087",
+      "id": "arbeitnow_senior-software-engineer-rotterdam-84660",
+      "title": "Senior Software Engineer",
+      "company": "Swisscom",
+      "location": "Rotterdam, Zuid-Holland, Netherlands",
+      "description": "<p><strong>Senior Software Engineer</strong></p><p>At Swisscom, we are driving the transformation of mobile data &amp; voice services. As part of the Enabling &amp; Transformation, we work with cutting-edge technologies to prepare our teams for future-ready platforms, capabilities, and skills.</p><p>As part of the Enabling &amp; Transformation team, the role focuses on delivering innovative platforms and services, including orchestration, inventory management, and infrastructure solutions, while",
+      "url": "https://www.arbeitnow.nl/jobs/companies/swisscom/senior-software-engineer-rotterdam-84660",
       "remote": false,
       "tags": [
-        "General & Administrative"
+        "IT & DevOps"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1797792014,
-      "fetched_at": "2026-12-21T00:50:39.199602",
-      "match_score": 38.95,
+      "posted_at": 1797845491,
+      "fetched_at": "2026-12-21T13:42:16.845663",
+      "match_score": 38.05,
       "score_breakdown": {
-        "semantic_similarity": 0.506,
-        "semantic_score": 38.95,
+        "semantic_similarity": 0.499,
+        "semantic_score": 38.05,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-21T00:50:55.233544"
+      "scored_at": "2026-12-21T13:42:30.495115"
     },
     {
       "id": "remoteok_1139116",
@@ -68,7 +68,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-18T00:00:40+00:00",
-      "fetched_at": "2026-12-21T00:50:32.153658",
+      "fetched_at": "2026-12-21T13:42:09.695898",
       "match_score": 37.73,
       "score_breakdown": {
         "semantic_similarity": 0.3786,
@@ -76,7 +76,7 @@
         "location_match": 15,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-21T00:50:55.233290"
+      "scored_at": "2026-12-21T13:42:30.494257"
     },
     {
       "id": "arbeitnow_lead-software-engineer-ydb-team-419087",
@@ -91,7 +91,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1797728124,
-      "fetched_at": "2026-12-21T00:50:40.343991",
+      "fetched_at": "2026-12-21T13:42:16.845223",
       "match_score": 32.34,
       "score_breakdown": {
         "semantic_similarity": 0.3363,
@@ -99,7 +99,53 @@
         "location_match": 15,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-21T00:50:55.234479"
+      "scored_at": "2026-12-21T13:42:30.495026"
+    },
+    {
+      "id": "arbeitnow_full-stack-engineer-united-kingdom-387817",
+      "title": "Full Stack Engineer",
+      "company": "Kpler",
+      "location": "United Kingdom",
+      "description": "<div><span style=\"font-size: 16px;\">At Kpler, we are dedicated to helping our clients navigate complex markets with ease. By simplifying global trade information and providing valuable insights, we empower organisations to make informed decisions in commodities, energy, and maritime sectors. </span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size: 16px;\">Since our founding in 2014, we have focused on delivering top-tier intelligence through user-friendly platforms. Our team of over 850 exper",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/kpler/full-stack-engineer-united-kingdom-387817",
+      "remote": false,
+      "tags": [
+        "IT"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797823629,
+      "fetched_at": "2026-12-21T13:42:16.842937",
+      "match_score": 31.56,
+      "score_breakdown": {
+        "semantic_similarity": 0.4087,
+        "semantic_score": 26.56,
+        "location_match": 0,
+        "priority_keywords": 5
+      },
+      "scored_at": "2026-12-21T13:42:30.494450"
+    },
+    {
+      "id": "arbeitnow_ai-software-architect-zurich-405992",
+      "title": "AI Software Architect",
+      "company": "SwissPeak Partners GmbH",
+      "location": "Zurich, Z\u00fcrich, Switzerland",
+      "description": "<p>We are currently looking for an experienced <strong>AI Software Architect</strong> to join our client, a world-leading high-end CAE software company, and contribute to the development of its next-generation application platform.</p><p style=\"min-height: 1.7em;\"></p><p>You will play a key role in shaping the architecture, engineering standards and development practices required to build and operate scalable AI-powered applications.</p><p style=\"min-height: 1.7em;\"></p><p>In this position, you ",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/ai-software-architect-zurich-405992",
+      "remote": false,
+      "tags": [
+        "Data & AI"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797845489,
+      "fetched_at": "2026-12-21T13:42:16.845082",
+      "match_score": 31.53,
+      "score_breakdown": {
+        "semantic_similarity": 0.4478,
+        "semantic_score": 31.53,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-21T13:42:30.494934"
     },
     {
       "id": "arbeitnow_talent-sourcer-uk-london-42810",
@@ -114,7 +160,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1797792014,
-      "fetched_at": "2026-12-21T00:50:39.199572",
+      "fetched_at": "2026-12-21T13:42:16.843776",
       "match_score": 31.13,
       "score_breakdown": {
         "semantic_similarity": 0.4446,
@@ -122,7 +168,76 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-21T00:50:55.233524"
+      "scored_at": "2026-12-21T13:42:30.494533"
+    },
+    {
+      "id": "arbeitnow_software-engineer-net-woerden-474958",
+      "title": "Software Engineer (.NET)",
+      "company": "CCS Connects",
+      "location": "Woerden, Utrecht, Nederland",
+      "description": "<p class=\"MsoNormal\"><strong>Your Mission</strong></p><p class=\"MsoNormal\"><br>As a Software Engineer at CCS, you'll play a key role in our modernization journey\u2014bridging legacy systems with future-ready solutions. You\u2019ll help deliver innovative, high-quality software that transforms how our clients operate. Modernization is not just about adopting new technologies\u2014it\u2019s about continuously improving how we build, learn, and grow. You love experimenting, learning by doing, and inspiring others to ",
+      "url": "https://www.arbeitnow.nl/jobs/companies/ccs-connects/software-engineer-net-woerden-474958",
+      "remote": false,
+      "tags": [
+        "Development"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797759088,
+      "fetched_at": "2026-12-21T13:42:16.845955",
+      "match_score": 30.35,
+      "score_breakdown": {
+        "semantic_similarity": 0.4385,
+        "semantic_score": 30.35,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-21T13:42:30.495203"
+    },
+    {
+      "id": "arbeitnow_forward-deployed-engineer-munich-449268",
+      "title": "Forward Deployed Engineer",
+      "company": "Auterion",
+      "location": "Munich",
+      "description": "&lt;p&gt;As a Forward Deployed Engineer at Auterion, you will build software that runs on real drones. You will take Auterion\u2019s platform into a specific customer program and make it work on their hardware, for their mission, in the field.&lt;/p&gt;\n&lt;p&gt;This is a software engineering role. You will design, write, integrate and debug C++ and Python code on a Linux-based autonomy stack, working with AuterionOS, our operating system for autonomous vehicles, and Skynode, our flight and mission c",
+      "url": "https://www.arbeitnow.com/jobs/companies/auterion/forward-deployed-engineer-munich-449268",
+      "remote": false,
+      "tags": [
+        "Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797814522,
+      "fetched_at": "2026-12-21T13:42:16.841839",
+      "match_score": 29.11,
+      "score_breakdown": {
+        "semantic_similarity": 0.3894,
+        "semantic_score": 24.11,
+        "location_match": 0,
+        "priority_keywords": 5
+      },
+      "scored_at": "2026-12-21T13:42:30.494404"
+    },
+    {
+      "id": "arbeitnow_developpeur-senior-python-practice-software-engineering-paris-23874",
+      "title": "D\u00e9veloppeur Senior Python | Practice Software Engineering",
+      "company": "MARGO",
+      "location": "Paris",
+      "description": "<div><strong><span style=\"font-size: 18px;\">Qui sommes nous ?</span></strong></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size: 11pt;\">Chez MARGO, nos consultants travaillent sur ce qui compte vraiment : des projets complexes qui allient challenge intellectuel et impact business r\u00e9el. C\u2019est pourquoi nous accompagnons les plus grands acteurs de la finance, de l\u2019industrie et de la tech dans la conception et le d\u00e9veloppement de solutions logicielles \u00e0 haute performance : architectures distribu\u00e9e",
+      "url": "https://www.arbeitnow.fr/jobs/companies/margo/developpeur-senior-python-practice-software-engineering-paris-23874",
+      "remote": false,
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797823628,
+      "fetched_at": "2026-12-21T13:42:16.844307",
+      "match_score": 28.69,
+      "score_breakdown": {
+        "semantic_similarity": 0.3862,
+        "semantic_score": 23.69,
+        "location_match": 0,
+        "priority_keywords": 5
+      },
+      "scored_at": "2026-12-21T13:42:30.494702"
     },
     {
       "id": "remoteok_1139082",
@@ -137,7 +252,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-17T05:20:06+00:00",
-      "fetched_at": "2026-12-21T00:50:32.153665",
+      "fetched_at": "2026-12-21T13:42:09.695904",
       "match_score": 28.6,
       "score_breakdown": {
         "semantic_similarity": 0.4247,
@@ -145,7 +260,30 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-21T00:50:55.233347"
+      "scored_at": "2026-12-21T13:42:30.494307"
+    },
+    {
+      "id": "remoteok_1139306",
+      "title": "Senior Full-Stack Software Engineer, Storage Management Platform - DGX Cloud",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "description": "<p><span>We are looking for a </span>Senior Software Engineer<span> to become part of our storage management plane team. The management plane is a web-based application crafted to provide our storage customers the capabilities to handle and supervise our distributed storage infrastructure. Our team is continually dedicated to acquiring and implementing ground breaking technologies to overcome obstacles and innovate solutions for improving our ability to handle large clusters of machines efficien",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-storage-management-platform-dgx-cloud-nvidia-1139306",
+      "salary": "",
+      "tags": [
+        "programming"
+      ],
+      "source": "RemoteOK",
+      "posted_at": "2026-12-20T04:00:08+00:00",
+      "fetched_at": "2026-12-21T13:42:09.695861",
+      "match_score": 27.87,
+      "score_breakdown": {
+        "semantic_similarity": 0.419,
+        "semantic_score": 27.87,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-21T13:42:30.494162"
     },
     {
       "id": "remoteok_1139236",
@@ -160,7 +298,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-18T13:40:09+00:00",
-      "fetched_at": "2026-12-21T00:50:32.153648",
+      "fetched_at": "2026-12-21T13:42:09.695890",
       "match_score": 26.57,
       "score_breakdown": {
         "semantic_similarity": 0.3695,
@@ -168,30 +306,99 @@
         "location_match": 0,
         "priority_keywords": 5
       },
-      "scored_at": "2026-12-21T00:50:55.233263"
+      "scored_at": "2026-12-21T13:42:30.494233"
     },
     {
-      "id": "arbeitnow_backend-developer-java-spring-boot-aws-internal-munich-hybrid-218480",
-      "title": "Backend Developer (Java/Spring Boot, AWS) \u2013 Internal (m/f/d) | Munich | Hybrid",
-      "company": "Netlight",
-      "location": "Munich",
-      "description": "<div><strong>YOUR ROLE</strong></div>\n<div>You want to help us modernize and create the services our colleagues rely on and you like to see immediate impact across Netlight\u2019s operations?</div>\n<div>&nbsp;</div>\n<div>Join our international Tech organization and help build the internal products thousands of colleagues work with every day. In a small, agile team of 5 developers, you will:</div>\n<div>Design, build, and maintain the internal services that underpins Netlight\u2019s operations</div>\n<div>De",
-      "url": "https://www.arbeitnow.com/jobs/companies/netlight/backend-developer-java-spring-boot-aws-internal-munich-hybrid-218480",
+      "id": "arbeitnow_senior-frontend-engineer-react-berlin-276551",
+      "title": "Senior Frontend Engineer - React",
+      "company": "Researchgate",
+      "location": "Berlin",
+      "description": "<div>\n<p>ResearchGate is the professional network for scientists and researchers. From climate change and emerging diseases to food security and the responsible development of AI, the challenges facing our world are complex. Still, we\u2019re optimistic about the power of millions of scientists working together to tackle them. We provide scientists with the help and support they need by connecting them to the world\u2019s most active scientific community.</p>\n<p>We've built a platform that gives the world",
+      "url": "https://www.arbeitnow.com/jobs/companies/researchgate/senior-frontend-engineer-react-berlin-276551",
       "remote": false,
       "tags": [
-        "Munich"
+        "Engineering"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1797800864,
-      "fetched_at": "2026-12-21T00:50:42.797544",
-      "match_score": 20.86,
+      "posted_at": 1797823625,
+      "fetched_at": "2026-12-21T13:42:16.841819",
+      "match_score": 25.99,
       "score_breakdown": {
-        "semantic_similarity": 0.3639,
-        "semantic_score": 20.86,
+        "semantic_similarity": 0.3649,
+        "semantic_score": 20.99,
+        "location_match": 0,
+        "priority_keywords": 5
+      },
+      "scored_at": "2026-12-21T13:42:30.494374"
+    },
+    {
+      "id": "arbeitnow_python-backend-engineer-amsterdam-166235",
+      "title": "Python Backend Engineer",
+      "company": "Teampicnic",
+      "location": "Amsterdam",
+      "description": "&lt;h2&gt;&lt;strong&gt;In a nutshell&amp;nbsp;&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;As a Python engineer in our Master Data team, you\u2019ll help move core product data from a SaaS tool to our in-house Python platform. We own the product data that much of Picnic runs on: we integrate supplier catalogues, enrich and validate information, and prepare it for customers browsing the app and warehouse teams planning tote layouts. Hundreds of colleagues across countries use the platform to manage large data",
+      "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/python-backend-engineer-amsterdam-166235",
+      "remote": false,
+      "tags": [
+        "Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797738936,
+      "fetched_at": "2026-12-21T13:42:16.846045",
+      "match_score": 24.62,
+      "score_breakdown": {
+        "semantic_similarity": 0.3541,
+        "semantic_score": 19.62,
+        "location_match": 0,
+        "priority_keywords": 5
+      },
+      "scored_at": "2026-12-21T13:42:30.495248"
+    },
+    {
+      "id": "arbeitnow_senior-ai-engineer-ai-enablement-paris-174170",
+      "title": "Senior AI Engineer (AI Enablement)",
+      "company": "Kpler",
+      "location": "Paris",
+      "description": "<div><span style=\"font-size: 16px;\">At Kpler, we are dedicated to helping our clients navigate complex markets with ease. By simplifying global trade information and providing valuable insights, we empower organisations to make informed decisions in commodities, energy, and maritime sectors. </span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size: 16px;\">Since our founding in 2014, we have focused on delivering top-tier intelligence through user-friendly platforms. Our team of over 850 exper",
+      "url": "https://www.arbeitnow.fr/jobs/companies/kpler/senior-ai-engineer-ai-enablement-paris-174170",
+      "remote": false,
+      "tags": [
+        "Engineering Cloud Platform"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797823628,
+      "fetched_at": "2026-12-21T13:42:16.844117",
+      "match_score": 24.06,
+      "score_breakdown": {
+        "semantic_similarity": 0.389,
+        "semantic_score": 24.06,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-21T00:50:55.234552"
+      "scored_at": "2026-12-21T13:42:30.494591"
+    },
+    {
+      "id": "arbeitnow_software-engineer-orchestration-zurich-444126",
+      "title": "Software Engineer - Orchestration",
+      "company": "DeepJudge",
+      "location": "Zurich HQ",
+      "description": "<p style=\"min-height:1.5em\"><strong>About us: </strong></p><p style=\"min-height:1.5em\">Founded by former Google search engineers with PhDs in AI from ETH Zurich, DeepJudge helps legal teams unlock and apply the knowledge inside their organizations through world-class enterprise search and AI infrastructure \u2013 enabling them to automate workflows, build knowledge-powered applications, and turn institutional knowledge into a lasting advantage.</p><p style=\"min-height:1.5em\">Every organization can li",
+      "url": "https://www.arbeitnow.ch/jobs/companies/deepjudge/software-engineer-orchestration-zurich-444126",
+      "remote": false,
+      "tags": [
+        "Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797694815,
+      "fetched_at": "2026-12-21T13:42:16.845242",
+      "match_score": 23.85,
+      "score_breakdown": {
+        "semantic_similarity": 0.3874,
+        "semantic_score": 23.85,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-21T13:42:30.495051"
     },
     {
       "id": "remoteok_1139093",
@@ -206,7 +413,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-17T09:00:08+00:00",
-      "fetched_at": "2026-12-21T00:50:32.153663",
+      "fetched_at": "2026-12-21T13:42:09.695902",
       "match_score": 20.61,
       "score_breakdown": {
         "semantic_similarity": 0.3227,
@@ -214,7 +421,191 @@
         "location_match": 0,
         "priority_keywords": 5
       },
-      "scored_at": "2026-12-21T00:50:55.233323"
+      "scored_at": "2026-12-21T13:42:30.494285"
+    },
+    {
+      "id": "arbeitnow_internship-software-engineer-back-fullstack-paris-265598",
+      "title": "Internship - Software Engineer (Back, Fullstack)",
+      "company": "Pigment",
+      "location": "Paris",
+      "description": "<div><strong style=\"font-size: 16px;\">Join Pigment: Transforming Business Planning and Performance with AI &nbsp;</strong></div>\n<div>&nbsp;</div>\n<div>Pigment is the AI-powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive platform, with AI agents that work alongside every team, from Finance to HR, to build, adapt, and align strategic plans in real time.<br><br>Founded in 2019, Pigment is one of the fas",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pigment/internship-software-engineer-back-fullstack-paris-265598",
+      "remote": false,
+      "tags": [
+        "Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797823629,
+      "fetched_at": "2026-12-21T13:42:16.844031",
+      "match_score": 20.44,
+      "score_breakdown": {
+        "semantic_similarity": 0.3606,
+        "semantic_score": 20.44,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-21T13:42:30.494572"
+    },
+    {
+      "id": "arbeitnow_fullstack-software-developer-java-angular-nuremberg-334312",
+      "title": "Fullstack Software Developer (m/w/d) \u2013 Java, Angular",
+      "company": "isento GmbH",
+      "location": "Nuremberg",
+      "description": "<h2>Deine Rolle</h2><p>Du m\u00f6chtest Software ganzheitlich entwickeln und das Zusammenspiel aus modernem Frontend und stabiler Backend-Architektur aktiv pr\u00e4gen? Dann bist Du bei isento genau richtig.</p><p>Als Fullstack Developer verbindest Du interaktive Benutzeroberfl\u00e4chen in Angular und TypeScript mit performanten Services in Java und Spring Boot. Dabei geht es um moderne Cloudanwendungen, durchdachte APIs und datengetriebene Architekturen, die wir im Team konzipieren, automatisiert testen und ",
+      "url": "https://www.arbeitnow.com/jobs/companies/isento-gmbh/fullstack-software-developer-java-angular-nuremberg-334312",
+      "remote": false,
+      "tags": [
+        "Software Development"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797841861,
+      "fetched_at": "2026-12-21T13:42:17.958400",
+      "match_score": 20.0,
+      "score_breakdown": {
+        "semantic_similarity": 0.3571,
+        "semantic_score": 20.0,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-21T13:42:30.495380"
+    },
+    {
+      "id": "arbeitnow_software-engineer-physical-reasoning-zurich-245519",
+      "title": "Software Engineer - Physical Reasoning",
+      "company": "Flink",
+      "location": "Z\u00fcrich",
+      "description": "<p style=\"min-height:1.5em\"><strong>Software Engineer - Physical Reasoning</strong></p><p style=\"min-height:1.5em\">Z\u00fcrich \u00b7 Full time \u00b7 On-site \u00b7 Physical Reasoning</p><p style=\"min-height:1.5em\">Flink Robotics grew out of ETH Zurich\u2019s Computational Robotics Lab. We build autonomous robots that sort parcels, stack boxes and unload goods in real logistics operations.</p><p style=\"min-height:1.5em\">We\u2019re looking for computer scientists who can reason about what a robot sees, where it is and how it",
+      "url": "https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-physical-reasoning-zurich-245519",
+      "remote": false,
+      "tags": [
+        "Physical Reasoning"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797792014,
+      "fetched_at": "2026-12-21T13:42:16.845171",
+      "match_score": 19.8,
+      "score_breakdown": {
+        "semantic_similarity": 0.3556,
+        "semantic_score": 19.8,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-21T13:42:30.495002"
+    },
+    {
+      "id": "arbeitnow_senior-software-developer-schwerpunkt-angular-nuremberg-244481",
+      "title": "Senior Software Developer (m/w/d) - Schwerpunkt Angular",
+      "company": "isento GmbH",
+      "location": "Nuremberg",
+      "description": "<h2>Deine Rolle</h2><p>Komplexe fachliche Anforderungen verlangen durchdachte Konzepte und solide Frontend-Architekturen. Als (Senior) Software Developer mit Schwerpunkt Angular bringst Du Deine Praxiserfahrung ein, um Kunden fachlich wie technisch auf Augenh\u00f6he zu beraten und Anforderungen in performante, barrierefreie Webanwendungen mit \u00fcberzeugender User Experience zu \u00fcbersetzen.</p><p>Dein Zuhause ist das Frontend mit Angular und TypeScript. Idealerweise bringst Du bereits Erfahrung im Fulls",
+      "url": "https://www.arbeitnow.com/jobs/companies/isento-gmbh/senior-software-developer-schwerpunkt-angular-nuremberg-244481",
+      "remote": false,
+      "tags": [
+        "Software Development"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797841861,
+      "fetched_at": "2026-12-21T13:42:17.958404",
+      "match_score": 19.24,
+      "score_breakdown": {
+        "semantic_similarity": 0.3512,
+        "semantic_score": 19.24,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-21T13:42:30.495430"
+    },
+    {
+      "id": "arbeitnow_software-engineer-knowledge-engine-query-zurich-423001",
+      "title": "Software Engineer, Knowledge Engine \u2013 Query",
+      "company": "Exa",
+      "location": "Zurich",
+      "description": "<p style=\"min-height:1.5em\"><strong>About Exa</strong></p><p style=\"min-height:1.5em\">Exa is going beyond the web to organize all of the world\u2019s information.</p><p style=\"min-height:1.5em\">We built our own search index and retrieval models from scratch. Today, more than 1,000,000 developers and 8,000 customers build on Exa, including Cursor and Cognition. In October 2026, we crossed $100 million in annualized revenue and 2 billion searches per month.</p><p style=\"min-height:1.5em\">We raised a $5",
+      "url": "https://www.arbeitnow.ch/jobs/companies/exa/software-engineer-knowledge-engine-query-zurich-423001",
+      "remote": false,
+      "tags": [
+        "Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797684014,
+      "fetched_at": "2026-12-21T13:42:16.845329",
+      "match_score": 18.92,
+      "score_breakdown": {
+        "semantic_similarity": 0.3486,
+        "semantic_score": 18.92,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-21T13:42:30.495092"
+    },
+    {
+      "id": "arbeitnow_senior-software-engineer-london-284414",
+      "title": "Senior Software Engineer",
+      "company": "Axon",
+      "location": "London",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h4&gt;&lt;strong&gt;Join Axon and be a Force for Good.&lt;/strong&gt;&lt;/h4&gt;\n&lt;p&gt;At Axon, we\u2019re on a mission to Protect Life. We\u2019re explorers, pursuing society\u2019s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out diverse perspectives from our customers, communities and each other.&lt;br&gt;&lt;br&gt;Life at Axon is",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/axon/senior-software-engineer-london-284414",
+      "remote": false,
+      "tags": [
+        "Axon EVG_R&D"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797825316,
+      "fetched_at": "2026-12-21T13:42:16.842788",
+      "match_score": 18.83,
+      "score_breakdown": {
+        "semantic_similarity": 0.3479,
+        "semantic_score": 18.83,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-21T13:42:30.494429"
+    },
+    {
+      "id": "arbeitnow_software-developer-fokus-secure-software-development-nuremberg-196731",
+      "title": "Software Developer - Fokus Secure Software Development (m/w/d)",
+      "company": "isento GmbH",
+      "location": "Nuremberg",
+      "description": "<p><strong>Deine Rolle</strong></p>\n<p>Sicherheit ist f\u00fcr uns bei isento ein fester Bestandteil exzellenter Software-Architektur: Wir entwickeln gesch\u00e4ftskritische Web- und Cloudanwendungen, die im Alltag zuverl\u00e4ssig funktionieren und von Grund auf gesch\u00fctzt sind.</p>\n<p>Als Software Developer mit Fokus Secure Software Development entwickelst Du in unseren Projekten aktiv mit Java, Spring Boot, Python oder Angular. Gleichzeitig \u00fcbernimmst Du eine tragende Rolle f\u00fcr den internen Wissensaufbau: Du",
+      "url": "https://www.arbeitnow.com/jobs/companies/isento-gmbh/software-developer-fokus-secure-software-development-nuremberg-196731",
+      "remote": false,
+      "tags": [
+        "Software Development"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797841862,
+      "fetched_at": "2026-12-21T13:42:17.958387",
+      "match_score": 18.54,
+      "score_breakdown": {
+        "semantic_similarity": 0.3064,
+        "semantic_score": 13.54,
+        "location_match": 0,
+        "priority_keywords": 5
+      },
+      "scored_at": "2026-12-21T13:42:30.495355"
+    },
+    {
+      "id": "arbeitnow_solutions-engineer-intern-paris-304655",
+      "title": "Solutions Engineer intern",
+      "company": "Bigblue",
+      "location": "Paris",
+      "description": "<div>\ud83d\udccd Paris | 6-month Internship (starting in January or March) | Fluent \ud83c\uddeb\ud83c\uddf7 &amp; \ud83c\uddec\ud83c\udde7</div>\n<div>&nbsp;</div>\n<div>E-commerce is booming \u2014 but independent brands still struggle to match the seamless logistics of giants like Amazon. At <strong>Bigblue</strong>, we're on a mission to change that.</div>\n<div>We help brands by democratizing best-in-class operations: scaling faster while delivering a five-star customer experience.</div>\n<div>Since 2018, we've built a tech-driven logistics platform po",
+      "url": "https://www.arbeitnow.fr/jobs/companies/bigblue/solutions-engineer-intern-paris-304655",
+      "remote": false,
+      "tags": [
+        "Product"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797823627,
+      "fetched_at": "2026-12-21T13:42:16.844440",
+      "match_score": 18.26,
+      "score_breakdown": {
+        "semantic_similarity": 0.3434,
+        "semantic_score": 18.26,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-21T13:42:30.494781"
     },
     {
       "id": "arbeitnow_devops-engineer-london-464191",
@@ -229,7 +620,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1797800868,
-      "fetched_at": "2026-12-21T00:50:39.198909",
+      "fetched_at": "2026-12-21T13:42:16.843228",
       "match_score": 17.54,
       "score_breakdown": {
         "semantic_similarity": 0.3378,
@@ -237,30 +628,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-21T00:50:55.233501"
-    },
-    {
-      "id": "arbeitnow_software-engineer-ii-kibana-platform-security-439503",
-      "title": "Software Engineer II - Kibana Platform Security",
-      "company": "Elastic",
-      "location": "",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing a",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/elastic/software-engineer-ii-kibana-platform-security-439503",
-      "remote": false,
-      "tags": [
-        "Platform - Application Experience"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797782149,
-      "fetched_at": "2026-12-21T00:50:39.200027",
-      "match_score": 17.37,
-      "score_breakdown": {
-        "semantic_similarity": 0.2186,
-        "semantic_score": 2.37,
-        "location_match": 15,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.233601"
+      "scored_at": "2026-12-21T13:42:30.494513"
     },
     {
       "id": "arbeitnow_lead-software-engineer-ydb-team-amsterdam-488826",
@@ -275,7 +643,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1797728125,
-      "fetched_at": "2026-12-21T00:50:40.345278",
+      "fetched_at": "2026-12-21T13:42:16.846077",
       "match_score": 17.34,
       "score_breakdown": {
         "semantic_similarity": 0.3363,
@@ -283,33 +651,30 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-21T00:50:55.234497"
+      "scored_at": "2026-12-21T13:42:30.495304"
     },
     {
-      "id": "arbeitnow_software-engineer-intern-summer-2027-berlin-147138",
-      "title": "Software Engineer, Intern, Summer 2027",
-      "company": "Superhuman",
-      "location": "Hub - Berlin",
-      "description": "<p style=\"min-height:1.5em\"><em>Superhuman offers a dynamic hybrid working model for this role. This flexible approach gives team members the best of both worlds: plenty of focus time along with in-person collaboration that helps foster trust, innovation, and a strong team culture.</em></p><p style=\"min-height:1.5em\"></p><h2>About Superhuman</h2><p style=\"min-height:1.5em\">Superhuman is an AI productivity suite that makes AI work for everyone. Over 40 million people rely on it daily to get work ",
-      "url": "https://www.arbeitnow.com/jobs/companies/superhuman/software-engineer-intern-summer-2027-berlin-147138",
+      "id": "arbeitnow_developpeur-full-stack-practice-software-engineering-paris-70062",
+      "title": "D\u00e9veloppeur Full Stack |  Practice Software Engineering",
+      "company": "MARGO",
+      "location": "Paris",
+      "description": "<div><span style=\"font-size: 18px;\">Qui sommes nous ?</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size: 11pt;\">Chez MARGO, nos consultants travaillent sur ce qui compte vraiment : des projets complexes qui allient challenge intellectuel et impact business r\u00e9el. C\u2019est pourquoi nous accompagnons les plus grands acteurs de la finance, de l\u2019industrie et de la tech dans la conception et le d\u00e9veloppement de solutions logicielles \u00e0 haute performance : architectures distribu\u00e9es, plateformes cl",
+      "url": "https://www.arbeitnow.fr/jobs/companies/margo/developpeur-full-stack-practice-software-engineering-paris-70062",
       "remote": false,
       "tags": [
-        "Engineering",
-        "Product",
-        "Design",
-        "and Marketing"
+        "Software Engineering"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1797748811,
-      "fetched_at": "2026-12-21T00:50:39.198371",
-      "match_score": 17.27,
+      "posted_at": 1797823628,
+      "fetched_at": "2026-12-21T13:42:16.844311",
+      "match_score": 17.06,
       "score_breakdown": {
-        "semantic_similarity": 0.3357,
-        "semantic_score": 17.27,
+        "semantic_similarity": 0.2947,
+        "semantic_score": 12.06,
         "location_match": 0,
-        "priority_keywords": 0
+        "priority_keywords": 5
       },
-      "scored_at": "2026-12-21T00:50:55.233419"
+      "scored_at": "2026-12-21T13:42:30.494724"
     },
     {
       "id": "remoteok_1139276",
@@ -324,7 +689,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-19T10:00:07+00:00",
-      "fetched_at": "2026-12-21T00:50:32.153627",
+      "fetched_at": "2026-12-21T13:42:09.695881",
       "match_score": 16.73,
       "score_breakdown": {
         "semantic_similarity": 0.3314,
@@ -332,7 +697,30 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-21T00:50:55.233221"
+      "scored_at": "2026-12-21T13:42:30.494203"
+    },
+    {
+      "id": "arbeitnow_machine-learning-engineer-practice-ia-paris-369071",
+      "title": "Machine Learning Engineer | Practice IA",
+      "company": "MARGO",
+      "location": "Paris",
+      "description": "<div><span style=\"font-size: 16px;\"><strong>Qui sommes nous ?</strong></span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size: 16px;\">Chez MARGO, nos consultants travaillent sur ce qui compte vraiment : des projets complexes qui allient challenge intellectuel et impact business r\u00e9el.</span></div>\n<div><span style=\"font-size: 16px;\">C\u2019est pourquoi nous accompagnons les plus grands acteurs de la finance, de l\u2019industrie et de la tech sur leurs projets les plus strat\u00e9giques en Data Science, Mach",
+      "url": "https://www.arbeitnow.fr/jobs/companies/margo/machine-learning-engineer-practice-ia-paris-369071",
+      "remote": false,
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797823628,
+      "fetched_at": "2026-12-21T13:42:16.844252",
+      "match_score": 15.35,
+      "score_breakdown": {
+        "semantic_similarity": 0.3206,
+        "semantic_score": 15.35,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-21T13:42:30.494654"
     },
     {
       "id": "arbeitnow_lead-research-engineer-infrastructure-london-239845",
@@ -347,7 +735,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1797802814,
-      "fetched_at": "2026-12-21T00:50:39.198793",
+      "fetched_at": "2026-12-21T13:42:16.843142",
       "match_score": 14.87,
       "score_breakdown": {
         "semantic_similarity": 0.3169,
@@ -355,30 +743,168 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-21T00:50:55.233455"
+      "scored_at": "2026-12-21T13:42:30.494475"
     },
     {
-      "id": "arbeitnow_co-founder-cto-ai-ml-startup-berlin-189973",
-      "title": "Co-Founder & CTO | AI & ML Startup",
-      "company": "Founders Factory",
-      "location": "Berlin",
-      "description": "<h2><strong>About us</strong></h2><p style=\"min-height:1.5em\">Expertise is the bottleneck in technical field service. We are building the AI that makes it scale \u2013 and learns from every visit, from every job.</p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Stealth-mode AI venture building a copilot that guides technicians at every job like an experienced master craftsman \u2013 before, during and after every job</p></li><li><p style=\"min-height:1.5em\">Built in the field, not behind clo",
-      "url": "https://www.arbeitnow.com/jobs/companies/founders-factory/co-founder-cto-ai-ml-startup-berlin-189973",
+      "id": "arbeitnow_senior-software-developer-fullstack-java-angular-nuremberg-402231",
+      "title": "Senior Software Developer \u2013 Fullstack Java & Angular (m/w/d)",
+      "company": "isento GmbH",
+      "location": "Nuremberg",
+      "description": "<h2><strong>Deine Rolle</strong></h2><p>Als Senior Software Developer bist Du bei isento ein erfahrenes und verl\u00e4ssliches Teammitglied in unseren Projekten. Du bist Vollblutentwickler und begleitest den gesamten Entwicklungsprozess: von der ersten Idee \u00fcber die Umsetzung und das Testen bis hin zum Deployment und Monitoring.</p><p>Bei uns gibt es keine starren Hierarchien oder einsame Entscheidungen im Elfenbeinturm: Wir entscheiden technische Fragestellungen gemeinsam im Team. Wir suchen jemande",
+      "url": "https://www.arbeitnow.com/jobs/companies/isento-gmbh/senior-software-developer-fullstack-java-angular-nuremberg-402231",
       "remote": false,
       "tags": [
-        "Berlin Studio"
+        "Software Development"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1797759614,
-      "fetched_at": "2026-12-21T00:50:39.197926",
-      "match_score": 8.67,
+      "posted_at": 1797841861,
+      "fetched_at": "2026-12-21T13:42:17.958402",
+      "match_score": 14.76,
       "score_breakdown": {
-        "semantic_similarity": 0.2681,
-        "semantic_score": 8.67,
+        "semantic_similarity": 0.316,
+        "semantic_score": 14.76,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-21T00:50:55.233395"
+      "scored_at": "2026-12-21T13:42:30.495406"
+    },
+    {
+      "id": "arbeitnow_front-end-developer-rotterdam-183036",
+      "title": "Front-end Developer",
+      "company": "Mendix",
+      "location": "Rotterdam",
+      "description": "<div>\n<div>\n<p><strong>About Us</strong></p>\n<p>Mendix part of the Siemens Intelligence Center X (ICX) portfolio is the leading agentic application development platform.&nbsp;</p>\n<p>One platform to build the workflows, agents and applications your hybrid workforce runs on. Modernize what you already run, build what\u2019s next and put AI to work inside governed processes.</p>\n<p>We are a leading global software company dedicated to the world of computer aided design, 3D modeling and simulation\u2014 help",
+      "url": "https://www.arbeitnow.nl/jobs/companies/mendix/front-end-developer-rotterdam-183036",
+      "remote": false,
+      "tags": [
+        "R&D"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797823631,
+      "fetched_at": "2026-12-21T13:42:16.845769",
+      "match_score": 13.56,
+      "score_breakdown": {
+        "semantic_similarity": 0.3066,
+        "semantic_score": 13.56,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-21T13:42:30.495140"
+    },
+    {
+      "id": "arbeitnow_senior-ai-engineer-amsterdam-471625",
+      "title": "Senior AI Engineer",
+      "company": "Tebi",
+      "location": "Amsterdam",
+      "description": "<h2><strong>About Us:</strong></h2><p style=\"min-height:1.5em\">Tebi is building a modern connected hospitality operating system that helps entrepreneurs run their business more intelligently and smoothly. In one seamless platform, Tebi embeds sales, reservations, kitchen, inventory, and payments (as well as all the data that powers it) helping to automate work, streamline operations, and give hospitality owners the clarity and time they need to focus on what matters the most: creating great gues",
+      "url": "https://www.arbeitnow.nl/jobs/companies/tebi/senior-ai-engineer-amsterdam-471625",
+      "remote": false,
+      "tags": [
+        "Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797813613,
+      "fetched_at": "2026-12-21T13:42:16.845848",
+      "match_score": 13.24,
+      "score_breakdown": {
+        "semantic_similarity": 0.304,
+        "semantic_score": 13.24,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-21T13:42:30.495162"
+    },
+    {
+      "id": "arbeitnow_tech-lead-java-senior-practice-software-engineering-paris-304911",
+      "title": "Tech Lead Java Senior | Practice Software Engineering",
+      "company": "MARGO",
+      "location": "Paris",
+      "description": "<p>&nbsp;</p>\n<h1>Qui sommes nous ?</h1>\n<p>Chez MARGO, nos consultants travaillent sur ce qui compte vraiment : des projets complexes qui allient challenge intellectuel et impact business r\u00e9el.<br>C\u2019est pourquoi nous accompagnons les plus grands acteurs de la finance, de l\u2019industrie et de la tech dans la conception et le d\u00e9veloppement de solutions logicielles \u00e0 haute performance : architectures distribu\u00e9es, plateformes cloud, syst\u00e8mes temps r\u00e9el et applications critiques \u00e0 grande \u00e9chelle.</p>\n<",
+      "url": "https://www.arbeitnow.fr/jobs/companies/margo/tech-lead-java-senior-practice-software-engineering-paris-304911",
+      "remote": false,
+      "tags": [
+        "Software Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797823628,
+      "fetched_at": "2026-12-21T13:42:16.844120",
+      "match_score": 13.21,
+      "score_breakdown": {
+        "semantic_similarity": 0.3038,
+        "semantic_score": 13.21,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-21T13:42:30.494630"
+    },
+    {
+      "id": "arbeitnow_senior-systems-software-engineer-gpu-compute-amsterdam-246192",
+      "title": "Senior Systems Software Engineer, GPU Compute",
+      "company": "Nebius",
+      "location": "Amsterdam",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Nebius:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.&lt;/p&gt;\n&lt;p&gt;Built by engineers, for engineers. From large-scale GPU ",
+      "url": "https://www.arbeitnow.nl/jobs/companies/nebius/senior-systems-software-engineer-gpu-compute-amsterdam-246192",
+      "remote": false,
+      "tags": [
+        "System Engineers"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797728125,
+      "fetched_at": "2026-12-21T13:42:16.846053",
+      "match_score": 11.02,
+      "score_breakdown": {
+        "semantic_similarity": 0.2866,
+        "semantic_score": 11.02,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-21T13:42:30.495268"
+    },
+    {
+      "id": "arbeitnow_software-engineer-net-c-memmingen-59906",
+      "title": "Software Engineer (m/w/x) .NET / C#",
+      "company": "K-tronik GmbH",
+      "location": "Memmingen",
+      "description": "<h2>Projektbeschreibung:</h2><p>Technologie begeistert Sie? Uns auch!\nZur Verst\u00e4rkung unseres Expertenteams bei unserem Kunden aus der Messtechnik suchen wir einen Software Engineer (m/w/x) .NET / C# in Festanstellung bei K-tronik.\nWir freuen uns darauf, Sie pers\u00f6nlich kennenzulernen \u2013 und gemeinsam mit Leidenschaft und Teamgeist an spannenden Projekten und zukunftsweisenden Technologien zu arbeiten.</p><br><h2>Aufgaben:</h2><ul><li>Observability & Performance: Konzeption und Implementierung ein",
+      "url": "https://www.arbeitnow.com/jobs/companies/k-tronik-gmbh/software-engineer-net-c-memmingen-59906",
+      "remote": false,
+      "tags": [
+        "Software Development"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797849037,
+      "fetched_at": "2026-12-21T13:42:16.840271",
+      "match_score": 10.57,
+      "score_breakdown": {
+        "semantic_similarity": 0.2831,
+        "semantic_score": 10.57,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-21T13:42:30.494340"
+    },
+    {
+      "id": "arbeitnow_senior-system-engineer-storage-virtualization-team-amsterdam-402469",
+      "title": "Senior System Engineer (Storage Virtualization Team)",
+      "company": "Nebius",
+      "location": "Amsterdam",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Nebius:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.&lt;/p&gt;\n&lt;p&gt;Built by engineers, for engineers. From large-scale GPU ",
+      "url": "https://www.arbeitnow.nl/jobs/companies/nebius/senior-system-engineer-storage-virtualization-team-amsterdam-402469",
+      "remote": false,
+      "tags": [
+        "System Engineers"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797728125,
+      "fetched_at": "2026-12-21T13:42:16.846075",
+      "match_score": 9.03,
+      "score_breakdown": {
+        "semantic_similarity": 0.271,
+        "semantic_score": 9.03,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-21T13:42:30.495286"
     },
     {
       "id": "arbeitnow_senior-site-reliability-engineer-london-347630",
@@ -393,7 +919,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1797800868,
-      "fetched_at": "2026-12-21T00:50:39.198879",
+      "fetched_at": "2026-12-21T13:42:16.843208",
       "match_score": 8.67,
       "score_breakdown": {
         "semantic_similarity": 0.2681,
@@ -401,260 +927,168 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-21T00:50:55.233480"
+      "scored_at": "2026-12-21T13:42:30.494495"
     },
     {
-      "id": "arbeitnow_software-engineer-fullstack-stage-de-fin-detudes-paris-theodo-203668",
-      "title": "Software Engineer Fullstack - Stage de fin d'\u00e9tudes Paris - Theodo",
-      "company": "Theodo",
+      "id": "arbeitnow_senior-software-engineer-tech-lead-real-time-3d-ui-zurich-32909",
+      "title": "Senior Software Engineer / Tech Lead (Real-time 3D UI)",
+      "company": "Gravis Robotics",
+      "location": "Zurich",
+      "description": "<div>\n<p>Gravis Robotics is a high-growth Series A start-up backed by SoftBank, bringing Physical AI to the construction industry, turning heavy construction machines into autonomous robots.&nbsp;</p>\n<p>Gravis began as an ETH Zurich spin-out, and our unique combination of learning-based automation and augmented remote control lets one operator safely conduct a fleet of earthmoving machines in a gamified environment.&nbsp;</p>\n<p>Backed by deep robotics research and now deployed across multiple ",
+      "url": "https://www.arbeitnow.ch/jobs/companies/gravis-robotics/senior-software-engineer-tech-lead-real-time-3d-ui-zurich-32909",
+      "remote": false,
+      "tags": [
+        "Interface"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797800869,
+      "fetched_at": "2026-12-21T13:42:16.845123",
+      "match_score": 7.96,
+      "score_breakdown": {
+        "semantic_similarity": 0.2625,
+        "semantic_score": 7.96,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-21T13:42:30.494977"
+    },
+    {
+      "id": "arbeitnow_senior-software-engineer-paris-293869",
+      "title": "Senior Software Engineer",
+      "company": "Bigblue",
       "location": "Paris",
-      "description": "<div><strong><span style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</span></strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span styl",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-stage-de-fin-detudes-paris-theodo-203668",
+      "description": "<div>\ud83d\udccd Paris | Full-time | Fluent \ud83c\uddeb\ud83c\uddf7 &amp; \ud83c\uddec\ud83c\udde7</div>\n<div>&nbsp;</div>\n<div>\n<p>At Bigblue, we're building the logistics backbone for the next generation of commerce.</p>\n<p>Modern brands sell everywhere: through their own online stores, marketplaces, retail, social commerce, and more. Across every channel, customers expect the same fast, reliable, and transparent experience after they buy. What used to be Amazon's exclusive advantage is now becoming the standard for every ambitious brand. We're ",
+      "url": "https://www.arbeitnow.fr/jobs/companies/bigblue/senior-software-engineer-paris-293869",
+      "remote": false,
+      "tags": [
+        "Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797823627,
+      "fetched_at": "2026-12-21T13:42:16.844444",
+      "match_score": 6.96,
+      "score_breakdown": {
+        "semantic_similarity": 0.2547,
+        "semantic_score": 6.96,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-21T13:42:30.494839"
+    },
+    {
+      "id": "arbeitnow_software-engineer-intern-paris-420568",
+      "title": "Software Engineer Intern",
+      "company": "Bigblue",
+      "location": "Paris",
+      "description": "<div>\ud83d\udccdParis | CDI | Fran\u00e7ais \ud83c\uddeb\ud83c\uddf7 &amp; Anglais \ud83c\uddec\ud83c\udde7 courants requis</div>\n<div>Le e-commerce explose \u2014 mais les marques ind\u00e9pendantes gal\u00e8rent encore \u00e0 offrir une logistique aussi fluide que celle d\u2019Amazon. Chez Bigblue, on veut changer \u00e7a.</div>\n<div>Notre mission : aider les marques \u00e0 scaler plus vite tout en offrant une exp\u00e9rience client cinq \u00e9toiles, gr\u00e2ce \u00e0 des op\u00e9rations logistiques au top.</div>\n<div>Depuis 2018, on construit une plateforme tech qui propulse d\u00e9j\u00e0 500+ marques \u2014 de jeunes p\u00e9p",
+      "url": "https://www.arbeitnow.fr/jobs/companies/bigblue/software-engineer-intern-paris-420568",
+      "remote": false,
+      "tags": [
+        "Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797823627,
+      "fetched_at": "2026-12-21T13:42:16.844443",
+      "match_score": 6.21,
+      "score_breakdown": {
+        "semantic_similarity": 0.2488,
+        "semantic_score": 6.21,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-21T13:42:30.494811"
+    },
+    {
+      "id": "arbeitnow_staff-software-engineer-paris-la-defense-123108",
+      "title": "Staff Software Engineer",
+      "company": "DiliTrust",
+      "location": "Paris - La D\u00e9fense",
+      "description": "<div>\n<div>\n<h3><span data-contrast=\"auto\">Ready to be part of the Legal Tech revolution?</span><span data-ccp-props=\"{}\">&nbsp;</span></h3>\n</div>\n<div>\n<p><strong><span data-contrast=\"auto\">Vision:</span><span data-ccp-props=\"{}\">&nbsp;</span></strong></p>\n</div>\n<div>\n<p><span data-contrast=\"auto\">As a leading software-as-a-service (SaaS) provider,&nbsp;DiliTrust&nbsp;is a global company dedicated to offering an integrated suite of legal and governance products. Our vision is to digitize lega",
+      "url": "https://www.arbeitnow.fr/jobs/companies/dilitrust/staff-software-engineer-paris-la-defense-123108",
+      "remote": false,
+      "tags": [
+        "Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797823629,
+      "fetched_at": "2026-12-21T13:42:16.843962",
+      "match_score": 5.16,
+      "score_breakdown": {
+        "semantic_similarity": 0.2405,
+        "semantic_score": 5.16,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-21T13:42:30.494551"
+    },
+    {
+      "id": "arbeitnow_devops-practice-cloud-transformation-paris-311627",
+      "title": "DevOps | Practice Cloud Transformation",
+      "company": "MARGO",
+      "location": "Paris",
+      "description": "<div><strong style=\"font-size: 11pt;\">\u00c0 PROPOS DE MARGO</strong></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size: 11pt;\">MARGO est une soci\u00e9t\u00e9 de conseil sp\u00e9cialis\u00e9e dans la Data, l'Intelligence Artificielle et l'Ing\u00e9nierie Logicielle. R\u00e9unissant les meilleurs experts, MARGO se positionne uniquement sur des missions techniques \u00e0 haute complexit\u00e9.En 2005, lors de la cr\u00e9ation de MARGO, nous avons fait le choix d\u2019un positionnement unique afin de monter sur les projets les plus stimulants du mar",
+      "url": "https://www.arbeitnow.fr/jobs/companies/margo/devops-practice-cloud-transformation-paris-311627",
+      "remote": false,
+      "tags": [
+        "Cloud Transformation"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1797823628,
+      "fetched_at": "2026-12-21T13:42:16.844300",
+      "match_score": 4.53,
+      "score_breakdown": {
+        "semantic_similarity": 0.2356,
+        "semantic_score": 4.53,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-21T13:42:30.494678"
+    },
+    {
+      "id": "arbeitnow_architecte-technique-java-marches-financiers-systemes-critiques-practice-software-engineering-paris-26944",
+      "title": "Architecte technique Java - March\u00e9s financiers \u2013 syst\u00e8mes critiques |  Practice Software Engineering",
+      "company": "MARGO",
+      "location": "Paris",
+      "description": "<div>\n<p><strong>Qui sommes nous ?</strong></p>\n<p>Chez MARGO, nos consultants travaillent sur ce qui compte vraiment : des projets complexes qui allient challenge intellectuel et impact business r\u00e9el. C\u2019est pourquoi nous accompagnons les plus grands acteurs de la finance, de l\u2019industrie et de la tech dans la conception et le d\u00e9veloppement de solutions logicielles \u00e0 haute performance : architectures distribu\u00e9es, plateformes cloud, syst\u00e8mes temps r\u00e9el et applications critiques \u00e0 grande \u00e9chelle.</",
+      "url": "https://www.arbeitnow.fr/jobs/companies/margo/architecte-technique-java-marches-financiers-systemes-critiques-practice-software-engineering-paris-26944",
       "remote": false,
       "tags": [
         "Software Engineering"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201016",
-      "match_score": 6.11,
+      "posted_at": 1797823628,
+      "fetched_at": "2026-12-21T13:42:16.844347",
+      "match_score": 4.12,
       "score_breakdown": {
-        "semantic_similarity": 0.248,
-        "semantic_score": 6.11,
+        "semantic_similarity": 0.2324,
+        "semantic_score": 4.12,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-21T00:50:55.233871"
+      "scored_at": "2026-12-21T13:42:30.494748"
     },
     {
-      "id": "arbeitnow_software-engineer-fullstack-stage-de-fin-detudes-paris-theodo-fintech-441171",
-      "title": "Software Engineer Fullstack - Stage de fin d'\u00e9tudes Paris - Theodo FinTech",
-      "company": "Theodo",
+      "id": "arbeitnow_head-of-engineering-paris-78876",
+      "title": "Head of Engineering",
+      "company": "Bigblue",
       "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-stage-de-fin-detudes-paris-theodo-fintech-441171",
+      "description": "<div>\ud83d\udccd Paris | Full-time | Fluent \ud83c\uddeb\ud83c\uddf7 &amp; \ud83c\uddec\ud83c\udde7</div>\n<div>&nbsp;</div>\n<div>\n<p>At Bigblue, we're building the logistics backbone for the next generation of commerce.</p>\n<p>Modern brands sell everywhere: through their own online stores, marketplaces, retail, social commerce, and more. Across every channel, customers expect the same fast, reliable, and transparent experience after they buy. What used to be Amazon's exclusive advantage is now becoming the standard for every ambitious brand. We're ",
+      "url": "https://www.arbeitnow.fr/jobs/companies/bigblue/head-of-engineering-paris-78876",
       "remote": false,
       "tags": [
-        "Software Engineering"
+        "Engineering"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201014",
-      "match_score": 4.57,
-      "score_breakdown": {
-        "semantic_similarity": 0.2359,
-        "semantic_score": 4.57,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.233848"
-    },
-    {
-      "id": "arbeitnow_software-engineer-fullstack-stage-de-fin-detudes-paris-theodo-healthtech-85554",
-      "title": "Software Engineer Fullstack - Stage de fin d'\u00e9tudes Paris - Theodo HealthTech",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<p><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s<br></strong><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></p>\n<div>&nbsp;</div>\n<div><span style=\"font-size: 16px;\">Theo",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-stage-de-fin-detudes-paris-theodo-healthtech-85554",
-      "remote": false,
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201011",
-      "match_score": 4.47,
-      "score_breakdown": {
-        "semantic_similarity": 0.2351,
-        "semantic_score": 4.47,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.233825"
-    },
-    {
-      "id": "arbeitnow_software-engineer-fullstack-cdi-paris-theodo-extend-291412",
-      "title": "Software Engineer Fullstack - CDI Paris - Theodo Extend",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><span style=\"font-size: 24px;\"><strong>L'histoire du groupe et de son succ\u00e8s</strong></span></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"f",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-cdi-paris-theodo-extend-291412",
-      "remote": false,
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201035",
-      "match_score": 3.99,
-      "score_breakdown": {
-        "semantic_similarity": 0.2313,
-        "semantic_score": 3.99,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.233999"
-    },
-    {
-      "id": "arbeitnow_software-engineer-fullstack-cdi-paris-theodo-healthtech-131102",
-      "title": "Software Engineer Fullstack - CDI Paris - Theodo HealthTech",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<p><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s<br></strong><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></p>\n<div>&nbsp;</div>\n<div><span style=\"font-size: 16px;\">Theo",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-cdi-paris-theodo-healthtech-131102",
-      "remote": false,
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201030",
-      "match_score": 3.86,
-      "score_breakdown": {
-        "semantic_similarity": 0.2303,
-        "semantic_score": 3.86,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.233957"
-    },
-    {
-      "id": "arbeitnow_software-engineer-fullstack-cdi-paris-theodo-fintech-478738",
-      "title": "Software Engineer Fullstack - CDI Paris - Theodo FinTech",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-cdi-paris-theodo-fintech-478738",
-      "remote": false,
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201032",
-      "match_score": 3.85,
-      "score_breakdown": {
-        "semantic_similarity": 0.2302,
-        "semantic_score": 3.85,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.233977"
-    },
-    {
-      "id": "arbeitnow_software-engineer-fullstack-senior-cdi-paris-theodo-fintech-145692",
-      "title": "Software Engineer Fullstack Senior - CDI Paris - Theodo Fintech",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-senior-cdi-paris-theodo-fintech-145692",
-      "remote": false,
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.200997",
-      "match_score": 3.66,
-      "score_breakdown": {
-        "semantic_similarity": 0.2288,
-        "semantic_score": 3.66,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.233721"
-    },
-    {
-      "id": "arbeitnow_lead-software-engineer-cdi-paris-theodo-healthtech-452452",
-      "title": "Lead Software Engineer - CDI Paris - Theodo Healthtech",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/lead-software-engineer-cdi-paris-theodo-healthtech-452452",
-      "remote": false,
-      "tags": [
-        "Tech Lead"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201782",
-      "match_score": 1.88,
-      "score_breakdown": {
-        "semantic_similarity": 0.2148,
-        "semantic_score": 1.88,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.234458"
-    },
-    {
-      "id": "arbeitnow_software-engineer-fullstack-stage-de-fin-detudes-paris-secteur-public-theodo-govtech-152467",
-      "title": "Software Engineer Fullstack - Stage de fin d'\u00e9tudes Paris - Secteur Public - Theodo GovTech",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-stage-de-fin-detudes-paris-secteur-public-theodo-govtech-152467",
-      "remote": false,
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201027",
-      "match_score": 0.75,
-      "score_breakdown": {
-        "semantic_similarity": 0.2059,
-        "semantic_score": 0.75,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.233935"
-    },
-    {
-      "id": "arbeitnow_leantech-software-engineer-cdi-paris-theodo-71258",
-      "title": "LeanTech Software Engineer - CDI Paris - Theodo",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/leantech-software-engineer-cdi-paris-theodo-71258",
-      "remote": false,
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201721",
-      "match_score": 0.22,
-      "score_breakdown": {
-        "semantic_similarity": 0.2017,
-        "semantic_score": 0.22,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.234419"
-    },
-    {
-      "id": "arbeitnow_senior-software-engineer-aeroparker-stockport-323771",
-      "title": "Senior Software Engineer, AeroParker",
-      "company": "Metropolis",
-      "location": "Stockport",
-      "description": "&lt;h3&gt;Who we are&lt;/h3&gt;\n&lt;p&gt;The real world is the next frontier, and at Metropolis, we are creating the artificial intelligence to make it responsive. We are pioneering the Recognition Economy \u2014 a future where mundane repetition disappears and being known unlocks access, comfort, and belonging everywhere you go. From transforming parking and reservations into a seamless drive-in, drive-out experience for millions of Members to expanding our intelligence layer across retail and hospi",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/metropolis/senior-software-engineer-aeroparker-stockport-323771",
-      "remote": false,
-      "tags": [
-        "Application Development"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797782151,
-      "fetched_at": "2026-12-21T00:50:39.199633",
+      "posted_at": 1797823627,
+      "fetched_at": "2026-12-21T13:42:16.844484",
       "match_score": 0.0,
       "score_breakdown": {
-        "semantic_similarity": 0.1975,
+        "semantic_similarity": 0.1741,
         "semantic_score": 0.0,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-21T00:50:55.233573"
+      "scored_at": "2026-12-21T13:42:30.494865"
     },
     {
       "id": "arbeitnow_tech-lead-google-cloud-cdi-paris-theodo-data-ia-440230",
@@ -669,7 +1103,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.200869",
+      "fetched_at": "2026-12-21T13:42:16.844849",
       "match_score": 0.0,
       "score_breakdown": {
         "semantic_similarity": 0.1522,
@@ -677,7 +1111,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-21T00:50:55.233629"
+      "scored_at": "2026-12-21T13:42:30.494889"
     },
     {
       "id": "arbeitnow_sre-devops-stage-de-fin-detudes-paris-theodo-cloud-343199",
@@ -692,7 +1126,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.200897",
+      "fetched_at": "2026-12-21T13:42:16.844877",
       "match_score": 0.0,
       "score_breakdown": {
         "semantic_similarity": 0.1432,
@@ -700,482 +1134,45 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-21T00:50:55.233656"
+      "scored_at": "2026-12-21T13:42:30.494912"
     },
     {
-      "id": "arbeitnow_solution-architect-ai-modernisation-cdi-paris-theodo-234317",
-      "title": "Solution Architect AI-Modernisation - CDI Paris - Theodo",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/solution-architect-ai-modernisation-cdi-paris-theodo-234317",
+      "id": "arbeitnow_senior-ai-engineer-zurich-100860",
+      "title": "Senior AI Engineer",
+      "company": "Rivia",
+      "location": "Zurich",
+      "description": "<h2><strong>About Rivia</strong></h2><p style=\"min-height:1.5em\"><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"http://rivia.com/\">Rivia</a> is a technology company building a data engine that powers the future of clinical trial intelligence. Rivia was founded on the belief that new drugs can be brought to market more successfully with a fraction of today's capital.</p><p style=\"min-height:1.5em\">Biotechs are the source of most therapeutic innovation, yet clinical development is con",
+      "url": "https://www.arbeitnow.ch/jobs/companies/rivia/senior-ai-engineer-zurich-100860",
       "remote": false,
       "tags": [
-        "Software Engineering"
+        "Engineering"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.200954",
+      "posted_at": 1797684019,
+      "fetched_at": "2026-12-21T13:42:16.845272",
       "match_score": 0.0,
       "score_breakdown": {
-        "semantic_similarity": 0.1634,
+        "semantic_similarity": 0.1972,
         "semantic_score": 0.0,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-21T00:50:55.233679"
+      "scored_at": "2026-12-21T13:42:30.495070"
     },
     {
-      "id": "arbeitnow_solution-architect-cdi-paris-theodo-data-ia-330757",
-      "title": "Solution Architect - CDI Paris - Theodo Data & IA",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/solution-architect-cdi-paris-theodo-data-ia-330757",
+      "id": "arbeitnow_iam-software-engineer-waardenburg-gelderland-84401",
+      "title": "IAM Software Engineer",
+      "company": "Swissitsecuritygroup",
+      "location": "Waardenburg, Gelderland",
+      "description": "&lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt;\n&lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt;\n&lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt;\n&lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt;\n&lt;p&gt;&lt;/p&gt;\n&lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt;\n&lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt;\n&lt;p&gt;&lt;/p&gt;\n&lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt;\n&lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt;\n&lt;div class=&quot;sc-1fwbcuw-0 kmPvct&quot;&gt;\n&lt;div cl",
+      "url": "https://www.arbeitnow.nl/jobs/companies/swissitsecuritygroup/iam-software-engineer-waardenburg-gelderland-84401",
       "remote": false,
       "tags": [
-        "Other"
+        "Software Development"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.200994",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.0932,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.233699"
-    },
-    {
-      "id": "arbeitnow_software-engineer-fullstack-secteur-public-cdi-paris-theodo-govtech-302906",
-      "title": "Software Engineer Fullstack Secteur Public - CDI Paris - Theodo GovTech",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-secteur-public-cdi-paris-theodo-govtech-302906",
-      "remote": false,
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201000",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1962,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.233742"
-    },
-    {
-      "id": "arbeitnow_software-engineer-fullstack-experimente-cdi-paris-theodo-250733",
-      "title": "Software Engineer Fullstack Exp\u00e9riment\u00e9 - CDI Paris - Theodo",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-experimente-cdi-paris-theodo-250733",
-      "remote": false,
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201003",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1948,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.233762"
-    },
-    {
-      "id": "arbeitnow_software-engineer-fullstack-ai-modernisation-cdi-paris-theodo-310695",
-      "title": "Software Engineer Fullstack AI-Modernisation - CDI Paris - Theodo",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-ai-modernisation-cdi-paris-theodo-310695",
-      "remote": false,
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201005",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1977,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.233782"
-    },
-    {
-      "id": "arbeitnow_software-engineer-fullstack-stage-de-fin-detudes-paris-theodo-retail-228393",
-      "title": "Software Engineer Fullstack - Stage de fin d'\u00e9tudes Paris - Theodo Retail",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-stage-de-fin-detudes-paris-theodo-retail-228393",
-      "remote": false,
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201008",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.19,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.233804"
-    },
-    {
-      "id": "arbeitnow_software-engineer-fullstack-stage-de-fin-detudes-paris-theodo-270180",
-      "title": "Software Engineer Fullstack - Stage de fin d'\u00e9tudes Paris - Theodo",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-stage-de-fin-detudes-paris-theodo-270180",
-      "remote": false,
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201019",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1941,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.233893"
-    },
-    {
-      "id": "arbeitnow_software-engineer-fullstack-stage-de-fin-detudes-paris-theodo-118897",
-      "title": "Software Engineer Fullstack - Stage de fin d'\u00e9tudes Paris - Theodo",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-stage-de-fin-detudes-paris-theodo-118897",
-      "remote": false,
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201022",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1941,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.233914"
-    },
-    {
-      "id": "arbeitnow_software-engineer-fullstack-cdi-paris-theodo-102443",
-      "title": "Software Engineer Fullstack - CDI Paris - Theodo",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-cdi-paris-theodo-102443",
-      "remote": false,
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201037",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1976,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.234019"
-    },
-    {
-      "id": "arbeitnow_software-engineer-fullstack-cdi-paris-theodo-475774",
-      "title": "Software Engineer Fullstack - CDI Paris - Theodo",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-cdi-paris-theodo-475774",
-      "remote": false,
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201038",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1976,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.234038"
-    },
-    {
-      "id": "arbeitnow_software-engineer-fullstack-cdi-paris-retail-theodo-108850",
-      "title": "Software Engineer Fullstack - CDI Paris - Retail - Theodo",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-cdi-paris-retail-theodo-108850",
-      "remote": false,
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201041",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.187,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.234058"
-    },
-    {
-      "id": "arbeitnow_software-engineer-fullstack-cdi-paris-e-commerce-theodo-446736",
-      "title": "Software Engineer Fullstack - CDI Paris - E-commerce - Theodo",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-cdi-paris-e-commerce-theodo-446736",
-      "remote": false,
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201043",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1886,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.234078"
-    },
-    {
-      "id": "arbeitnow_site-reliability-engineer-pole-run-cdi-paris-theodo-cloud-56397",
-      "title": "Site Reliability Engineer - P\u00f4le Run - CDI Paris - Theodo Cloud",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/site-reliability-engineer-pole-run-cdi-paris-theodo-cloud-56397",
-      "remote": false,
-      "tags": [
-        "SRE"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201081",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1276,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.234099"
-    },
-    {
-      "id": "arbeitnow_senior-product-manager-cdi-paris-theodo-310757",
-      "title": "Senior Product Manager - CDI Paris - Theodo",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/senior-product-manager-cdi-paris-theodo-310757",
-      "remote": false,
-      "tags": [
-        "Product Manager"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201121",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.0922,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.234118"
-    },
-    {
-      "id": "arbeitnow_senior-key-account-manager-cdi-paris-theodo-fintech-311252",
-      "title": "Senior Key Account Manager - CDI Paris - Theodo FinTech",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/senior-key-account-manager-cdi-paris-theodo-fintech-311252",
-      "remote": false,
-      "tags": [
-        "Sales"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201162",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1317,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.234138"
-    },
-    {
-      "id": "arbeitnow_senior-key-account-manager-cdi-paris-theodo-data-ia-416006",
-      "title": "Senior Key Account Manager - CDI Paris - Theodo Data & IA",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/senior-key-account-manager-cdi-paris-theodo-data-ia-416006",
-      "remote": false,
-      "tags": [
-        "Sales"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201201",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.0855,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.234157"
-    },
-    {
-      "id": "arbeitnow_product-manager-secteur-public-cdi-paris-theodo-govtech-463224",
-      "title": "Product Manager Secteur Public - CDI Paris - Theodo GovTech",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/product-manager-secteur-public-cdi-paris-theodo-govtech-463224",
-      "remote": false,
-      "tags": [
-        "Product Management"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201249",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.0637,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.234177"
-    },
-    {
-      "id": "arbeitnow_product-manager-ai-cdi-paris-theodo-61124",
-      "title": "Product Manager AI - CDI Paris - Theodo",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/product-manager-ai-cdi-paris-theodo-61124",
-      "remote": false,
-      "tags": [
-        "Product Management"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201298",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.0608,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.234196"
-    },
-    {
-      "id": "arbeitnow_product-manager-cdi-paris-theodo-media-entertainment-243426",
-      "title": "Product Manager - CDI Paris - Theodo Media & Entertainment",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/product-manager-cdi-paris-theodo-media-entertainment-243426",
-      "remote": false,
-      "tags": [
-        "Product Management"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201347",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.0538,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.234216"
-    },
-    {
-      "id": "arbeitnow_product-manager-cdi-paris-theodo-healthcare-59586",
-      "title": "Product Manager - CDI Paris - Theodo Healthcare",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<p><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s<br></strong><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></p>\n<div>&nbsp;</div>\n<div><span style=\"font-size: 16px;\">Theo",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/product-manager-cdi-paris-theodo-healthcare-59586",
-      "remote": false,
-      "tags": [
-        "Product Management"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201403",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.0701,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.234236"
-    },
-    {
-      "id": "arbeitnow_product-manager-cdi-paris-theodo-fintech-281899",
-      "title": "Product Manager - CDI Paris - Theodo Fintech",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/product-manager-cdi-paris-theodo-fintech-281899",
-      "remote": false,
-      "tags": [
-        "Product Management"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201439",
+      "posted_at": 1797771320,
+      "fetched_at": "2026-12-21T13:42:16.845866",
       "match_score": 0.0,
       "score_breakdown": {
         "semantic_similarity": 0.1079,
@@ -1183,191 +1180,53 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-21T00:50:55.234255"
+      "scored_at": "2026-12-21T13:42:30.495179"
     },
     {
-      "id": "arbeitnow_product-manager-cdi-paris-theodo-data-ia-105591",
-      "title": "Product Manager - CDI Paris - Theodo Data & IA",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/product-manager-cdi-paris-theodo-data-ia-105591",
+      "id": "arbeitnow_senior-product-manager-sovereign-hybrid-deployments-haarlem-79481",
+      "title": "Senior Product Manager, Sovereign & Hybrid Deployments",
+      "company": "planetlabs",
+      "location": "Haarlem",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;Welcome to Planet. We believe in using space to help life on Earth.&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation delivers an unprecedented dataset of empirical information via a revolutionary cloud-based platform to authoritative figures in commercial, environmental, and humanitarian sectors. We are both a space company and dat",
+      "url": "https://www.arbeitnow.nl/jobs/companies/planetlabs/senior-product-manager-sovereign-hybrid-deployments-haarlem-79481",
       "remote": false,
       "tags": [
-        "Product Management"
+        "Imagery & Data"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201486",
+      "posted_at": 1797738940,
+      "fetched_at": "2026-12-21T13:42:16.846020",
       "match_score": 0.0,
       "score_breakdown": {
-        "semantic_similarity": 0.0664,
+        "semantic_similarity": 0.1574,
         "semantic_score": 0.0,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-21T00:50:55.234274"
+      "scored_at": "2026-12-21T13:42:30.495223"
     },
     {
-      "id": "arbeitnow_product-manager-cdi-paris-theodo-ai-modernisation-110880",
-      "title": "Product Manager - CDI Paris - Theodo AI-Modernisation",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/product-manager-cdi-paris-theodo-ai-modernisation-110880",
+      "id": "arbeitnow_senior-data-scientist-supply-amsterdam-321382",
+      "title": "Senior Data Scientist, Supply",
+      "company": "Vinteden",
+      "location": "Amsterdam",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;Brief info about Vinted&amp;nbsp;&lt;/strong&gt;&lt;/h2&gt;\n&lt;p data-renderer-start-pos=&quot;1796&quot;&gt;Our mission is to make second-hand the first choice, and we&#39;re looking for people who want to help us get there. Every day, we work together to help our members buy and sell pre-loved clothing and lifestyle items, giving each piece a second life \u2013 or even a third.&lt;br&gt;The Vinted Group is made up of three business",
+      "url": "https://www.arbeitnow.nl/jobs/companies/vinteden/senior-data-scientist-supply-amsterdam-321382",
       "remote": false,
       "tags": [
-        "Product Management"
+        "Data Science & Analytics"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201537",
+      "posted_at": 1797684916,
+      "fetched_at": "2026-12-21T13:42:16.846385",
       "match_score": 0.0,
       "score_breakdown": {
-        "semantic_similarity": 0.0524,
+        "semantic_similarity": 0.1979,
         "semantic_score": 0.0,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-21T00:50:55.234294"
-    },
-    {
-      "id": "arbeitnow_product-manager-cdi-paris-theodo-481070",
-      "title": "Product Manager - CDI Paris - Theodo",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/product-manager-cdi-paris-theodo-481070",
-      "remote": false,
-      "tags": [
-        "Product Management"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201583",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.0683,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.234313"
-    },
-    {
-      "id": "arbeitnow_principal-engineer-cdi-paris-theodo-france-371402",
-      "title": "Principal Engineer - CDI Paris - Theodo France",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/principal-engineer-cdi-paris-theodo-france-371402",
-      "remote": false,
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201621",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1841,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.234332"
-    },
-    {
-      "id": "arbeitnow_principal-ai-engineer-cdi-paris-theodo-data-ia-361895",
-      "title": "Principal AI Engineer - CDI Paris - Theodo Data & IA",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/principal-ai-engineer-cdi-paris-theodo-data-ia-361895",
-      "remote": false,
-      "tags": [
-        "Data Scientist / Data Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201655",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.148,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.234352"
-    },
-    {
-      "id": "arbeitnow_people-hrbp-senior-cdi-paris-theodo-261001",
-      "title": "People / HRBP Senior - CDI Paris - Theodo",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/people-hrbp-senior-cdi-paris-theodo-261001",
-      "remote": false,
-      "tags": [
-        "HR & People"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201685",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.0862,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.234371"
-    },
-    {
-      "id": "arbeitnow_manager-ai-advisory-cdi-paris-theodo-data-ai-326515",
-      "title": "Manager AI Advisory - CDI Paris - Theodo Data & AI",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size:",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/manager-ai-advisory-cdi-paris-theodo-data-ai-326515",
-      "remote": false,
-      "tags": [
-        "Consulting Manager"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201716",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1218,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.234399"
-    },
-    {
-      "id": "arbeitnow_lead-sre-devops-cdi-paris-theodo-cloud-441164",
-      "title": "Lead SRE / DevOps - CDI Paris - Theodo Cloud",
-      "company": "Theodo",
-      "location": "Paris",
-      "description": "<div><strong style=\"font-size: 24px;\">L\u2019histoire du groupe Theodo et son succ\u00e8s</strong></div>\n<div>\n<div><span style=\"font-size: 16px;\">Theodo accompagne depuis 2009 les entreprises innovantes dans la conception, le d\u00e9veloppement et le d\u00e9ploiement de produits digitaux ing\u00e9nieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identit\u00e9 Num\u00e9rique - en tirant parti du meilleur de la technologie et de l\u2019approche Lean.</span></div>\n<div>&nbsp;</div>\n<div><span style=\"font",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/lead-sre-devops-cdi-paris-theodo-cloud-441164",
-      "remote": false,
-      "tags": [
-        "Tech Lead"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1797800866,
-      "fetched_at": "2026-12-21T00:50:39.201780",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1916,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-21T00:50:55.234439"
+      "scored_at": "2026-12-21T13:42:30.495328"
     }
   ]
 }

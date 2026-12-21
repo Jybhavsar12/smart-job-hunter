@@ -65,13 +65,13 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-21 00:50 UTC
+**Last updated:** 2026-12-21 13:42 UTC
 
 | Metric | Value |
 |--------|-------|
 | Search runs | 192 |
-| Jobs found (all time) | 5824 |
-| Jobs found (latest run, 2026-12-21) | 59 |
+| Jobs found (all time) | 5818 |
+| Jobs found (latest run, 2026-12-21) | 53 |
 | Best match (latest run) | Full Stack Engineer - London - Theodo UK at Theodo (score 41) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
