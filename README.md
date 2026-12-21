@@ -65,14 +65,14 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-21 13:42 UTC
+**Last updated:** 2026-12-21 21:54 UTC
 
 | Metric | Value |
 |--------|-------|
 | Search runs | 192 |
-| Jobs found (all time) | 5818 |
-| Jobs found (latest run, 2026-12-21) | 53 |
-| Best match (latest run) | Full Stack Engineer - London - Theodo UK at Theodo (score 41) |
+| Jobs found (all time) | 5816 |
+| Jobs found (latest run, 2026-12-21) | 51 |
+| Best match (latest run) | Senior Product Engineer, Full-Stack: Backend focus (f/m/d) at Good Hood GmbH / nebenan.de (score 58) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
 
