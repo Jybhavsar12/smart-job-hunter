@@ -65,14 +65,14 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-22 02:57 UTC
+**Last updated:** 2026-12-22 13:05 UTC
 
 | Metric | Value |
 |--------|-------|
 | Search runs | 193 |
-| Jobs found (all time) | 5862 |
-| Jobs found (latest run, 2026-12-22) | 46 |
-| Best match (latest run) | Senior Machine Learning Engineer, Pricing & Customization at Hopper (score 51) |
+| Jobs found (all time) | 5842 |
+| Jobs found (latest run, 2026-12-22) | 26 |
+| Best match (latest run) | Senior Software Engineer at Swisscom (score 38) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
 
