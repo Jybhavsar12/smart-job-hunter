@@ -65,14 +65,14 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-22 13:05 UTC
+**Last updated:** 2026-12-22 20:06 UTC
 
 | Metric | Value |
 |--------|-------|
 | Search runs | 193 |
-| Jobs found (all time) | 5842 |
-| Jobs found (latest run, 2026-12-22) | 26 |
-| Best match (latest run) | Senior Software Engineer at Swisscom (score 38) |
+| Jobs found (all time) | 5839 |
+| Jobs found (latest run, 2026-12-22) | 23 |
+| Best match (latest run) | Senior Manager, Software Engineering at Freenome (score 35) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
 
