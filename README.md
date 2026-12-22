@@ -65,14 +65,14 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-21 21:54 UTC
+**Last updated:** 2026-12-22 02:57 UTC
 
 | Metric | Value |
 |--------|-------|
-| Search runs | 192 |
-| Jobs found (all time) | 5816 |
-| Jobs found (latest run, 2026-12-21) | 51 |
-| Best match (latest run) | Senior Product Engineer, Full-Stack: Backend focus (f/m/d) at Good Hood GmbH / nebenan.de (score 58) |
+| Search runs | 193 |
+| Jobs found (all time) | 5862 |
+| Jobs found (latest run, 2026-12-22) | 46 |
+| Best match (latest run) | Senior Machine Learning Engineer, Pricing & Customization at Hopper (score 51) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
 
