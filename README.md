@@ -65,13 +65,13 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-23 01:52 UTC
+**Last updated:** 2026-12-23 12:49 UTC
 
 | Metric | Value |
 |--------|-------|
 | Search runs | 194 |
-| Jobs found (all time) | 5873 |
-| Jobs found (latest run, 2026-12-23) | 34 |
+| Jobs found (all time) | 5879 |
+| Jobs found (latest run, 2026-12-23) | 40 |
 | Best match (latest run) | Senior Manager, Software Engineering at Freenome (score 35) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
