@@ -65,14 +65,14 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-24 12:54 UTC
+**Last updated:** 2026-12-24 19:44 UTC
 
 | Metric | Value |
 |--------|-------|
 | Search runs | 195 |
-| Jobs found (all time) | 5925 |
-| Jobs found (latest run, 2026-12-24) | 57 |
-| Best match (latest run) | Machine Learning / Computer Graphics Engineer (remote part/full time) - Junior/Mid/Senior at Imnoo AG (score 48) |
+| Jobs found (all time) | 5922 |
+| Jobs found (latest run, 2026-12-24) | 54 |
+| Best match (latest run) | Full Stack / Software Engineer (m/w/d) at Neotaste (score 47) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
 
