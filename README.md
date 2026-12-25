@@ -65,14 +65,14 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-25 12:46 UTC
+**Last updated:** 2026-12-25 19:31 UTC
 
 | Metric | Value |
 |--------|-------|
 | Search runs | 196 |
-| Jobs found (all time) | 5965 |
-| Jobs found (latest run, 2026-12-25) | 43 |
-| Best match (latest run) | Full Stack / Software Engineer (m/w/d) at Neotaste (score 47) |
+| Jobs found (all time) | 5967 |
+| Jobs found (latest run, 2026-12-25) | 45 |
+| Best match (latest run) | Principal Backend Developer (Java) at capco (score 52) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
 
