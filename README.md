@@ -65,13 +65,13 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-24 19:44 UTC
+**Last updated:** 2026-12-25 01:59 UTC
 
 | Metric | Value |
 |--------|-------|
-| Search runs | 195 |
-| Jobs found (all time) | 5922 |
-| Jobs found (latest run, 2026-12-24) | 54 |
+| Search runs | 196 |
+| Jobs found (all time) | 5963 |
+| Jobs found (latest run, 2026-12-25) | 41 |
 | Best match (latest run) | Full Stack / Software Engineer (m/w/d) at Neotaste (score 47) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
