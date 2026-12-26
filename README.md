@@ -65,13 +65,13 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-26 12:02 UTC
+**Last updated:** 2026-12-26 18:32 UTC
 
 | Metric | Value |
 |--------|-------|
 | Search runs | 197 |
-| Jobs found (all time) | 6004 |
-| Jobs found (latest run, 2026-12-26) | 37 |
+| Jobs found (all time) | 6006 |
+| Jobs found (latest run, 2026-12-26) | 39 |
 | Best match (latest run) | Senior/Staff Product Engineer (Full Stack) (m/f/d) at epilot GmbH (score 65) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
