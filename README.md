@@ -65,14 +65,14 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-25 19:31 UTC
+**Last updated:** 2026-12-26 01:55 UTC
 
 | Metric | Value |
 |--------|-------|
-| Search runs | 196 |
-| Jobs found (all time) | 5967 |
-| Jobs found (latest run, 2026-12-25) | 45 |
-| Best match (latest run) | Principal Backend Developer (Java) at capco (score 52) |
+| Search runs | 197 |
+| Jobs found (all time) | 6006 |
+| Jobs found (latest run, 2026-12-26) | 39 |
+| Best match (latest run) | Senior Backend Engineer - Java at capco (score 43) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
 
