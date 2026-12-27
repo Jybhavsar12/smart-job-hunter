@@ -65,14 +65,14 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-26 18:32 UTC
+**Last updated:** 2026-12-27 01:06 UTC
 
 | Metric | Value |
 |--------|-------|
-| Search runs | 197 |
-| Jobs found (all time) | 6006 |
-| Jobs found (latest run, 2026-12-26) | 39 |
-| Best match (latest run) | Senior/Staff Product Engineer (Full Stack) (m/f/d) at epilot GmbH (score 65) |
+| Search runs | 198 |
+| Jobs found (all time) | 6052 |
+| Jobs found (latest run, 2026-12-27) | 46 |
+| Best match (latest run) | Full Stack Software Engineer at SkyCell AG (score 68) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
 
