@@ -37,7 +37,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-26T00:00:04+00:00",
-      "fetched_at": "2026-12-30T13:18:12.837446",
+      "fetched_at": "2026-12-30T20:29:44.029435",
       "match_score": 68.38,
       "score_breakdown": {
         "semantic_similarity": 0.5801,
@@ -45,7 +45,117 @@
         "location_match": 15,
         "priority_keywords": 5
       },
-      "scored_at": "2026-12-30T13:18:30.633285"
+      "scored_at": "2026-12-30T20:30:06.096526"
+    },
+    {
+      "id": "remoteok_1139576",
+      "title": "Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "description": "<p><span>Sr Software Engineer - Distributed Systems Engineer, EDA Infrastructure</span></p><p><span>NVIDIA is hiring engineers to build and scale the infrastructure that supports our Electronic Design Automation (EDA) workloads. We are looking for engineers with strong programming skills, a deep understanding of distributed systems, experience operating large-scale production infrastructure, and excellent communication and planning abilities. You will help design reliable automation and platform",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576",
+      "salary": "",
+      "tags": [
+        "devops"
+      ],
+      "source": "RemoteOK",
+      "posted_at": "2026-12-29T16:00:04+00:00",
+      "fetched_at": "2026-12-30T20:29:44.029411",
+      "match_score": 46.46,
+      "score_breakdown": {
+        "semantic_similarity": 0.565,
+        "semantic_score": 46.46,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-30T20:30:06.096415"
+    },
+    {
+      "id": "arbeitnow_staff-software-engineer-infrastructure-amsterdam-172123",
+      "title": "Staff Software Engineer, Infrastructure",
+      "company": "Stream",
+      "location": "Amsterdam office",
+      "description": "<h1>Staff Software Engineer, Infrastructure</h1><p style=\"min-height:1.5em\"></p><h1><strong>The role</strong></h1><p style=\"min-height:1.5em\">We are hiring a Staff Software Engineer to help rebuild the platform underneath Stream. Over the next year the infrastructure team is moving from AWS to GCP, moving onto Kubernetes, and relocating 35 to 40 Postgres shards off managed RDS to self-hosted, while the platform keeps serving billions of API requests a month. You will own parts of that outright.<",
+      "url": "https://www.arbeitnow.nl/jobs/companies/stream/staff-software-engineer-infrastructure-amsterdam-172123",
+      "remote": false,
+      "tags": [
+        "Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1798656016,
+      "fetched_at": "2026-12-30T20:29:51.822266",
+      "match_score": 42.65,
+      "score_breakdown": {
+        "semantic_similarity": 0.5351,
+        "semantic_score": 42.65,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-30T20:30:06.097082"
+    },
+    {
+      "id": "remoteok_1139578",
+      "title": "Founding Software Engineer",
+      "company": "Neuroscale AI",
+      "location": "",
+      "description": "<h2>About Neuroscale</h2><p style=\"min-height:1.5em\">Neuroscale is building Arbi, the AI recruiting platform: one system for an entire talent organization, from first touch to hired. Jobs and career pages, applications, sourcing and contact enrichment, sequences, interviews and AI interviews, meetings and a notetaker, all run by AI agents that work across every step. Teams run Arbi as their ATS or CRM, or sync the ATS they already have and use Arbi alongside it.</p><p style=\"min-height:1.5em\">We",
+      "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+      "salary": "",
+      "tags": [
+        "dev",
+        "design",
+        "saas",
+        "react",
+        "redis",
+        "hr",
+        "sys admin",
+        "infosec",
+        "exec",
+        "technical",
+        "recruiter",
+        "customer support",
+        "marketing",
+        "web dev",
+        "javascript",
+        "typescript",
+        "api",
+        "engineer",
+        "digital nomad"
+      ],
+      "source": "RemoteOK",
+      "posted_at": "2026-12-29T16:01:06+00:00",
+      "fetched_at": "2026-12-30T20:29:44.029391",
+      "match_score": 40.82,
+      "score_breakdown": {
+        "semantic_similarity": 0.4029,
+        "semantic_score": 25.82,
+        "location_match": 15,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-30T20:30:06.096371"
+    },
+    {
+      "id": "arbeitnow_engineering-manager-amsterdam-27956",
+      "title": "Engineering Manager",
+      "company": "Suitsupply",
+      "location": "Amsterdam",
+      "description": "&lt;h6&gt;We are looking for an experienced Software Engineering Manager to lead our dynamic engineering teams and help drive our agentic transformation as we scale up to become the global style destination. If you\u2019re passionate about technology, agile methodologies, and empowering teams to achieve their best, this is the perfect opportunity for you!&lt;/h6&gt;\n&lt;h5&gt;What you will do&lt;/h5&gt;\n&lt;ul&gt;\n&lt;li&gt;Lead and Inspire: Coach, develop, and guide multiple IT development teams, fo",
+      "url": "https://www.arbeitnow.nl/jobs/companies/suitsupply/engineering-manager-amsterdam-27956",
+      "remote": false,
+      "tags": [
+        "IT Development"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1798656920,
+      "fetched_at": "2026-12-30T20:29:51.822264",
+      "match_score": 33.11,
+      "score_breakdown": {
+        "semantic_similarity": 0.4601,
+        "semantic_score": 33.11,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-30T20:30:06.097055"
     },
     {
       "id": "arbeitnow_senior-ai-engineer-amsterdam-the-netherlands-447060",
@@ -60,7 +170,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1798600078,
-      "fetched_at": "2026-12-30T13:18:19.474746",
+      "fetched_at": "2026-12-30T20:29:51.823031",
       "match_score": 30.45,
       "score_breakdown": {
         "semantic_similarity": 0.4392,
@@ -68,7 +178,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-30T13:18:30.633864"
+      "scored_at": "2026-12-30T20:30:06.097178"
     },
     {
       "id": "arbeitnow_software-engineer-net-woerden-213896",
@@ -83,7 +193,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1798624318,
-      "fetched_at": "2026-12-30T13:18:19.474562",
+      "fetched_at": "2026-12-30T20:29:51.822736",
       "match_score": 30.35,
       "score_breakdown": {
         "semantic_similarity": 0.4385,
@@ -91,7 +201,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-30T13:18:30.633818"
+      "scored_at": "2026-12-30T20:30:06.097117"
     },
     {
       "id": "remoteok_1139558",
@@ -106,7 +216,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-28T19:00:18+00:00",
-      "fetched_at": "2026-12-30T13:18:12.837418",
+      "fetched_at": "2026-12-30T20:29:44.029426",
       "match_score": 28.79,
       "score_breakdown": {
         "semantic_similarity": 0.4262,
@@ -114,30 +224,30 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-30T13:18:30.633239"
+      "scored_at": "2026-12-30T20:30:06.096491"
     },
     {
-      "id": "arbeitnow_senior-embedded-software-engineer-milton-keynes-united-kingdom-401631",
-      "title": "Senior Embedded Software Engineer",
-      "company": "CesiumAstro",
-      "location": "Milton Keynes, United Kingdom",
-      "description": "<div>At&nbsp;<b>CesiumAstro</b>, we are developers and pioneers of out-of-the-box communication systems for satellites, UAVs, launch vehicles, and other space and airborne platforms. We take pride in our dynamic and cross-functional work environment, which allows us to learn, develop, and engage across our organization. If you are looking for hands-on, interactive, and autonomous work, CesiumAstro is the place for you. We are actively seeking passionate, collaborative, energetic, and forward-thi",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/cesiumastro/senior-embedded-software-engineer-milton-keynes-united-kingdom-401631",
+      "id": "arbeitnow_medior-senior-full-stack-developer-delft-111142",
+      "title": "Medior/Senior Full Stack Developer",
+      "company": "Momo Medical",
+      "location": "Delft, Zuid-Holland, Netherlands",
+      "description": "<p><span style=\"color:#172E73\">Do you want to work in a dynamic environment where your code really makes a difference? Are you a passionate developer who enjoys tackling complex technical challenges?</span></p><p><span style=\"color:#172E73\">Join the Customer Champions team and create a world-class app in which all the value of the Momo platform comes together. Help us create reusable, and above all, user-friendly components and interactions that make caregivers love the app.<br></span></p><h3><s",
+      "url": "https://www.arbeitnow.nl/jobs/companies/momo-medical/medior-senior-full-stack-developer-delft-111142",
       "remote": false,
       "tags": [
-        "Engineering"
+        "Development - Customer Champions"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1798600084,
-      "fetched_at": "2026-12-30T13:18:19.472015",
-      "match_score": 22.84,
+      "posted_at": 1798645885,
+      "fetched_at": "2026-12-30T20:29:54.476602",
+      "match_score": 24.35,
       "score_breakdown": {
-        "semantic_similarity": 0.3795,
-        "semantic_score": 22.84,
+        "semantic_similarity": 0.352,
+        "semantic_score": 19.35,
         "location_match": 0,
-        "priority_keywords": 0
+        "priority_keywords": 5
       },
-      "scored_at": "2026-12-30T13:18:30.633704"
+      "scored_at": "2026-12-30T20:30:06.097328"
     },
     {
       "id": "arbeitnow_remote-senior-software-engineer-card-authorization-54063",
@@ -152,7 +262,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1798581335,
-      "fetched_at": "2026-12-30T13:18:19.474775",
+      "fetched_at": "2026-12-30T20:29:51.823076",
       "match_score": 20.41,
       "score_breakdown": {
         "semantic_similarity": 0.2425,
@@ -160,99 +270,53 @@
         "location_match": 15,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-30T13:18:30.633883"
+      "scored_at": "2026-12-30T20:30:06.097205"
     },
     {
-      "id": "arbeitnow_infrastructure-tooling-observability-engineer-uk-gloucester-344023",
-      "title": "Infrastructure Tooling & Observability Engineer (UK)",
-      "company": "Radiant",
-      "location": "Gloucester",
-      "description": "<h2>About Us</h2><p style=\"min-height:1.5em\">We\u2019re a fast-growing GPU-as-a-Service provider, delivering scalable, high-performance compute infrastructure purpose-built for AI and HPC workloads. Operating across global data centres, we run mission-critical environments where uptime, throughput, and ultra-low latency are non-negotiable.</p><p style=\"min-height:1.5em\"></p><h2>Role Overview</h2><p style=\"min-height:1.5em\">We are seeking an Infrastructure Tooling &amp; Observability Engineer to act a",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/radiant/infrastructure-tooling-observability-engineer-uk-gloucester-344023",
+      "id": "arbeitnow_founding-software-engineer-data-science-and-agentic-workflows-stuttgart-400153",
+      "title": "Founding Software Engineer -Data Science and Agentic Workflows",
+      "company": "Z3 Industries GmbH",
+      "location": "Stuttgart",
+      "description": "<h2>Data Science and Agentic Workflows</h2><h2>Location</h2><ul><li>Near Stuttgart</li></ul><h2>Work mode</h2><ul><li>Mostly on site</li></ul><h2>Start</h2><ul><li>As soon as possible</li></ul><h2>00 \u00b7 About Z3</h2><p>Z3 Industries builds an autonomous robotics factory for high-mix, low-volume (HMLV) production. A customer sends us a CAD file, and we deliver the assembled product, even in batches of one.</p><p>Our robots assemble new products without per-product teach-in or training. AI agents p",
+      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-software-engineer-data-science-and-agentic-workflows-stuttgart-400153",
       "remote": false,
       "tags": [
-        "Infrastructure Operations"
+        "Data Scientist"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1798612814,
-      "fetched_at": "2026-12-30T13:18:19.471640",
-      "match_score": 18.3,
+      "posted_at": 1798651851,
+      "fetched_at": "2026-12-30T20:29:51.815399",
+      "match_score": 18.93,
       "score_breakdown": {
-        "semantic_similarity": 0.3438,
-        "semantic_score": 18.3,
+        "semantic_similarity": 0.3488,
+        "semantic_score": 18.93,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-30T13:18:30.633650"
+      "scored_at": "2026-12-30T20:30:06.096656"
     },
     {
-      "id": "arbeitnow_founding-senior-software-engineer-netherlands-amsterdam-312741",
-      "title": "Founding Senior Software Engineer (Netherlands)",
-      "company": "Clipbook",
-      "location": "Netherlands",
-      "description": "<h2><strong>About Clipbook</strong></h2><p style=\"min-height:1.5em\">Clipbook\u2019s mission: reinvent how leaders listen to and engage with the world of information that comes out every day.</p><p style=\"min-height:1.5em\">Our platform ingests, comprehends, summarizes, and surfaces insights and actions from traditional news, TV, podcast, social media, and internet data at scale\u2014across text, audio, and video in real time.</p><p style=\"min-height:1.5em\">We launched in 2023 and have grown to 200+ clients",
-      "url": "https://www.arbeitnow.nl/jobs/companies/clipbook/founding-senior-software-engineer-netherlands-amsterdam-312741",
-      "remote": false,
+      "id": "remoteok_1139573",
+      "title": "System Software Engineer",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "description": "<p>NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It\u00e2\u0080\u0099s a unique legacy of innovation that\u00e2\u0080\u0099s fueled by great technology\u00e2\u0080\u0094and amazing people. Today, we\u00e2\u0080\u0099re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what\u00e2\u0080\u0099s never been done before takes vision, innovation, and the world\u00e2\u0080\u0099",
+      "url": "https://remoteOK.com/remote-jobs/remote-system-software-engineer-nvidia-1139573",
+      "salary": "",
       "tags": [
-        "Product and Engineering"
+        "programming"
       ],
-      "source": "Arbeitnow",
-      "posted_at": 1798548012,
-      "fetched_at": "2026-12-30T13:18:19.475593",
-      "match_score": 18.19,
+      "source": "RemoteOK",
+      "posted_at": "2026-12-29T15:15:03+00:00",
+      "fetched_at": "2026-12-30T20:29:44.029415",
+      "match_score": 18.32,
       "score_breakdown": {
-        "semantic_similarity": 0.3429,
-        "semantic_score": 18.19,
+        "semantic_similarity": 0.3439,
+        "semantic_score": 18.32,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-30T13:18:30.633974"
-    },
-    {
-      "id": "arbeitnow_founding-senior-software-engineer-europe-remote-amsterdam-424237",
-      "title": "Founding Senior Software Engineer (Europe \u2013 Remote)",
-      "company": "Clipbook",
-      "location": "Europe",
-      "description": "<h2><strong>About Clipbook</strong></h2><p style=\"min-height:1.5em\">Clipbook\u2019s mission: reinvent how leaders listen to and engage with the world of information that comes out every day.</p><p style=\"min-height:1.5em\">Our platform ingests, comprehends, summarizes, and surfaces insights and actions from traditional news, TV, podcast, social media, and internet data at scale\u2014across text, audio, and video in real time.</p><p style=\"min-height:1.5em\">We launched in 2023 and have grown to 200+ clients",
-      "url": "https://www.arbeitnow.nl/jobs/companies/clipbook/founding-senior-software-engineer-europe-remote-amsterdam-424237",
-      "remote": false,
-      "tags": [
-        "Product and Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1798548012,
-      "fetched_at": "2026-12-30T13:18:19.475595",
-      "match_score": 18.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.3415,
-        "semantic_score": 18.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-30T13:18:30.633996"
-    },
-    {
-      "id": "arbeitnow_security-engineer-ii-london-322716",
-      "title": "Security Engineer II",
-      "company": "Zilch",
-      "location": "Zilch UK",
-      "description": "<p style=\"min-height:1.5em\"><strong>Who we are:</strong></p><p style=\"min-height:1.5em\">We're one of Europe's fastest-growing fintech companies \u2013 on a mission to create the world's most empowering way to pay.</p><p style=\"min-height:1.5em\">We launched the product in 2020 and achieved double unicorn status, valued at $2 billion, and since then have taken on more than 6 million customers.</p><p style=\"min-height:1.5em\">Our mission is to become the best way to pay for anything, anywhere and say goo",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/zilch/security-engineer-ii-london-322716",
-      "remote": false,
-      "tags": [
-        "Technology"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1798602015,
-      "fetched_at": "2026-12-30T13:18:19.471975",
-      "match_score": 17.99,
-      "score_breakdown": {
-        "semantic_similarity": 0.3414,
-        "semantic_score": 17.99,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-30T13:18:30.633675"
+      "scored_at": "2026-12-30T20:30:06.096459"
     },
     {
       "id": "arbeitnow_senior-system-test-validation-engineer-amsterdam-236285",
@@ -267,7 +331,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1798559508,
-      "fetched_at": "2026-12-30T13:18:19.475271",
+      "fetched_at": "2026-12-30T20:29:51.823818",
       "match_score": 16.73,
       "score_breakdown": {
         "semantic_similarity": 0.3315,
@@ -275,7 +339,30 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-30T13:18:30.633950"
+      "scored_at": "2026-12-30T20:30:06.097301"
+    },
+    {
+      "id": "arbeitnow_senior-software-engineer-inference-london-225628",
+      "title": "Senior Software Engineer, Inference",
+      "company": "Coreweave",
+      "location": "London",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;div&gt;\n&lt;div&gt;\n&lt;div class=&quot;gmail_quote&quot;&gt;\n&lt;div&gt;\n&lt;div&gt;&lt;span id=&quot;m_1770241969069985273m_-2746164444908759431gmail-docs-internal-guid-131e4fb0-7fff-b4e9-ff50-e8cf32449b1b&quot;&gt;CoreWeave is The Essential Cloud for AI\u2122. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence. Trusted by leading AI labs, startups,",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/coreweave/senior-software-engineer-inference-london-225628",
+      "remote": false,
+      "tags": [
+        "Technology"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1798656922,
+      "fetched_at": "2026-12-30T20:29:51.817857",
+      "match_score": 12.03,
+      "score_breakdown": {
+        "semantic_similarity": 0.2945,
+        "semantic_score": 12.03,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-30T20:30:06.096767"
     },
     {
       "id": "arbeitnow_software-engineer-manager-breda-of-zoetermeer-eur-7000-eur-8250-200951",
@@ -290,7 +377,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1798579906,
-      "fetched_at": "2026-12-30T13:18:19.474818",
+      "fetched_at": "2026-12-30T20:29:51.823143",
       "match_score": 11.94,
       "score_breakdown": {
         "semantic_similarity": 0.2938,
@@ -298,7 +385,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-30T13:18:30.633907"
+      "scored_at": "2026-12-30T20:30:06.097235"
     },
     {
       "id": "arbeitnow_software-engineer-ethercat-real-time-systems-lausanne-381000",
@@ -313,7 +400,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1798558819,
-      "fetched_at": "2026-12-30T13:18:19.474186",
+      "fetched_at": "2026-12-30T20:29:51.822071",
       "match_score": 11.74,
       "score_breakdown": {
         "semantic_similarity": 0.2923,
@@ -321,30 +408,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-30T13:18:30.633794"
-    },
-    {
-      "id": "arbeitnow_full-stack-software-engineer-ai-finance-agent-germany-38935",
-      "title": "Full Stack Software Engineer - AI Finance Agent",
-      "company": "Bjak",
-      "location": "Germany",
-      "description": "<p style=\"min-height:1.5em\"><strong>About BJAK</strong></p><p style=\"min-height:1.5em\">The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.<br /><br />Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.<br /><br />Today, we are expanding ways to help people in the ",
-      "url": "https://www.arbeitnow.com/jobs/companies/bjak/full-stack-software-engineer-ai-finance-agent-germany-38935",
-      "remote": false,
-      "tags": [
-        "Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1798612811,
-      "fetched_at": "2026-12-30T13:18:19.470715",
-      "match_score": 11.42,
-      "score_breakdown": {
-        "semantic_similarity": 0.2504,
-        "semantic_score": 6.42,
-        "location_match": 0,
-        "priority_keywords": 5
-      },
-      "scored_at": "2026-12-30T13:18:30.633572"
+      "scored_at": "2026-12-30T20:30:06.097021"
     },
     {
       "id": "arbeitnow_lead-software-engineer-integrations-typescript-eur70-90k-package-bspce-paris-387083",
@@ -359,7 +423,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1798612816,
-      "fetched_at": "2026-12-30T13:18:19.472889",
+      "fetched_at": "2026-12-30T20:29:51.820253",
       "match_score": 11.01,
       "score_breakdown": {
         "semantic_similarity": 0.2865,
@@ -367,7 +431,54 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-30T13:18:30.633732"
+      "scored_at": "2026-12-30T20:30:06.096907"
+    },
+    {
+      "id": "arbeitnow_remote-sps-software-engineer-industrieautomation-80-100-lenzburg-286179",
+      "title": "SPS-Software Engineer Industrieautomation 80-100% (m/w/x)",
+      "company": "Autexis AG",
+      "location": "Homeoffice",
+      "description": "<p><strong>AUTEXIS automatisiert und digitalisiert Produktionsbetriebe und Dienstleistungsunternehmen. Die Kernkompetenzen liegen in Planung, Hardware-Software-Engineering und Services zur St\u00e4rkung der Wettbewerbsf\u00e4higkeit. Mit der \u00abDigitale Factory Software Suite\u00bb optimieren wir Wertsch\u00f6pfungsprozesse. Mit Fokus auf die Lebensmittel- und Getr\u00e4nkeindustrie, Energiewirtschaft, Transport- und Anlagenbaubranche ist AUTEXIS ein f\u00fchrender nationaler und internationaler L\u00f6sungsanbieter. Zusammen treib",
+      "url": "https://www.arbeitnow.ch/jobs/companies/autexis-ag/remote-sps-software-engineer-industrieautomation-80-100-lenzburg-286179",
+      "remote": true,
+      "tags": [
+        "Process",
+        "Remote"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1798645889,
+      "fetched_at": "2026-12-30T20:29:51.821211",
+      "match_score": 9.36,
+      "score_breakdown": {
+        "semantic_similarity": 0.2735,
+        "semantic_score": 9.36,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-30T20:30:06.096958"
+    },
+    {
+      "id": "arbeitnow_forward-deployed-engineer-london-228830",
+      "title": "Forward Deployed Engineer",
+      "company": "Stratos",
+      "location": "London",
+      "description": "<p style=\"min-height:1.5em\"><strong>About us</strong></p><p style=\"min-height:1.5em\">STRATOS builds the commercial digital twin that large industrial companies run on. We work with global B2B companies to synchronize strategy and execution and ensure commercial success is driven by potential, not gut feel or old data. STRATOS is a category-defining, rapidly growing startup, profitable and majority founder-owned with our Series A still ahead of us, funded by high-profile investors (e.g., Accel) a",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/stratos/forward-deployed-engineer-london-228830",
+      "remote": false,
+      "tags": [
+        "Engineering (FDE)"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1798645213,
+      "fetched_at": "2026-12-30T20:29:51.818957",
+      "match_score": 7.93,
+      "score_breakdown": {
+        "semantic_similarity": 0.2623,
+        "semantic_score": 7.93,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-30T20:30:06.096848"
     },
     {
       "id": "remoteok_1139441",
@@ -382,7 +493,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-23T00:40:20+00:00",
-      "fetched_at": "2026-12-30T13:18:12.837468",
+      "fetched_at": "2026-12-30T20:29:44.029457",
       "match_score": 7.71,
       "score_breakdown": {
         "semantic_similarity": 0.2606,
@@ -390,55 +501,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-30T13:18:30.633364"
-    },
-    {
-      "id": "arbeitnow_security-engineer-hamburg-419627",
-      "title": "Security Engineer",
-      "company": "freiheit.com technologies",
-      "location": "Hamburg",
-      "description": "<p><strong>\u00dcBER UNSERE COMPANY</strong></p>\n<p>freiheit.com wurde 1999 in Hamburg gegr\u00fcndet und entwickelt seitdem custom large-scale Softwareprodukte. Unsere Mission ist: \u201cShip great software\u201d.</p>\n<p>In mehr als zwei Jahrzehnten haben wir immer das ausgeliefert, was wir versprochen haben \u2013 \u201calways on time, on budget, on target and on quality\u201d.</p>\n<p>85% unserer Members sind Software Engineers mit Abschl\u00fcssen in Informatik, Physik oder Mathematik, viele auch mit fundierten Kenntnissen in Masch",
-      "url": "https://www.arbeitnow.com/jobs/companies/freiheitcom-technologies/security-engineer-hamburg-419627",
-      "remote": false,
-      "tags": [
-        "Security"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1798600084,
-      "fetched_at": "2026-12-30T13:18:19.471099",
-      "match_score": 6.4,
-      "score_breakdown": {
-        "semantic_similarity": 0.2503,
-        "semantic_score": 6.4,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-30T13:18:30.633627"
-    },
-    {
-      "id": "arbeitnow_software-engineer-simulation-platform-munich-53324",
-      "title": "Software Engineer - Simulation Platform",
-      "company": "Proxima Fusion GmbH",
-      "location": "Munich",
-      "description": "<p style=\"min-height:1.5em\"><strong>WHO WE ARE</strong> </p><p style=\"min-height:1.5em\">Proxima Fusion is Europe\u2019s fastest-growing fusion company and the continent\u2019s best-funded fusion player, as well as the first spin-out from the Max Planck Institute for Plasma Physics (IPP). Backed by over \u20ac650M and powered by a growing team across Munich, Zurich, and Oxford, we are developing the hardware and infrastructure needed to deliver the world\u2019s first commercial stellarator fusion power plant.</p><p ",
-      "url": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/software-engineer-simulation-platform-munich-53324",
-      "remote": false,
-      "tags": [
-        "Stellarator Architecture",
-        "Plasma Modelling & Research",
-        "Numerical Optimization"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1798612813,
-      "fetched_at": "2026-12-30T13:18:19.470379",
-      "match_score": 6.21,
-      "score_breakdown": {
-        "semantic_similarity": 0.2488,
-        "semantic_score": 6.21,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-30T13:18:30.633433"
+      "scored_at": "2026-12-30T20:30:06.096618"
     },
     {
       "id": "remoteok_1139450",
@@ -453,7 +516,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-23T03:40:21+00:00",
-      "fetched_at": "2026-12-30T13:18:12.837464",
+      "fetched_at": "2026-12-30T20:29:44.029452",
       "match_score": 5.01,
       "score_breakdown": {
         "semantic_similarity": 0.2393,
@@ -461,30 +524,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-30T13:18:30.633314"
-    },
-    {
-      "id": "arbeitnow_backend-software-engineer-ai-finance-agent-germany-61475",
-      "title": "Backend Software Engineer - AI Finance Agent",
-      "company": "Bjak",
-      "location": "Germany",
-      "description": "<h2><strong>About BJAK</strong></h2><p style=\"min-height:1.5em\">The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.<br /><br />Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.<br /><br />Today, we are expanding ways to help people in the region \u2014 this includes ",
-      "url": "https://www.arbeitnow.com/jobs/companies/bjak/backend-software-engineer-ai-finance-agent-germany-61475",
-      "remote": false,
-      "tags": [
-        "Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1798612811,
-      "fetched_at": "2026-12-30T13:18:19.470628",
-      "match_score": 4.37,
-      "score_breakdown": {
-        "semantic_similarity": 0.2343,
-        "semantic_score": 4.37,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-30T13:18:30.633522"
+      "scored_at": "2026-12-30T20:30:06.096556"
     },
     {
       "id": "arbeitnow_product-engineer-paris-43108",
@@ -499,7 +539,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1798580417,
-      "fetched_at": "2026-12-30T13:18:19.473224",
+      "fetched_at": "2026-12-30T20:29:51.820764",
       "match_score": 3.37,
       "score_breakdown": {
         "semantic_similarity": 0.2265,
@@ -507,7 +547,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-30T13:18:30.633746"
+      "scored_at": "2026-12-30T20:30:06.096925"
     },
     {
       "id": "arbeitnow_software-engineer-c-net-jona-st-gallen-413492",
@@ -522,7 +562,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1798559750,
-      "fetched_at": "2026-12-30T13:18:19.474066",
+      "fetched_at": "2026-12-30T20:29:51.821897",
       "match_score": 3.36,
       "score_breakdown": {
         "semantic_similarity": 0.2264,
@@ -530,53 +570,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-30T13:18:30.633772"
-    },
-    {
-      "id": "arbeitnow_applied-ai-engineer-ai-finance-agent-germany-419228",
-      "title": "Applied AI Engineer - AI Finance Agent",
-      "company": "Bjak",
-      "location": "Germany",
-      "description": "<h2><strong>About BJAK</strong></h2><p style=\"min-height:1.5em\">The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.<br /><br />Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.<br /><br />Today, we are expanding ways to help people in the region \u2014 this includes ",
-      "url": "https://www.arbeitnow.com/jobs/companies/bjak/applied-ai-engineer-ai-finance-agent-germany-419228",
-      "remote": false,
-      "tags": [
-        "Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1798612811,
-      "fetched_at": "2026-12-30T13:18:19.470739",
-      "match_score": 0.37,
-      "score_breakdown": {
-        "semantic_similarity": 0.2029,
-        "semantic_score": 0.37,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-30T13:18:30.633598"
-    },
-    {
-      "id": "arbeitnow_android-software-engineer-ai-finance-agent-germany-158209",
-      "title": "Android Software Engineer - AI Finance Agent",
-      "company": "Bjak",
-      "location": "Germany",
-      "description": "<h2><strong>About BJAK</strong></h2><p style=\"min-height:1.5em\">The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.<br /><br />Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.<br /><br />Today, we are expanding ways to help people in the region \u2014 this includes ",
-      "url": "https://www.arbeitnow.com/jobs/companies/bjak/android-software-engineer-ai-finance-agent-germany-158209",
-      "remote": false,
-      "tags": [
-        "Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1798612811,
-      "fetched_at": "2026-12-30T13:18:19.470626",
-      "match_score": 0.34,
-      "score_breakdown": {
-        "semantic_similarity": 0.2027,
-        "semantic_score": 0.34,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-30T13:18:30.633498"
+      "scored_at": "2026-12-30T20:30:06.096993"
     },
     {
       "id": "remoteok_1139447",
@@ -591,7 +585,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-23T02:40:22+00:00",
-      "fetched_at": "2026-12-30T13:18:12.837466",
+      "fetched_at": "2026-12-30T20:29:44.029455",
       "match_score": 0.11,
       "score_breakdown": {
         "semantic_similarity": 0.2008,
@@ -599,11 +593,34 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-30T13:18:30.633341"
+      "scored_at": "2026-12-30T20:30:06.096583"
+    },
+    {
+      "id": "arbeitnow_software-engineer-ii-system-integration-berlin-184143",
+      "title": "Software Engineer II, System Integration",
+      "company": "Rivianvw.tech",
+      "location": "Berlin",
+      "description": "<h1><u>About Us</u></h1><p style=\"min-height:1.5em\">Rivian and Volkswagen Group Technologies is a joint venture between two industry leaders with a clear vision for automotive\u2019s next chapter. From operating systems to zonal controllers to cloud and connectivity solutions, we\u2019re addressing the challenges of electric vehicles through technology that will set the standards for software-defined vehicles around the world.</p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">The road to the ",
+      "url": "https://www.arbeitnow.com/jobs/companies/rivianvwtech/software-engineer-ii-system-integration-berlin-184143",
+      "remote": false,
+      "tags": [
+        "Technology and Innovation"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1798645223,
+      "fetched_at": "2026-12-30T20:29:51.815637",
+      "match_score": 0.0,
+      "score_breakdown": {
+        "semantic_similarity": 0.1824,
+        "semantic_score": 0.0,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-30T20:30:06.096698"
     },
     {
       "id": "arbeitnow_senior-embedded-software-engineer-wedel-381129",
-      "title": "Senior Embedded Software Engineer",
+      "title": "Senior Entwicklungsingenieur*in im Bereich Embedded Software/ Senior Embedded Software Engineer",
       "company": "TWK",
       "location": "Wedel",
       "description": "<p>Manche Entscheidungen triffst du einmal \u2013 und sie laufen dann 20 Jahre in einer Maschine weiter. Ohne Bildschirm, ohne Debugger, ohne jemanden, der danebensteht. Genau darum geht es hier: Embedded Software, die auch dann noch funktioniert, wenn l\u00e4ngst niemand mehr hinschaut. Du bringst Boards zum Laufen, entscheidest mit, wie ein Sensor mit Timing, Speicher und St\u00f6rsignalen umgeht, und \u00fcbernimmst Verantwortung, statt auf Freigaben zu warten. F\u00fcr unser Entwicklungsteam in Wedel bei Hamburg suc",
@@ -614,39 +631,62 @@
         "Firmware Development"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1798626656,
-      "fetched_at": "2026-12-30T13:18:19.469595",
+      "posted_at": 1798642042,
+      "fetched_at": "2026-12-30T20:29:51.816932",
       "match_score": 0.0,
       "score_breakdown": {
-        "semantic_similarity": 0.1391,
+        "semantic_similarity": 0.1452,
         "semantic_score": 0.0,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-30T13:18:30.633402"
+      "scored_at": "2026-12-30T20:30:06.096736"
     },
     {
-      "id": "arbeitnow_android-software-engineer-germany-43215",
-      "title": "Android Software Engineer",
-      "company": "Bjak",
-      "location": "Germany",
-      "description": "<h2><strong>About BJAK</strong></h2><p style=\"min-height:1.5em\">The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.<br /><br />Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.<br /><br />Today, we are expanding ways to help people in the region \u2014 this includes ",
-      "url": "https://www.arbeitnow.com/jobs/companies/bjak/android-software-engineer-germany-43215",
+      "id": "arbeitnow_strategy-solutions-lead-london-222294",
+      "title": "Strategy & Solutions Lead",
+      "company": "Causaly",
+      "location": "London",
+      "description": "<p style=\"min-height:1.5em\"><strong>About us:</strong></p><p style=\"min-height:1.5em\">Causaly is redefining how humans acquire knowledge and develop insights in biomedicine. Our AI-powered platform enables researchers and decision-makers to discover and interpret evidence from millions of scientific publications, clinical trials, regulatory documents, and other complex data sources in minutes.</p><p style=\"min-height:1.5em\">We are building the world\u2019s most advanced biomedical knowledge platform,",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/causaly/strategy-solutions-lead-london-222294",
       "remote": false,
       "tags": [
-        "Engineering"
+        "Strategic Sales"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1798612811,
-      "fetched_at": "2026-12-30T13:18:19.470584",
+      "posted_at": 1798656015,
+      "fetched_at": "2026-12-30T20:29:51.817931",
       "match_score": 0.0,
       "score_breakdown": {
-        "semantic_similarity": 0.177,
+        "semantic_similarity": 0.1428,
         "semantic_score": 0.0,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-30T13:18:30.633470"
+      "scored_at": "2026-12-30T20:30:06.096800"
+    },
+    {
+      "id": "arbeitnow_manager-i-engineering-husky-paris-455878",
+      "title": "Manager I, Engineering - Husky",
+      "company": "Datadog",
+      "location": "Paris",
+      "description": "&lt;p data-renderer-start-pos=&quot;33&quot; data-local-id=&quot;7bdbad19d29a&quot;&gt;&lt;a class=&quot;_ymio1r31 _ypr0glyw _zcxs1o36 _mizu194a _1ah3dkaa _ra3xnqa1 _128mdkaa _1cvmnqa1 _4davt94y _4bfu18uv _1hms8stv _ajmmnqa1 _vchhusvi _kqswh2mm _ect4ttxp _syaz13af _1a3b18uv _4fpr8stv _5goinqa1 _f8pj13af _9oik18uv _1bnxglyw _jf4cnqa1 _30l313af _1nrm18uv _c2waglyw _1iohnqa1 _9h8h12zz _10531ra0 _1ien1ra0 _n0fx1ra0 _1vhv17z1&quot; href=&quot;https://www.datadoghq.com/blog/engineering/introducing-hus",
+      "url": "https://www.arbeitnow.fr/jobs/companies/datadog/manager-i-engineering-husky-paris-455878",
+      "remote": false,
+      "tags": [
+        "Leadership"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1798646122,
+      "fetched_at": "2026-12-30T20:29:51.819433",
+      "match_score": 0.0,
+      "score_breakdown": {
+        "semantic_similarity": 0.1186,
+        "semantic_score": 0.0,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-30T20:30:06.096871"
     },
     {
       "id": "arbeitnow_senior-applied-scientist-amsterdam-the-netherlands-109643",
@@ -661,7 +701,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1798600078,
-      "fetched_at": "2026-12-30T13:18:19.474722",
+      "fetched_at": "2026-12-30T20:29:51.822993",
       "match_score": 0.0,
       "score_breakdown": {
         "semantic_similarity": 0.0776,
@@ -669,7 +709,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-30T13:18:30.633839"
+      "scored_at": "2026-12-30T20:30:06.097145"
     },
     {
       "id": "arbeitnow_senior-scrum-master-utrecht-105084",
@@ -684,7 +724,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1798569096,
-      "fetched_at": "2026-12-30T13:18:19.475085",
+      "fetched_at": "2026-12-30T20:29:51.823534",
       "match_score": 0.0,
       "score_breakdown": {
         "semantic_similarity": 0.1739,
@@ -692,30 +732,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-30T13:18:30.633929"
-    },
-    {
-      "id": "arbeitnow_backend-developer-germany-336240",
-      "title": "Backend Developer",
-      "company": "Bjak",
-      "location": "Germany",
-      "description": "<h2><strong>About BJAK</strong></h2><p style=\"min-height:1.5em\">The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name.<br /><br />Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia.<br /><br />Today, we are expanding ways to help people in the region \u2014 this includes ",
-      "url": "https://www.arbeitnow.com/jobs/companies/bjak/backend-developer-germany-336240",
-      "remote": false,
-      "tags": [
-        "Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1798612811,
-      "fetched_at": "2026-12-30T13:18:22.918683",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.1882,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-30T13:18:30.634021"
+      "scored_at": "2026-12-30T20:30:06.097272"
     }
   ]
 }
