@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "count": 44,
+  "count": 41,
   "jobs": [
     {
       "id": "remoteok_1139530",
@@ -37,7 +37,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-26T00:00:04+00:00",
-      "fetched_at": "2026-12-31T13:36:32.155001",
+      "fetched_at": "2026-12-31T20:44:47.872154",
       "match_score": 68.38,
       "score_breakdown": {
         "semantic_similarity": 0.5801,
@@ -45,7 +45,7 @@
         "location_match": 15,
         "priority_keywords": 5
       },
-      "scored_at": "2026-12-31T13:36:52.387429"
+      "scored_at": "2026-12-31T20:45:10.301250"
     },
     {
       "id": "remoteok_1139576",
@@ -60,7 +60,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-29T16:00:04+00:00",
-      "fetched_at": "2026-12-31T13:36:32.154990",
+      "fetched_at": "2026-12-31T20:44:47.872139",
       "match_score": 46.46,
       "score_breakdown": {
         "semantic_similarity": 0.565,
@@ -68,53 +68,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-31T13:36:52.387344"
-    },
-    {
-      "id": "arbeitnow_senior-azure-data-engineer-databricks-221478",
-      "title": "Senior Azure Data Engineer (Databricks)",
-      "company": "capco",
-      "location": "",
-      "description": "&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;&lt;strong&gt;Senior Azure Data Engineer (Databricks)&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Location: Glasgow or Edinburgh (Hybrid) | Practice Area: Technology &amp;amp; Engineering | Type: Permanent&lt;/p&gt;\n&lt;p&gt;Successful candidates must be flexible to working 3 days per week on client site in Edinburgh or Glasgow&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Engineer advanced data solutions at scale in a world-class consulting environment&lt;/strong&gt;&lt;/p&gt",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-azure-data-engineer-databricks-221478",
-      "remote": false,
-      "tags": [
-        "Tech & Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1798710914,
-      "fetched_at": "2026-12-31T13:36:39.280422",
-      "match_score": 43.75,
-      "score_breakdown": {
-        "semantic_similarity": 0.4259,
-        "semantic_score": 28.75,
-        "location_match": 15,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-31T13:36:52.387923"
-    },
-    {
-      "id": "arbeitnow_senior-azure-data-engineer-databricks-44784",
-      "title": "Senior Azure Data Engineer (Databricks)",
-      "company": "capco",
-      "location": "",
-      "description": "&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;&lt;strong&gt;Senior Azure Data Engineer (Databricks)&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Location: Glasgow or Edinburgh (Hybrid) | Practice Area: Technology &amp;amp; Engineering | Type: Permanent&lt;/p&gt;\n&lt;p&gt;Successful candidates must be flexible to working 3 days per week on client site in Edinburgh or Glasgow&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Engineer advanced data solutions at scale in a world-class consulting environment&lt;/strong&gt;&lt;/p&gt",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-azure-data-engineer-databricks-44784",
-      "remote": false,
-      "tags": [
-        "Tech & Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1798710914,
-      "fetched_at": "2026-12-31T13:36:39.280447",
-      "match_score": 43.75,
-      "score_breakdown": {
-        "semantic_similarity": 0.4259,
-        "semantic_score": 28.75,
-        "location_match": 15,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-31T13:36:52.387940"
+      "scored_at": "2026-12-31T20:45:10.301104"
     },
     {
       "id": "remoteok_1139578",
@@ -147,7 +101,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-29T16:01:06+00:00",
-      "fetched_at": "2026-12-31T13:36:32.154971",
+      "fetched_at": "2026-12-31T20:44:47.872124",
       "match_score": 40.82,
       "score_breakdown": {
         "semantic_similarity": 0.4029,
@@ -155,122 +109,53 @@
         "location_match": 15,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-31T13:36:52.387310"
+      "scored_at": "2026-12-31T20:45:10.301062"
     },
     {
-      "id": "arbeitnow_software-engineer-london-73611",
-      "title": "Software Engineer",
-      "company": "Janestreet",
-      "location": "London",
-      "description": "&lt;div class=&quot;overview-content&quot;&gt;\n&lt;p&gt;&lt;/p&gt;\n&lt;h3&gt;About the Position&lt;/h3&gt;\n&lt;p&gt;We&#39;re always hiring software engineers for all of our offices. Technology is at the core of how we approach our work, and engineers are intimately involved in every area of the business.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;We are big believers in functional programming and use OCaml, a statically typed functional programming language, as our primary tool. More recently, Python has bec",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/software-engineer-london-73611",
+      "id": "arbeitnow_senior-machine-learning-engineer-ai-platform-berlin-berlin-50419",
+      "title": "Senior Machine Learning Engineer, AI Platform",
+      "company": "smartlyio",
+      "location": "Berlin, Berlin",
+      "description": "&lt;p&gt;We are looking for a &lt;strong&gt;Senior&lt;/strong&gt; &lt;strong&gt;Machine Learning Engineer&lt;/strong&gt; to join the &lt;strong&gt;AI Platform Team&lt;/strong&gt; at Smartly! Our team works on helping marketers make the most of their ad creatives (images, video, text) and campaigns (product and performance data). We build and experiment with AI-based solutions across the media and creative workflows.You will have the opportunity to take ownership of and work on high impact projec",
+      "url": "https://www.arbeitnow.com/jobs/companies/smartlyio/senior-machine-learning-engineer-ai-platform-berlin-berlin-50419",
       "remote": false,
       "tags": [
-        "Software Engineering"
+        "Research & Development"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1798710916,
-      "fetched_at": "2026-12-31T13:36:39.280213",
-      "match_score": 36.81,
+      "posted_at": 1798743328,
+      "fetched_at": "2026-12-31T20:44:54.935811",
+      "match_score": 32.31,
       "score_breakdown": {
-        "semantic_similarity": 0.4499,
-        "semantic_score": 31.81,
-        "location_match": 0,
-        "priority_keywords": 5
-      },
-      "scored_at": "2026-12-31T13:36:52.387792"
-    },
-    {
-      "id": "arbeitnow_front-end-software-engineer-london-401275",
-      "title": "Front End Software Engineer",
-      "company": "Janestreet",
-      "location": "London",
-      "description": "&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;We\u2019re looking for a software engineer who is passionate about front-end development, user-interface design, and typed functional programming. You would take part in the design and implementation of our next-generation of browser-based tools for operating our trading infrastructure.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;We\u2019re building for expert users, which means we want to maintain a high UX bar, ",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/front-end-software-engineer-london-401275",
-      "remote": false,
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1798710916,
-      "fetched_at": "2026-12-31T13:36:39.280316",
-      "match_score": 32.34,
-      "score_breakdown": {
-        "semantic_similarity": 0.4541,
-        "semantic_score": 32.34,
+        "semantic_similarity": 0.4539,
+        "semantic_score": 32.31,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-31T13:36:52.387882"
+      "scored_at": "2026-12-31T20:45:10.301437"
     },
     {
-      "id": "arbeitnow_network-security-engineer-london-225708",
-      "title": "Network Security Engineer",
-      "company": "Janestreet",
-      "location": "London",
-      "description": "&lt;h3&gt;About the Position&lt;/h3&gt;\n&lt;p&gt;We are looking for an experienced Network Engineer to join our Network Security team to help us to run, scale and continuously improve our network security infrastructure through hands-on operations, design, and implementation. The ideal candidate would have strong networking fundamentals and experience with security appliances such as firewalls and proxy to join our Network Security team.&lt;/p&gt;\n&lt;p&gt;Jane Street\u2019s numerous distributed syst",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/network-security-engineer-london-225708",
+      "id": "arbeitnow_senior-site-reliability-engineer-berlin-353492",
+      "title": "Senior Site Reliability Engineer (x/f/m)",
+      "company": "Doctolib",
+      "location": "Berlin",
+      "description": "<h2><strong>Your Impact</strong></h2><p style=\"min-height:1.5em\">We are looking for a <strong>Senior Site Reliability Engineer</strong> to join our SRE team dedicated to platform reliability within Platform Engineering.</p><p style=\"min-height:1.5em\">Your mission will be to ensure Doctolib's platform remains reliable, scalable, and resilient at a European scale across infrastructure, observability, and cross-cutting reliability initiatives. You will work within a team driving reliability standar",
+      "url": "https://www.arbeitnow.com/jobs/companies/doctolib/senior-site-reliability-engineer-berlin-353492",
       "remote": false,
       "tags": [
-        "Network Engineering"
+        "Engineering"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1798710916,
-      "fetched_at": "2026-12-31T13:36:39.280239",
-      "match_score": 31.28,
+      "posted_at": 1798742413,
+      "fetched_at": "2026-12-31T20:44:54.936514",
+      "match_score": 28.88,
       "score_breakdown": {
-        "semantic_similarity": 0.4457,
-        "semantic_score": 31.28,
+        "semantic_similarity": 0.4269,
+        "semantic_score": 28.88,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-31T13:36:52.387817"
-    },
-    {
-      "id": "arbeitnow_senior-android-developer-germany-232179",
-      "title": "(Senior) Android Developer (m/f/d)",
-      "company": "Jobgether",
-      "location": "Germany",
-      "description": "<div>\n<p><strong>This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a (Senior) Android Developer (m/f/d) based in Germany.</strong></p>\n<p>As an Android Developer, you will help shape and enhance a leading digital marketplace by building intuitive, high-performance mobile experiences for millions of users. You will join a collaborative Buyer Experience team focused on improving customer loyalty and encouraging long-term",
-      "url": "https://www.arbeitnow.com/jobs/companies/jobgether/senior-android-developer-germany-232179",
-      "remote": false,
-      "tags": [
-        "IT"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1798709231,
-      "fetched_at": "2026-12-31T13:36:39.278355",
-      "match_score": 31.15,
-      "score_breakdown": {
-        "semantic_similarity": 0.4447,
-        "semantic_score": 31.15,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-31T13:36:52.387586"
-    },
-    {
-      "id": "arbeitnow_linux-engineering-manager-london-230555",
-      "title": "Linux Engineering Manager",
-      "company": "Janestreet",
-      "location": "London",
-      "description": "&lt;h3&gt;About the Position&lt;/h3&gt;\n&lt;p&gt;We are seeking a leader for our growing team of Linux Engineers.&lt;/p&gt;\n&lt;p&gt;Members of this group, managers and individual contributors alike, are hard-working Systems Engineers, Administrators, and Programmers, tasked with maintaining and improving the platform that powers Jane Street&#39;s production trading systems. (Find out more about the Linux Engineer role &lt;a href=&quot;https://www.janestreet.com/join-jane-street/position/5372886",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/linux-engineering-manager-london-230555",
-      "remote": false,
-      "tags": [
-        "IT and Systems Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1798710916,
-      "fetched_at": "2026-12-31T13:36:39.280302",
-      "match_score": 30.89,
-      "score_breakdown": {
-        "semantic_similarity": 0.4427,
-        "semantic_score": 30.89,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-31T13:36:52.387857"
+      "scored_at": "2026-12-31T20:45:10.301491"
     },
     {
       "id": "remoteok_1139558",
@@ -285,7 +170,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-28T19:00:18+00:00",
-      "fetched_at": "2026-12-31T13:36:32.154995",
+      "fetched_at": "2026-12-31T20:44:47.872147",
       "match_score": 28.79,
       "score_breakdown": {
         "semantic_similarity": 0.4262,
@@ -293,212 +178,168 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-31T13:36:52.387402"
+      "scored_at": "2026-12-31T20:45:10.301182"
     },
     {
-      "id": "arbeitnow_senior-security-engineer-detection-response-europe-330601",
-      "title": "Senior Security Engineer - Detection & Response (m/f/x)",
-      "company": "FINN",
-      "location": "Europe",
-      "description": "<div>\n<h3><span style=\"font-size: 18px;\"><strong>Your Role</strong></span></h3>\n</div>\n<p>As a Senior Security Engineer, you will own how we detect, hunt for, and respond to threats across our cloud, SaaS, and application landscape, with a focus on protecting customer data. You will build out our detection and response capabilities, turning what you learn from hunts and incidents into better visibility and stronger preventive controls. You will also work closely with engineering teams to embed s",
-      "url": "https://www.arbeitnow.com/jobs/companies/finn/senior-security-engineer-detection-response-europe-330601",
+      "id": "arbeitnow_software-engineering-intern-fullstack-paris-levallois-perret-421587",
+      "title": "Software Engineering Intern - Fullstack (x/f/m) - Paris",
+      "company": "Doctolib",
+      "location": "Paris",
+      "description": "<h1><strong>Software Engineering Intern - Fullstack (x/f/m)</strong></h1><h2><strong>Set a new pulse for healthcare!</strong></h2><p style=\"min-height:1.5em\">We are looking for a <strong>Software Engineering Intern</strong> to join the <strong>Engineering</strong> team.</p><p style=\"min-height:1.5em\">Your mission will be to build innovative products and features that improve the daily lives of care teams and patients. You will work in a feature team developing solutions that directly impact heal",
+      "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/software-engineering-intern-fullstack-paris-levallois-perret-421587",
       "remote": false,
-      "tags": [
-        "Tech"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1798664861,
-      "fetched_at": "2026-12-31T13:36:39.279811",
-      "match_score": 26.65,
-      "score_breakdown": {
-        "semantic_similarity": 0.4094,
-        "semantic_score": 26.65,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-31T13:36:52.387716"
-    },
-    {
-      "id": "arbeitnow_market-data-specialist-metadata-london-42418",
-      "title": "Market Data Specialist, Metadata",
-      "company": "Janestreet",
-      "location": "London",
-      "description": "&lt;h3&gt;About the Position&lt;/h3&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;We\u2019re looking for a Market Data Specialist to join our Metadata team, working on improving and supporting our internal golden copy Security Master and Corporate Action Management systems. You\u2019ll be responsible for configuring our systems to improve data quality, helping with data cleaning and validation, solving support issues for internal clients, and interfacing with our data providers.&lt;/span&gt",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/market-data-specialist-metadata-london-42418",
-      "remote": false,
-      "tags": [
-        "Software Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1798710916,
-      "fetched_at": "2026-12-31T13:36:40.382480",
-      "match_score": 26.24,
-      "score_breakdown": {
-        "semantic_similarity": 0.4062,
-        "semantic_score": 26.24,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-31T13:36:52.388321"
-    },
-    {
-      "id": "arbeitnow_remote-devex-engineering-manager-406714",
-      "title": "DevEx Engineering Manager",
-      "company": "prolific",
-      "location": "Remote",
-      "description": "&lt;h2 style=&quot;text-align: center;&quot;&gt;&lt;strong&gt;DevEx Engineering Manager&amp;nbsp;&lt;/strong&gt;&lt;/h2&gt;\n&lt;p style=&quot;text-align: center;&quot;&gt;Engineering&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;&amp;nbsp;&lt;/em&gt;&lt;/p&gt;\n&lt;p style=&quot;text-align: center;&quot;&gt;&lt;em&gt;&amp;nbsp;Prolific&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;Prolific is not just another player in the AI space \u2013 we are the architects of the human data infrastructure that&#39;s reshaping the landscape of AI ",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/prolific/remote-devex-engineering-manager-406714",
-      "remote": true,
       "tags": [
         "Engineering"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1798710917,
-      "fetched_at": "2026-12-31T13:36:39.280197",
-      "match_score": 24.35,
+      "posted_at": 1798742413,
+      "fetched_at": "2026-12-31T20:44:54.942565",
+      "match_score": 27.63,
       "score_breakdown": {
-        "semantic_similarity": 0.2735,
-        "semantic_score": 9.35,
-        "location_match": 15,
+        "semantic_similarity": 0.4171,
+        "semantic_score": 27.63,
+        "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-31T13:36:52.387770"
+      "scored_at": "2026-12-31T20:45:10.301892"
     },
     {
-      "id": "arbeitnow_cybersecurity-engineer-threat-modelling-london-39265",
-      "title": "Cybersecurity Engineer - Threat Modelling",
-      "company": "Janestreet",
-      "location": "London",
-      "description": "&lt;h3&gt;About the Position&lt;/h3&gt;\n&lt;p&gt;We&#39;re looking for a hands-on Cybersecurity Engineer to join our Cybersecurity team to strengthen the security posture of our applications, data, infrastructure, and processes.&lt;/p&gt;\n&lt;p&gt;The role combines both hands-on technical expertise to uncover and remediate vulnerabilities and people skills to partner with various teams across the firm, guide teams to analyze the security implications of design decisions and guide them to build s",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/cybersecurity-engineer-threat-modelling-london-39265",
+      "id": "arbeitnow_senior-agents-platform-engineer-levallois-perret-295335",
+      "title": "Senior Agents Platform Engineer (x/f/m)",
+      "company": "Doctolib",
+      "location": "Paris",
+      "description": "<h2><strong>Set a new pulse for healthcare!</strong></h2><p style=\"min-height:1.5em\">We are looking for a <strong>Senior Agents Platform Engineer</strong> to join the <strong>ML Platform (TIGER)</strong> team in <strong>AI &amp; Machine Learning</strong>.</p><p style=\"min-height:1.5em\">Your mission will be to build the platform that lets every feature team at Doctolib declare an agent once \u2014 and get a production-grade, secure, and compliant AI agent by default. You will work on the foundational ",
+      "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/senior-agents-platform-engineer-levallois-perret-295335",
       "remote": false,
       "tags": [
-        "Cybersecurity"
+        "Engineering"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1798710916,
-      "fetched_at": "2026-12-31T13:36:39.280349",
-      "match_score": 24.21,
+      "posted_at": 1798742413,
+      "fetched_at": "2026-12-31T20:44:54.942488",
+      "match_score": 26.99,
       "score_breakdown": {
-        "semantic_similarity": 0.3902,
-        "semantic_score": 24.21,
+        "semantic_similarity": 0.412,
+        "semantic_score": 26.99,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-31T13:36:52.387902"
+      "scored_at": "2026-12-31T20:45:10.301865"
     },
     {
-      "id": "arbeitnow_applied-ai-engineer-large-enterprise-munich-112062",
-      "title": "Applied AI Engineer, Large Enterprise",
-      "company": "OpenAI",
-      "location": "Munich, Germany",
-      "description": "<p style=\"min-height:1.5em\"><strong>About the Team</strong></p><p style=\"min-height:1.5em\">OpenAI\u2019s Applied AI Engineering team helps organizations turn frontier AI capabilities into safe, reliable, and high-impact production systems. We work with customer executives, product and engineering teams, security leaders, and transformation teams to identify valuable opportunities, accelerate technical implementation, and scale what works.</p><p style=\"min-height:1.5em\">Production-ready deployments ar",
-      "url": "https://www.arbeitnow.com/jobs/companies/openai/applied-ai-engineer-large-enterprise-munich-112062",
+      "id": "arbeitnow_python-software-engineer-product-team-utrecht-262086",
+      "title": "Python Software Engineer - Product team",
+      "company": "Channable",
+      "location": "Utrecht, Utrecht, Netherlands",
+      "description": "<h4><span style=\"color:#121317\">What\u2019s in it for you (to start with):</span></h4><ul><li><p><span style=\"color:#000000\">Gross monthly salary ranging from \u20ac 3.600 to \u20ac 4.600 based on a 40-hour work week. This salary range reflects our career framework. Your final role level will be determined throughout the recruitment process, based on alignment with this framework.</span></p></li><li><p><span style=\"color:#000000\">8% holiday allowance - 8% of your yearly salary, which is paid together with your",
+      "url": "https://www.arbeitnow.nl/jobs/companies/channable/python-software-engineer-product-team-utrecht-262086",
       "remote": false,
       "tags": [
-        "Go To Market"
+        "Engineering"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1798699217,
-      "fetched_at": "2026-12-31T13:36:39.278614",
-      "match_score": 24.2,
+      "posted_at": 1798731089,
+      "fetched_at": "2026-12-31T20:44:54.945423",
+      "match_score": 25.96,
       "score_breakdown": {
-        "semantic_similarity": 0.3901,
-        "semantic_score": 24.2,
+        "semantic_similarity": 0.3646,
+        "semantic_score": 20.96,
         "location_match": 0,
-        "priority_keywords": 0
+        "priority_keywords": 5
       },
-      "scored_at": "2026-12-31T13:36:52.387616"
+      "scored_at": "2026-12-31T20:45:10.302202"
     },
     {
-      "id": "arbeitnow_machine-learning-research-engineer-london-163466",
-      "title": "Machine Learning Research Engineer",
-      "company": "Janestreet",
-      "location": "London",
-      "description": "&lt;p&gt;We are looking for a Research Engineer with robust experience in machine learning and strong mathematical foundations to join our growing ML team and to help drive the direction of our ML platform.&lt;/p&gt;\n&lt;p&gt;&lt;a href=&quot;https://www.janestreet.com/join-jane-street/machine-learning/&quot;&gt;Machine learning &lt;/a&gt;is a critical pillar of Jane Street&#39;s global business. Our ever-evolving trading environment serves as a unique, rapid-feedback platform for ML experimenta",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/machine-learning-research-engineer-london-163466",
-      "remote": false,
-      "tags": [
-        "Machine Learning"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1798710916,
-      "fetched_at": "2026-12-31T13:36:39.280287",
-      "match_score": 23.67,
-      "score_breakdown": {
-        "semantic_similarity": 0.3859,
-        "semantic_score": 23.67,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-31T13:36:52.387838"
-    },
-    {
-      "id": "arbeitnow_software-engineer-backend-bi-platform-london-138054",
-      "title": "Software Engineer, Backend (BI Platform)",
-      "company": "Deliveroo ",
-      "location": "London, England, United Kingdom",
-      "description": "<div class=\"content-intro\"><p><strong>Our Global Structure</strong></p>\n<p><br>Deliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt. Together, we're unlocking new possibilities as one global team.</p></div><p>Join us in our mission to transform the way people shop and eat, where impact, innovation and growth drive everything we do. Our Engi",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/software-engineer-backend-bi-platform-london-138054",
-      "remote": false,
-      "tags": [],
-      "source": "Arbeitnow",
-      "posted_at": 1798706728,
-      "fetched_at": "2026-12-31T13:36:39.281098",
-      "match_score": 23.53,
-      "score_breakdown": {
-        "semantic_similarity": 0.3849,
-        "semantic_score": 23.53,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-31T13:36:52.388110"
-    },
-    {
-      "id": "arbeitnow_salesforce-engineering-manager-paris-262145",
-      "title": "Salesforce Engineering Manager",
-      "company": "Pennylane SAS",
-      "location": "All France (remote)",
-      "description": "<p style=\"min-height:1.5em\">Pennylane is building the financial OS (Operating System) for European SMEs. A single source of truth for financial data, used on one side by entrepreneurs to run their business (invoicing and getting paid, paying suppliers and expense management, piloting cash and profitability) and on the other side by their accountant for bookkeeping and fiscal declarations.</p><p style=\"min-height:1.5em\">Saving time to all entrepreneurs and accountants, helping them to make the ri",
-      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/salesforce-engineering-manager-paris-262145",
+      "id": "arbeitnow_software-engineer-munich-301659",
+      "title": "Software Engineer (f/m/d)",
+      "company": "Manex AI GmbH",
+      "location": "Munich",
+      "description": "<h1>Who we are</h1><p style=\"min-height:1.5em\">Manufacturing runs on fragmented data: machines, sensors, and decade-old systems that don't speak to each other. Data sits in departmental silos, knowledge lives in people's heads, and AI can not unfold its potential in point solutions that don\u2019t deliver. At Manex AI, we build that missing layer with our platform: It handles manufacturing data at scale, models the factory ontology and builds agentic applications that reason and act across it.</p><p ",
+      "url": "https://www.arbeitnow.com/jobs/companies/manex-ai-gmbh/software-engineer-munich-301659",
       "remote": false,
       "tags": [
         "Tech"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1798688420,
-      "fetched_at": "2026-12-31T13:36:39.282655",
-      "match_score": 22.81,
+      "posted_at": 1798731614,
+      "fetched_at": "2026-12-31T20:44:54.938077",
+      "match_score": 25.39,
       "score_breakdown": {
-        "semantic_similarity": 0.2614,
-        "semantic_score": 7.81,
-        "location_match": 15,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-31T13:36:52.388241"
-    },
-    {
-      "id": "arbeitnow_founding-software-engineer-data-science-and-agentic-workflows-stuttgart-400153",
-      "title": "Founding Software Engineer -Data Science and Agentic Workflows",
-      "company": "Z3 Industries GmbH",
-      "location": "Stuttgart",
-      "description": "<h2>Data Science and Agentic Workflows</h2><h2>Location</h2><ul><li>Near Stuttgart</li></ul><h2>Work mode</h2><ul><li>Mostly on site</li></ul><h2>Start</h2><ul><li>As soon as possible</li></ul><h2>00 \u00b7 About Z3</h2><p>Z3 Industries builds an autonomous robotics factory for high-mix, low-volume (HMLV) production. A customer sends us a CAD file, and we deliver the assembled product, even in batches of one.</p><p>Our robots assemble new products without per-product teach-in or training. AI agents p",
-      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-software-engineer-data-science-and-agentic-workflows-stuttgart-400153",
-      "remote": false,
-      "tags": [
-        "Data Scientist"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1798651851,
-      "fetched_at": "2026-12-31T13:36:39.280035",
-      "match_score": 18.93,
-      "score_breakdown": {
-        "semantic_similarity": 0.3488,
-        "semantic_score": 18.93,
+        "semantic_similarity": 0.3995,
+        "semantic_score": 25.39,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-31T13:36:52.387747"
+      "scored_at": "2026-12-31T20:45:10.301670"
+    },
+    {
+      "id": "arbeitnow_ai-engineer-woerden-361077",
+      "title": "AI Engineer",
+      "company": "CCS Connects",
+      "location": "Woerden, Utrecht, Nederland",
+      "description": "<p class=\"Paragraph SCXW138027801 BCX8\"><strong>Your mission</strong></p><p><span style=\"color:#000000\">At CCS, you'll help shape how AI changes our company and the insurance software we deliver. You'll join the AmplifAI team, as an R&amp;D team working alongside our AI Lead on the company-wide AI transformation. You'll explore which AI developments matter for us, both in how we work internally and in the capabilities we offer our clients, and bring the promising initiatives to the next level. Y",
+      "url": "https://www.arbeitnow.nl/jobs/companies/ccs-connects/ai-engineer-woerden-361077",
+      "remote": false,
+      "tags": [
+        "Development"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1798731094,
+      "fetched_at": "2026-12-31T20:44:54.945420",
+      "match_score": 25.27,
+      "score_breakdown": {
+        "semantic_similarity": 0.3986,
+        "semantic_score": 25.27,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-31T20:45:10.302169"
+    },
+    {
+      "id": "arbeitnow_staff-site-reliability-engineer-berlin-404083",
+      "title": "Staff Site Reliability Engineer (x/f/m)",
+      "company": "Doctolib",
+      "location": "Berlin",
+      "description": "<h3><strong>Your Impact</strong></h3><p style=\"min-height:1.5em\">We are looking for a <strong>Staff Site Reliability Engineer</strong> to join our SRE team dedicated to platform reliability within Platform Engineering.</p><p style=\"min-height:1.5em\">Your mission will be to act as a technical leader driving Doctolib's reliability and scalability at a European scale, ensuring our platform remains reliable, debuggable, and resilient across infrastructure, observability, and cross-cutting reliabilit",
+      "url": "https://www.arbeitnow.com/jobs/companies/doctolib/staff-site-reliability-engineer-berlin-404083",
+      "remote": false,
+      "tags": [
+        "Engineering"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1798742413,
+      "fetched_at": "2026-12-31T20:44:54.936451",
+      "match_score": 22.81,
+      "score_breakdown": {
+        "semantic_similarity": 0.3793,
+        "semantic_score": 22.81,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-31T20:45:10.301466"
+    },
+    {
+      "id": "arbeitnow_senior-software-engineer-london-432806",
+      "title": "Senior Software Engineer",
+      "company": "Snyk",
+      "location": "United Kingdom - London Local",
+      "description": "<h2><strong>Unleash AI Innovators, Securely</strong></h2><p style=\"min-height:1.5em\">Software is being rewritten in real time. AI agents are starting to write more code than humans do, at a speed no security team has ever had to match, and that single shift is opening up the biggest opportunity our industry has seen in a decade. We're not bracing for it, we're building the company that owns it.</p><p style=\"min-height:1.5em\">Snyk is building the next generation security platform where security i",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/snyk/senior-software-engineer-london-432806",
+      "remote": false,
+      "tags": [
+        "R&D"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1798742414,
+      "fetched_at": "2026-12-31T20:44:54.941271",
+      "match_score": 18.58,
+      "score_breakdown": {
+        "semantic_similarity": 0.346,
+        "semantic_score": 18.58,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-31T20:45:10.301746"
     },
     {
       "id": "remoteok_1139573",
@@ -513,7 +354,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-29T15:15:03+00:00",
-      "fetched_at": "2026-12-31T13:36:32.154992",
+      "fetched_at": "2026-12-31T20:44:47.872142",
       "match_score": 18.32,
       "score_breakdown": {
         "semantic_similarity": 0.3439,
@@ -521,53 +362,235 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-31T13:36:52.387377"
+      "scored_at": "2026-12-31T20:45:10.301148"
     },
     {
-      "id": "arbeitnow_remote-vp-of-global-channels-375622",
-      "title": "VP of Global Channels",
-      "company": "Artemis",
-      "location": "Remote",
-      "description": "<p style=\"min-height:1.5em\">Artemis is building the future of AI-driven cybersecurity, helping companies defend themselves effectively in an era where AI is fighting AI on the cyber battlefield.</p><p style=\"min-height:1.5em\">Our platform brings a new approach to the $100B security operations market, building a live model of each customer\u2019s environment and using AI agents to detect, investigate, hunt, and respond to threats at machine speed. Just one year after our founding, Artemis is one of th",
-      "url": "https://www.arbeitnow.com/jobs/companies/artemis/remote-vp-of-global-channels-375622",
-      "remote": true,
-      "tags": [
-        "GTM"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1798677614,
-      "fetched_at": "2026-12-31T13:36:39.279318",
-      "match_score": 18.17,
-      "score_breakdown": {
-        "semantic_similarity": 0.2249,
-        "semantic_score": 3.17,
-        "location_match": 15,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-31T13:36:52.387666"
-    },
-    {
-      "id": "arbeitnow_software-machine-learning-engineer-london-496860",
-      "title": "Software / Machine Learning Engineer",
-      "company": "Prima",
-      "location": "London",
-      "description": "<p><span style=\"font-size: 16px; color: #000000;\">Are you looking for a new challenge?</span></p>\n<p><span style=\"font-size: 16px; color: #000000;\">Fancy helping us shape the future of motor insurance?</span></p>\n<p><span style=\"font-size: 16px; color: #000000;\">Prima could be the place for you.&nbsp;</span></p>\n<p><span style=\"font-size: 16px; color: #000000;\">Since 2015, we\u2019ve been using our love of data and tech to rethink motor insurance and bring drivers a great experience at a great price.",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/prima/software-machine-learning-engineer-london-496860",
+      "id": "arbeitnow_ai-strategy-engineering-expert-pool-zug-zurich-luzern-bern-187215",
+      "title": "AI Strategy & Engineering Expert-Pool",
+      "company": "QuBit Consulting & Solutions AG",
+      "location": "Zug/Z\u00fcrich/Luzern/Bern, Zug, Schweiz",
+      "description": "<p>Wir bauen ein starkes <strong>Netzwerk und Ecosystem aus f\u00fchrenden AI- und Tech-Experten</strong> auf, um f\u00fcr anstehende und zuk\u00fcnftige Kundenprojekte (upcoming Projects) bestens aufgestellt zu sein.</p><p>Dieser Talent-Pool dient als zentrale Anlaufstelle f\u00fcr herausragende Experten aus dem gesamten Spektrum der K\u00fcnstlichen Intelligenz. Egal ob dein Schwerpunkt auf Custom LLMs, agentischen Systemen, klassischem Machine Learning, moderner Cloud-Infrastruktur oder der strategischen Governance l",
+      "url": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/ai-strategy-engineering-expert-pool-zug-zurich-luzern-bern-187215",
       "remote": false,
-      "tags": [
-        "Engineering"
-      ],
+      "tags": [],
       "source": "Arbeitnow",
-      "posted_at": 1798709227,
-      "fetched_at": "2026-12-31T13:36:39.281018",
-      "match_score": 17.01,
+      "posted_at": 1798741895,
+      "fetched_at": "2026-12-31T20:44:54.944108",
+      "match_score": 17.8,
       "score_breakdown": {
-        "semantic_similarity": 0.3337,
-        "semantic_score": 17.01,
+        "semantic_similarity": 0.3398,
+        "semantic_score": 17.8,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-31T13:36:52.388055"
+      "scored_at": "2026-12-31T20:45:10.302077"
+    },
+    {
+      "id": "arbeitnow_staff-software-engineer-tools-systems-308436",
+      "title": "Staff Software Engineer, Tools & Systems",
+      "company": "mozilla",
+      "location": "",
+      "description": "&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt;\n&lt;div&gt;\n&lt;p&gt;&lt;strong&gt;Why Mozilla?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month,",
+      "url": "https://www.arbeitnow.com/jobs/companies/mozilla/staff-software-engineer-tools-systems-308436",
+      "remote": false,
+      "tags": [
+        "Firefox"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1798743330,
+      "fetched_at": "2026-12-31T20:44:54.935743",
+      "match_score": 15.0,
+      "score_breakdown": {
+        "semantic_similarity": 0.1548,
+        "semantic_score": 0.0,
+        "location_match": 15,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-31T20:45:10.301383"
+    },
+    {
+      "id": "arbeitnow_senior-software-engineer-privacy-386548",
+      "title": "Senior Software Engineer, Privacy",
+      "company": "mozilla",
+      "location": "",
+      "description": "&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt;\n&lt;div&gt;\n&lt;p&gt;&lt;strong&gt;Why Mozilla?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month,",
+      "url": "https://www.arbeitnow.com/jobs/companies/mozilla/senior-software-engineer-privacy-386548",
+      "remote": false,
+      "tags": [
+        "Firefox"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1798743330,
+      "fetched_at": "2026-12-31T20:44:54.935755",
+      "match_score": 15.0,
+      "score_breakdown": {
+        "semantic_similarity": 0.13,
+        "semantic_score": 0.0,
+        "location_match": 15,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-31T20:45:10.301409"
+    },
+    {
+      "id": "arbeitnow_remote-senior-backend-engineer-iot-all-genders-473837",
+      "title": "Senior Backend Engineer - IoT (all genders)",
+      "company": "Tonies",
+      "location": "Germany - Remote",
+      "description": "<p style=\"min-height:1.5em\">tonies is the world\u2019s leading interactive audio platform for children, with over 12 million Tonieboxes and 165 million Tonies sold globally. Our intuitive, screen-free system empowers children to learn and play independently in a safe and engaging way.</p><p style=\"min-height:1.5em\">With a presence in over 100 countries and a diverse portfolio of ~1,500 Tonies across multiple languages, we continue to redefine how children experience storytelling and learning. Since o",
+      "url": "https://www.arbeitnow.com/jobs/companies/tonies/remote-senior-backend-engineer-iot-all-genders-473837",
+      "remote": false,
+      "tags": [
+        "CXO"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1798742411,
+      "fetched_at": "2026-12-31T20:44:54.937556",
+      "match_score": 15.0,
+      "score_breakdown": {
+        "semantic_similarity": 0.1419,
+        "semantic_score": 0.0,
+        "location_match": 15,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-31T20:45:10.301559"
+    },
+    {
+      "id": "arbeitnow_staff-software-engineer-tools-systems-495022",
+      "title": "Staff Software Engineer, Tools & Systems",
+      "company": "mozilla",
+      "location": "",
+      "description": "&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt;\n&lt;div&gt;\n&lt;p&gt;&lt;strong&gt;Why Mozilla?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month,",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/mozilla/staff-software-engineer-tools-systems-495022",
+      "remote": false,
+      "tags": [
+        "Firefox"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1798743330,
+      "fetched_at": "2026-12-31T20:44:54.940940",
+      "match_score": 15.0,
+      "score_breakdown": {
+        "semantic_similarity": 0.1548,
+        "semantic_score": 0.0,
+        "location_match": 15,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-31T20:45:10.301695"
+    },
+    {
+      "id": "arbeitnow_senior-software-engineer-privacy-38639",
+      "title": "Senior Software Engineer, Privacy",
+      "company": "mozilla",
+      "location": "",
+      "description": "&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt;\n&lt;div&gt;\n&lt;p&gt;&lt;strong&gt;Why Mozilla?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month,",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/mozilla/senior-software-engineer-privacy-38639",
+      "remote": false,
+      "tags": [
+        "Firefox"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1798743330,
+      "fetched_at": "2026-12-31T20:44:54.940945",
+      "match_score": 15.0,
+      "score_breakdown": {
+        "semantic_similarity": 0.13,
+        "semantic_score": 0.0,
+        "location_match": 15,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-31T20:45:10.301718"
+    },
+    {
+      "id": "arbeitnow_staff-software-engineer-tools-systems-13922",
+      "title": "Staff Software Engineer, Tools & Systems",
+      "company": "mozilla",
+      "location": "",
+      "description": "&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt;\n&lt;div&gt;\n&lt;p&gt;&lt;strong&gt;Why Mozilla?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month,",
+      "url": "https://www.arbeitnow.fr/jobs/companies/mozilla/staff-software-engineer-tools-systems-13922",
+      "remote": false,
+      "tags": [
+        "Firefox"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1798743330,
+      "fetched_at": "2026-12-31T20:44:54.942139",
+      "match_score": 15.0,
+      "score_breakdown": {
+        "semantic_similarity": 0.1548,
+        "semantic_score": 0.0,
+        "location_match": 15,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-31T20:45:10.301808"
+    },
+    {
+      "id": "arbeitnow_senior-software-engineer-privacy-262058",
+      "title": "Senior Software Engineer, Privacy",
+      "company": "mozilla",
+      "location": "",
+      "description": "&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt;\n&lt;div&gt;\n&lt;p&gt;&lt;strong&gt;Why Mozilla?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month,",
+      "url": "https://www.arbeitnow.fr/jobs/companies/mozilla/senior-software-engineer-privacy-262058",
+      "remote": false,
+      "tags": [
+        "Firefox"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1798743330,
+      "fetched_at": "2026-12-31T20:44:54.942142",
+      "match_score": 15.0,
+      "score_breakdown": {
+        "semantic_similarity": 0.13,
+        "semantic_score": 0.0,
+        "location_match": 15,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-31T20:45:10.301830"
+    },
+    {
+      "id": "arbeitnow_staff-software-engineer-tools-systems-143009",
+      "title": "Staff Software Engineer, Tools & Systems",
+      "company": "mozilla",
+      "location": "",
+      "description": "&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt;\n&lt;div&gt;\n&lt;p&gt;&lt;strong&gt;Why Mozilla?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month,",
+      "url": "https://www.arbeitnow.nl/jobs/companies/mozilla/staff-software-engineer-tools-systems-143009",
+      "remote": false,
+      "tags": [
+        "Firefox"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1798743330,
+      "fetched_at": "2026-12-31T20:44:54.945067",
+      "match_score": 15.0,
+      "score_breakdown": {
+        "semantic_similarity": 0.1548,
+        "semantic_score": 0.0,
+        "location_match": 15,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-31T20:45:10.302120"
+    },
+    {
+      "id": "arbeitnow_senior-software-engineer-privacy-265840",
+      "title": "Senior Software Engineer, Privacy",
+      "company": "mozilla",
+      "location": "",
+      "description": "&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt;\n&lt;div&gt;\n&lt;p&gt;&lt;strong&gt;Why Mozilla?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month,",
+      "url": "https://www.arbeitnow.nl/jobs/companies/mozilla/senior-software-engineer-privacy-265840",
+      "remote": false,
+      "tags": [
+        "Firefox"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1798743330,
+      "fetched_at": "2026-12-31T20:44:54.945069",
+      "match_score": 15.0,
+      "score_breakdown": {
+        "semantic_similarity": 0.13,
+        "semantic_score": 0.0,
+        "location_match": 15,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-31T20:45:10.302143"
     },
     {
       "id": "arbeitnow_senior-talent-partner-tech-paris-160892",
@@ -582,7 +605,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1798710015,
-      "fetched_at": "2026-12-31T13:36:39.281413",
+      "fetched_at": "2026-12-31T20:44:54.943537",
       "match_score": 14.95,
       "score_breakdown": {
         "semantic_similarity": 0.3175,
@@ -590,76 +613,30 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-31T13:36:52.388133"
+      "scored_at": "2026-12-31T20:45:10.301951"
     },
     {
-      "id": "arbeitnow_machine-learning-engineering-manager-power-united-kingdom-491990",
-      "title": "Machine Learning Engineering Manager (Power)",
-      "company": "Kpler",
-      "location": "United Kingdom",
-      "description": "<div><span style=\"font-size: 16px;\">At Kpler, we are dedicated to helping our clients navigate complex markets with ease. By simplifying global trade information and providing valuable insights, we empower organisations to make informed decisions in commodities, energy, and maritime sectors. </span></div>\n<div>&nbsp;</div>\n<div><span style=\"font-size: 16px;\">Since our founding in 2014, we have focused on delivering top-tier intelligence through user-friendly platforms. Our team of over 850 exper",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/kpler/machine-learning-engineering-manager-power-united-kingdom-491990",
+      "id": "arbeitnow_software-developer-plm-net-c-gilching-411245",
+      "title": "Software Developer PLM (.NET / C#) (m/f/d)",
+      "company": "Quantum-Systems GmbH",
+      "location": "Gilching, Bayern, Germany",
+      "description": "<p>Join the team building and scaling <em>Sloth</em>, Quantum Systems' internal Product Lifecycle Management (PLM) platform.</p><p>As a Software Developer, you will help shape and develop business-critical applications that connect Engineering, Manufacturing, Supply Chain, and Product Management. You will contribute to the evolution of Sloth into a scalable enterprise platform while building internal expertise and long-term ownership for one of our most important business systems.<br><br></p><h4",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/software-developer-plm-net-c-gilching-411245",
       "remote": false,
       "tags": [
-        "Engineering Commodities"
+        "People & Finance"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1798709232,
-      "fetched_at": "2026-12-31T13:36:39.280960",
-      "match_score": 14.94,
+      "posted_at": 1798741892,
+      "fetched_at": "2026-12-31T20:44:56.084985",
+      "match_score": 14.49,
       "score_breakdown": {
-        "semantic_similarity": 0.3174,
-        "semantic_score": 14.94,
+        "semantic_similarity": 0.3139,
+        "semantic_score": 14.49,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-31T13:36:52.387999"
-    },
-    {
-      "id": "arbeitnow_software-data-engineer-london-161138",
-      "title": "Software/Data Engineer",
-      "company": "Prima",
-      "location": "London",
-      "description": "<p><span style=\"font-size: 16px; color: #000000;\">Are you looking for a new challenge?</span></p>\n<p><span style=\"font-size: 16px; color: #000000;\">Fancy helping us shape the future of motor insurance?</span></p>\n<p><span style=\"font-size: 16px; color: #000000;\">Prima could be the place for you.&nbsp;</span></p>\n<p><span style=\"font-size: 16px; color: #000000;\">Since 2015, we\u2019ve been using our love of data and tech to rethink motor insurance and bring drivers a great experience at a great price.",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/prima/software-data-engineer-london-161138",
-      "remote": false,
-      "tags": [
-        "Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1798709227,
-      "fetched_at": "2026-12-31T13:36:39.280996",
-      "match_score": 14.93,
-      "score_breakdown": {
-        "semantic_similarity": 0.3173,
-        "semantic_score": 14.93,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-31T13:36:52.388020"
-    },
-    {
-      "id": "arbeitnow_software-engineer-london-14237",
-      "title": "Software Engineer",
-      "company": "Prima",
-      "location": "London",
-      "description": "<p><span style=\"font-size: 16px; color: #000000;\">Are you looking for a new challenge?</span></p>\n<p><span style=\"font-size: 16px; color: #000000;\">Fancy helping us shape the future of motor insurance?</span></p>\n<p><span style=\"font-size: 16px; color: #000000;\">Prima could be the place for you.&nbsp;</span></p>\n<p><span style=\"font-size: 16px; color: #000000;\">Since 2015, we\u2019ve been using our love of data and tech to rethink motor insurance and bring drivers a great experience at a great price.",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/prima/software-engineer-london-14237",
-      "remote": false,
-      "tags": [
-        "Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1798709227,
-      "fetched_at": "2026-12-31T13:36:39.281000",
-      "match_score": 14.51,
-      "score_breakdown": {
-        "semantic_similarity": 0.314,
-        "semantic_score": 14.51,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-31T13:36:52.388038"
+      "scored_at": "2026-12-31T20:45:10.302256"
     },
     {
       "id": "arbeitnow_senior-backend-developer-geneva-479581",
@@ -674,7 +651,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1798677620,
-      "fetched_at": "2026-12-31T13:36:39.282975",
+      "fetched_at": "2026-12-31T20:44:54.944853",
       "match_score": 13.59,
       "score_breakdown": {
         "semantic_similarity": 0.3068,
@@ -682,53 +659,99 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-31T13:36:52.388255"
+      "scored_at": "2026-12-31T20:45:10.302096"
     },
     {
-      "id": "arbeitnow_data-software-engineer-london-427280",
-      "title": "Data Software Engineer",
-      "company": "Prima",
-      "location": "London",
-      "description": "<p><span style=\"font-size: 16px; color: #000000;\">Are you looking for a new challenge?</span></p>\n<p><span style=\"font-size: 16px; color: #000000;\">Fancy helping us shape the future of motor insurance?</span></p>\n<p><span style=\"font-size: 16px; color: #000000;\">Prima could be the place for you.&nbsp;</span></p>\n<p><span style=\"font-size: 16px; color: #000000;\">Since 2015, we\u2019ve been using our love of data and tech to rethink motor insurance and bring drivers a great experience at a great price.",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/prima/data-software-engineer-london-427280",
+      "id": "arbeitnow_embedded-linux-engineer-yocto-specialist-paris-371539",
+      "title": "Embedded Linux Engineer (Yocto Specialist)",
+      "company": "Genesis",
+      "location": "Paris",
+      "description": "<h2><strong>About Genesis</strong></h2><p style=\"min-height:1.5em\">Genesis is a physical AI lab and full-stack robotics company building general-purpose robots, with teams in Paris and the Bay Area. Our people have built some of the most widely used platforms in robotics research including the open-source Genesis simulator, pioneered generative simulation and led foundation-model work at some of the world's leading AI labs. We own the whole stack: hardware, embedded systems, simulation, data and",
+      "url": "https://www.arbeitnow.fr/jobs/companies/genesis/embedded-linux-engineer-yocto-specialist-paris-371539",
+      "remote": false,
+      "tags": [
+        "Robotics"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1798720817,
+      "fetched_at": "2026-12-31T20:44:54.943129",
+      "match_score": 13.4,
+      "score_breakdown": {
+        "semantic_similarity": 0.3053,
+        "semantic_score": 13.4,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-31T20:45:10.301920"
+    },
+    {
+      "id": "arbeitnow_senior-full-stack-developer-munich-bavaria-266570",
+      "title": "Senior Full Stack Developer (m/f/d)",
+      "company": "Agilerobotsse",
+      "location": "Munich, Bavaria",
+      "description": "&lt;p&gt;&lt;/p&gt;\n&lt;div class=&quot;TranslationField-module__fieldItem___g4pRX&quot;&gt;\n&lt;h4 class=&quot;TokenisedTypography-module__EzGiEkH0__v6-3-8 TranslationField-module__fieldItemName___Q0F_7&quot;&gt;About the role&lt;/h4&gt;\n&lt;div&gt;Agile Robots SE is a high-tech startup based in Munich. Our mission is to bridge the gap between AI and robotics by developing robotic systems that offer state-of-the-art full-body force sensitivity and world-leading vision intelligence. This unique ",
+      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-full-stack-developer-munich-bavaria-266570",
+      "remote": false,
+      "tags": [
+        "R&D Humanoids"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1798732527,
+      "fetched_at": "2026-12-31T20:44:54.937762",
+      "match_score": 12.62,
+      "score_breakdown": {
+        "semantic_similarity": 0.2599,
+        "semantic_score": 7.62,
+        "location_match": 0,
+        "priority_keywords": 5
+      },
+      "scored_at": "2026-12-31T20:45:10.301634"
+    },
+    {
+      "id": "arbeitnow_principal-software-engineer-real-time-voice-berlin-293723",
+      "title": "Principal Software Engineer - Real-Time Voice",
+      "company": "Parloa",
+      "location": "Berlin",
+      "description": "<h2>About Parloa</h2><p style=\"min-height:1.5em\">Parloa's mission is to make every customer conversation feel effortless for both customers and the companies serving them. As agentic AI accelerates, Parloans are shaping the foundation of a new era in customer experience, one where customer support is no longer transactions, but meaningful exchanges. It is not just a vision; Parloa has powered over ONE BILLION interactions between global enterprise brands and their customers, with companies like ",
+      "url": "https://www.arbeitnow.com/jobs/companies/parloa/principal-software-engineer-real-time-voice-berlin-293723",
       "remote": false,
       "tags": [
         "Engineering"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1798709227,
-      "fetched_at": "2026-12-31T13:36:39.281058",
-      "match_score": 12.59,
+      "posted_at": 1798742411,
+      "fetched_at": "2026-12-31T20:44:54.937311",
+      "match_score": 11.36,
       "score_breakdown": {
-        "semantic_similarity": 0.2989,
-        "semantic_score": 12.59,
+        "semantic_similarity": 0.2893,
+        "semantic_score": 11.36,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-31T13:36:52.388071"
+      "scored_at": "2026-12-31T20:45:10.301519"
     },
     {
-      "id": "arbeitnow_full-stack-tech-lead-den-haag-370521",
-      "title": "Full Stack Tech Lead",
-      "company": "LessonUp",
-      "location": "Den Haag, Zuid-Holland, Netherlands",
-      "description": "<p><strong><span style=\"color:#000000\">About LessonUp</span></strong></p><p class=\"p1\" style=\"text-align:start;\"><span style=\"color:#121317\">LessonUp is a leading platform and educational software-as-a-service (SaaS) for teachers. We equip teachers with a range of innovative tools and resources that help them to create engaging and effective learning experiences. Our mission is to empower teachers to create the most engaging, joyful, and effective learning moments. Our ambition is to support 1 m",
-      "url": "https://www.arbeitnow.nl/jobs/companies/lessonup/full-stack-tech-lead-den-haag-370521",
+      "id": "arbeitnow_sales-development-represantative-london-297054",
+      "title": "Sales Development Represantative",
+      "company": "Localstack",
+      "location": "United Kingdom",
+      "description": "<h1><strong>LocalStack - the Local Cloud Sandbox for Developers and AI Agents</strong></h1><p style=\"min-height:1.5em\">We are a fast-growing Series A startup building cutting-edge technology to revolutionize cloud development processes and support highly efficient dev&amp;test feedback loops. We\u2019ve closed our last $25mil round in Q4 2024, led by <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://www.notablecap.com/\">Notable Capital</a>, <a target=\"_blank\" rel=\"noopener noreferre",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/localstack/sales-development-represantative-london-297054",
       "remote": false,
       "tags": [
-        "Tech"
+        "Revenue"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1798666299,
-      "fetched_at": "2026-12-31T13:36:39.284227",
-      "match_score": 11.15,
+      "posted_at": 1798731614,
+      "fetched_at": "2026-12-31T20:44:56.088547",
+      "match_score": 10.42,
       "score_breakdown": {
-        "semantic_similarity": 0.2483,
-        "semantic_score": 6.15,
+        "semantic_similarity": 0.2819,
+        "semantic_score": 10.42,
         "location_match": 0,
-        "priority_keywords": 5
+        "priority_keywords": 0
       },
-      "scored_at": "2026-12-31T13:36:52.388297"
+      "scored_at": "2026-12-31T20:45:10.302289"
     },
     {
       "id": "arbeitnow_engineering-manager-backend-france-223065",
@@ -743,7 +766,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1798709230,
-      "fetched_at": "2026-12-31T13:36:39.281756",
+      "fetched_at": "2026-12-31T20:44:54.944036",
       "match_score": 10.39,
       "score_breakdown": {
         "semantic_similarity": 0.2816,
@@ -751,101 +774,30 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-31T13:36:52.388199"
+      "scored_at": "2026-12-31T20:45:10.302043"
     },
     {
-      "id": "arbeitnow_software-engineer-gpu-optimization-agents-paris-329982",
-      "title": "Software Engineer, GPU Optimization Agents",
-      "company": "Kog",
-      "location": "Paris, France",
-      "description": "<p style=\"min-height:1.5em\">Build the agents that will help us port and optimize the next generation of models on NVIDIA and AMD GPUs.</p><p style=\"min-height:1.5em\"></p><h2>About Kog</h2><p style=\"min-height:1.5em\">We want AI agents to work in real time. A coding agent reads code, proposes a fix, runs tests, and goes back to the model to decide what to do next. Every step waits for the previous one. Speeding up generation means the agent can get through that whole sequence faster.</p><p style=\"",
-      "url": "https://www.arbeitnow.fr/jobs/companies/kog/software-engineer-gpu-optimization-agents-paris-329982",
+      "id": "arbeitnow_operation-leader-data-ai-platform-paris-paris-villeneuve-dascq-nord-107521",
+      "title": "Operation Leader - Data & AI Platform",
+      "company": "Junior Data Scientist - Downstream Demand Forecast - Value Chain ...",
+      "location": "Paris, Paris; Villeneuve-d'Ascq, Nord",
+      "description": "&lt;h3&gt;&lt;strong&gt;Context&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;Artificial Intelligence is at the core of Decathlon\u2019s Mission and Vision 2035. Its use is rapidly accelerating across the company and represents major transformation opportunities: simplifying and standardizing everyday actions, optimizing and enhancing individual performance, and reinventing and transforming Decathlon\u2019s business activities. The company aims to frame AI-related practices to ensure that its use aligns with its cor",
+      "url": "https://www.arbeitnow.fr/jobs/companies/junior-data-scientist-downstream-demand-forecast-value-chain/operation-leader-data-ai-platform-paris-paris-villeneuve-dascq-nord-107521",
       "remote": false,
       "tags": [
-        "Engineering"
+        "Data"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1798688424,
-      "fetched_at": "2026-12-31T13:36:39.282474",
-      "match_score": 10.23,
+      "posted_at": 1798743338,
+      "fetched_at": "2026-12-31T20:44:54.941961",
+      "match_score": 8.13,
       "score_breakdown": {
-        "semantic_similarity": 0.2804,
-        "semantic_score": 10.23,
+        "semantic_similarity": 0.2639,
+        "semantic_score": 8.13,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-31T13:36:52.388221"
-    },
-    {
-      "id": "arbeitnow_data-engineer-london-419468",
-      "title": "Data Engineer",
-      "company": "Prima",
-      "location": "London",
-      "description": "<p><span style=\"font-size: 16px; color: #000000;\">Are you looking for a new challenge?</span></p>\n<p><span style=\"font-size: 16px; color: #000000;\">Fancy helping us shape the future of motor insurance?</span></p>\n<p><span style=\"font-size: 16px; color: #000000;\">Prima could be the place for you.&nbsp;</span></p>\n<p><span style=\"font-size: 16px; color: #000000;\">Since 2015, we\u2019ve been using our love of data and tech to rethink motor insurance and bring drivers a great experience at a great price.",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/prima/data-engineer-london-419468",
-      "remote": false,
-      "tags": [
-        "Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1798709227,
-      "fetched_at": "2026-12-31T13:36:39.281095",
-      "match_score": 9.92,
-      "score_breakdown": {
-        "semantic_similarity": 0.2779,
-        "semantic_score": 9.92,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-31T13:36:52.388088"
-    },
-    {
-      "id": "arbeitnow_remote-sps-software-engineer-industrieautomation-80-100-lenzburg-286179",
-      "title": "SPS-Software Engineer Industrieautomation 80-100% (m/w/x)",
-      "company": "Autexis AG",
-      "location": "Homeoffice",
-      "description": "<p><strong>AUTEXIS automatisiert und digitalisiert Produktionsbetriebe und Dienstleistungsunternehmen. Die Kernkompetenzen liegen in Planung, Hardware-Software-Engineering und Services zur St\u00e4rkung der Wettbewerbsf\u00e4higkeit. Mit der \u00abDigitale Factory Software Suite\u00bb optimieren wir Wertsch\u00f6pfungsprozesse. Mit Fokus auf die Lebensmittel- und Getr\u00e4nkeindustrie, Energiewirtschaft, Transport- und Anlagenbaubranche ist AUTEXIS ein f\u00fchrender nationaler und internationaler L\u00f6sungsanbieter. Zusammen treib",
-      "url": "https://www.arbeitnow.ch/jobs/companies/autexis-ag/remote-sps-software-engineer-industrieautomation-80-100-lenzburg-286179",
-      "remote": true,
-      "tags": [
-        "Process",
-        "Remote"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1798645889,
-      "fetched_at": "2026-12-31T13:36:39.283208",
-      "match_score": 9.36,
-      "score_breakdown": {
-        "semantic_similarity": 0.2735,
-        "semantic_score": 9.36,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-31T13:36:52.388278"
-    },
-    {
-      "id": "arbeitnow_remote-senior-cloud-software-engineer-bonn-122405",
-      "title": "Senior Cloud Software Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "description": "<p>Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verst\u00e4ndnis f\u00fcr die Bed\u00fcrfnisse unserer Kunden. Durch ma\u00dfgeschneiderte L\u00f6sungen schaffen wir einen echten Mehrwert f\u00fcr unsere Rahmenvertragspartner in der \u00f6ffentlichen Verwaltung. Aktuell suchen wir f\u00fcr einen unserer Kunden einen Senior Cloud Software Engineer (m/w/d).</p><p style=\"min-height: 1.7em;\"></p><ul><li><p>Projektstandort: Bonn/N\u00fcrnberg</p></li><li><p>Zeitraum:    8.Februar 2027 bis 30.Juni 2027</p></li><li>",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-122405",
-      "remote": true,
-      "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1798710710,
-      "fetched_at": "2026-12-31T13:36:39.278080",
-      "match_score": 9.02,
-      "score_breakdown": {
-        "semantic_similarity": 0.2709,
-        "semantic_score": 9.02,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-31T13:36:52.387539"
+      "scored_at": "2026-12-31T20:45:10.301785"
     },
     {
       "id": "remoteok_1139441",
@@ -860,7 +812,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-23T00:40:20+00:00",
-      "fetched_at": "2026-12-31T13:36:32.155018",
+      "fetched_at": "2026-12-31T20:44:47.872179",
       "match_score": 7.71,
       "score_breakdown": {
         "semantic_similarity": 0.2606,
@@ -868,53 +820,30 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-31T13:36:52.387510"
+      "scored_at": "2026-12-31T20:45:10.301352"
     },
     {
-      "id": "arbeitnow_product-engineer-london-188465",
-      "title": "Product Engineer",
-      "company": "hyperexponential",
-      "location": "London (hybrid)",
-      "description": "<h1><strong>About hyperexponential (hx)</strong></h1><p style=\"min-height:1.5em\">At hyperexponential, we're building the AI-powered platform that enables the world's most critical decisions in a $7 trillion industry - which risks to take, and how to price them. These are the decisions that shape real-world outcomes: whether rockets successfully launch into space, autonomous vehicles make it to market, or communities recover after major storms.</p><p style=\"min-height:1.5em\">Until now, insurance ",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/product-engineer-london-188465",
+      "id": "arbeitnow_senior-software-engineer-munich-bavaria-152482",
+      "title": "Senior Software Engineer (m/f/d)",
+      "company": "Agilerobotsse",
+      "location": "Munich, Bavaria",
+      "description": "&lt;div class=&quot;TranslationField-module__fieldItem___g4pRX&quot;&gt;\n&lt;h4 class=&quot;TokenisedTypography-module__EzGiEkH0__v6-3-8 TranslationField-module__fieldItemName___Q0F_7&quot;&gt;About the role&lt;/h4&gt;\n&lt;div&gt;Agile Robots SE is a high-tech startup based in Munich. Our mission is to bridge the gap&amp;nbsp;&lt;br&gt;between AI and robotics by developing robotic systems that offer state-of-the-art full-body&amp;nbsp;&lt;br&gt;force sensitivity and world-leading vision intellig",
+      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-software-engineer-munich-bavaria-152482",
       "remote": false,
       "tags": [
-        "Technology"
+        "R&D Humanoids"
       ],
       "source": "Arbeitnow",
-      "posted_at": 1798710015,
-      "fetched_at": "2026-12-31T13:36:39.280610",
-      "match_score": 6.47,
+      "posted_at": 1798732527,
+      "fetched_at": "2026-12-31T20:44:54.937725",
+      "match_score": 6.5,
       "score_breakdown": {
-        "semantic_similarity": 0.2508,
-        "semantic_score": 6.47,
+        "semantic_similarity": 0.2511,
+        "semantic_score": 6.5,
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-31T13:36:52.387979"
-    },
-    {
-      "id": "arbeitnow_senior-product-engineer-london-495378",
-      "title": "Senior Product Engineer",
-      "company": "hyperexponential",
-      "location": "London (hybrid)",
-      "description": "<h1><strong>About hyperexponential (hx)</strong></h1><p style=\"min-height:1.5em\">At hyperexponential, we're building the AI-powered platform that enables the world's most critical decisions in a $7 trillion industry - which risks to take, and how to price them. These are the decisions that shape real-world outcomes: whether rockets successfully launch into space, autonomous vehicles make it to market, or communities recover after major storms.</p><p style=\"min-height:1.5em\">Until now, insurance ",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/senior-product-engineer-london-495378",
-      "remote": false,
-      "tags": [
-        "Technology"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1798710015,
-      "fetched_at": "2026-12-31T13:36:39.280570",
-      "match_score": 6.38,
-      "score_breakdown": {
-        "semantic_similarity": 0.2501,
-        "semantic_score": 6.38,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-31T13:36:52.387961"
+      "scored_at": "2026-12-31T20:45:10.301610"
     },
     {
       "id": "arbeitnow_senior-data-analyst-customer-core-bordeaux-253211",
@@ -929,7 +858,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1798710012,
-      "fetched_at": "2026-12-31T13:36:39.281455",
+      "fetched_at": "2026-12-31T20:44:54.943592",
       "match_score": 5.61,
       "score_breakdown": {
         "semantic_similarity": 0.2441,
@@ -937,7 +866,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-31T13:36:52.388157"
+      "scored_at": "2026-12-31T20:45:10.301986"
     },
     {
       "id": "arbeitnow_senior-data-analyst-customer-core-bordeaux-207779",
@@ -952,7 +881,7 @@
       ],
       "source": "Arbeitnow",
       "posted_at": 1798710012,
-      "fetched_at": "2026-12-31T13:36:39.281482",
+      "fetched_at": "2026-12-31T20:44:54.943641",
       "match_score": 5.61,
       "score_breakdown": {
         "semantic_similarity": 0.2441,
@@ -960,7 +889,53 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-31T13:36:52.388179"
+      "scored_at": "2026-12-31T20:45:10.302016"
+    },
+    {
+      "id": "arbeitnow_senior-team-lead-software-architecture-munich-bavaria-89351",
+      "title": "(Senior) Team Lead \u2013 Software Architecture (m/f/d)",
+      "company": "Agilerobotsse",
+      "location": "Munich, Bavaria",
+      "description": "&lt;p&gt;&lt;/p&gt;\n&lt;h4 class=&quot;TokenisedTypography-module__EzGiEkH0__v6-3-8 TranslationField-module__fieldItemName___Q0F_7&quot;&gt;About the role&lt;/h4&gt;\n&lt;div&gt;Agile Robots SE is a high-tech startup based in Munich. Our mission is to bridge the gap&amp;nbsp; between AI and robotics by developing robotic systems that offer state-of-the-art full-body&amp;nbsp;force sensitivity and world-leading vision intelligence. This unique combination of&amp;nbsp; technologies enable us to pro",
+      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-team-lead-software-architecture-munich-bavaria-89351",
+      "remote": false,
+      "tags": [
+        "R&D Humanoids"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1798732527,
+      "fetched_at": "2026-12-31T20:44:54.937722",
+      "match_score": 5.57,
+      "score_breakdown": {
+        "semantic_similarity": 0.2438,
+        "semantic_score": 5.57,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-31T20:45:10.301587"
+    },
+    {
+      "id": "arbeitnow_senior-go-backend-developer-hamburg-336738",
+      "title": "Senior Go Backend Developer (f/m/d)",
+      "company": "adjoe",
+      "location": "Hamburg",
+      "description": "<p style=\"min-height:1.5em\">adjoe builds the technologies behind mobile apps growth and monetization. With our core product <strong>Playtime Arcade</strong>, we've become the global leader in rewarded advertising, an ad unit built on a simple premise: users earn real in-app rewards for engaging with new apps. The result is one of the most effective value exchanges in adtech, connecting advertisers and publishers with over 770 million users annually.</p><div style=\"min-height:1.2em;margin-top:0px",
+      "url": "https://www.arbeitnow.com/jobs/companies/adjoe/senior-go-backend-developer-hamburg-336738",
+      "remote": false,
+      "tags": [
+        "adjoe"
+      ],
+      "source": "Arbeitnow",
+      "posted_at": 1798720815,
+      "fetched_at": "2026-12-31T20:44:58.383282",
+      "match_score": 5.07,
+      "score_breakdown": {
+        "semantic_similarity": 0.2399,
+        "semantic_score": 5.07,
+        "location_match": 0,
+        "priority_keywords": 0
+      },
+      "scored_at": "2026-12-31T20:45:10.302317"
     },
     {
       "id": "remoteok_1139450",
@@ -975,7 +950,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-23T03:40:21+00:00",
-      "fetched_at": "2026-12-31T13:36:32.155014",
+      "fetched_at": "2026-12-31T20:44:47.872172",
       "match_score": 5.01,
       "score_breakdown": {
         "semantic_similarity": 0.2393,
@@ -983,7 +958,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-31T13:36:52.387454"
+      "scored_at": "2026-12-31T20:45:10.301284"
     },
     {
       "id": "remoteok_1139447",
@@ -998,7 +973,7 @@
       ],
       "source": "RemoteOK",
       "posted_at": "2026-12-23T02:40:22+00:00",
-      "fetched_at": "2026-12-31T13:36:32.155016",
+      "fetched_at": "2026-12-31T20:44:47.872174",
       "match_score": 0.11,
       "score_breakdown": {
         "semantic_similarity": 0.2008,
@@ -1006,53 +981,7 @@
         "location_match": 0,
         "priority_keywords": 0
       },
-      "scored_at": "2026-12-31T13:36:52.387481"
-    },
-    {
-      "id": "arbeitnow_senior-engineering-manager-berlin-473777",
-      "title": "Senior Engineering Manager",
-      "company": "Vestiairecollective",
-      "location": "Berlin",
-      "description": "<div><span style=\"color: #34495e;\">Vestiaire Collective is the leading global online marketplace for desirable pre-loved fashion. Our mission is to transform the fashion industry for a more sustainable future by empowering our community to promote the circular fashion movement. Vestiaire was founded in 2009 and is headquartered in Paris with offices in London, Berlin, New York, Singapore, Ho Chi Minh, and warehouses in Tourcoing (France), Crawley (UK), Hong Kong and New York.</span></div>\n<div>&",
-      "url": "https://www.arbeitnow.com/jobs/companies/vestiairecollective/senior-engineering-manager-berlin-473777",
-      "remote": false,
-      "tags": [
-        "Engineering"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1798709233,
-      "fetched_at": "2026-12-31T13:36:39.278217",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.0197,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-31T13:36:52.387563"
-    },
-    {
-      "id": "arbeitnow_senior-software-engineer-freiburg-im-breisgau-baden-wurttemberg-377238",
-      "title": "Senior Software Engineer m/w/d",
-      "company": "proalphagroup",
-      "location": "Freiburg im Breisgau, Baden-W\u00fcrttemberg",
-      "description": "&lt;p&gt;&lt;img style=&quot;max-width: 100%;&quot; src=&quot;https://5039277.fs1.hubspotusercontent-na1.net/hubfs/5039277/PA-Group/logos/group/100h/png/BW-Logo-RGB-100h.png&quot; alt=&quot;&quot; width=&quot;282&quot;&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;none&quot;&gt;Als Arbeitgeber sind wir\u202f&lt;strong&gt;PRO YOU&lt;/strong&gt; \u2013 weil bei uns der\u202f&lt;strong&gt;Mensch im Mittelpunkt steht&lt;/strong&gt;. Wir \u00fcbernehmen Verantwortung f\u00fcreinander, schaffen kontinuierliche Entwicklu",
-      "url": "https://www.arbeitnow.com/jobs/companies/proalphagroup/senior-software-engineer-freiburg-im-breisgau-baden-wurttemberg-377238",
-      "remote": false,
-      "tags": [
-        "B&W - R&D"
-      ],
-      "source": "Arbeitnow",
-      "posted_at": 1798689316,
-      "fetched_at": "2026-12-31T13:36:39.279066",
-      "match_score": 0.0,
-      "score_breakdown": {
-        "semantic_similarity": 0.0942,
-        "semantic_score": 0.0,
-        "location_match": 0,
-        "priority_keywords": 0
-      },
-      "scored_at": "2026-12-31T13:36:52.387640"
+      "scored_at": "2026-12-31T20:45:10.301316"
     }
   ]
 }

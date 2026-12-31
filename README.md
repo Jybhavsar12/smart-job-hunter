@@ -65,13 +65,13 @@ smart-job-hunter/
 ## Stats
 
 <!-- STATS_START -->
-**Last updated:** 2026-12-31 13:36 UTC
+**Last updated:** 2026-12-31 20:45 UTC
 
 | Metric | Value |
 |--------|-------|
 | Search runs | 202 |
-| Jobs found (all time) | 6184 |
-| Jobs found (latest run, 2026-12-31) | 44 |
+| Jobs found (all time) | 6181 |
+| Jobs found (latest run, 2026-12-31) | 41 |
 | Best match (latest run) | Full Stack Software Engineer at SkyCell AG (score 68) |
 | Applications tracked | 0 |
 <!-- STATS_END -->
